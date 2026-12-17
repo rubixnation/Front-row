@@ -201,8 +201,9 @@ button.cta{width:100%;border:0;text-align:left;cursor:pointer}
 .wn .wc{flex:1;font:800 11px/1.2 Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#ffd9f2}
 .wn .wc b{display:inline-block;min-width:22px;margin-right:6px;padding:4px 7px;border-radius:999px;background:#f107a3;color:#fff;text-align:center;box-shadow:0 0 10px rgba(241,7,163,.8)}
 .wn .wa{font:800 18px/1 Inter,sans-serif;color:#f107a3}
-.wn.z{box-shadow:none;background:rgba(241,7,163,.06);border-color:rgba(241,7,163,.55)}
-.wn.z .wl{text-shadow:none}.wn.z .wc{color:var(--mute)}
+.wn .wc b.st{min-width:0;padding:4px 9px;letter-spacing:1.6px;animation:wnp 2.8s ease-in-out infinite}
+@keyframes wnp{0%,100%{box-shadow:0 0 6px rgba(241,7,163,.55)}50%{box-shadow:0 0 16px rgba(241,7,163,1),0 0 26px rgba(241,7,163,.45)}}
+@media(max-width:520px){.wn{flex-wrap:wrap;row-gap:7px;padding:10px 18px}.wn .wl{flex:1}.wn .wa{order:2}.wn .wc{order:3;flex-basis:100%;font-size:10.5px;letter-spacing:1.1px}}
 .art .nw{position:absolute;top:44px;left:12px;z-index:2;padding:4px 9px;border-radius:6px;background:#f107a3;color:#fff;font:800 11px/1 Inter,sans-serif;letter-spacing:1.6px;text-transform:uppercase;box-shadow:0 0 12px rgba(241,7,163,.85)}
 .lr .bg.nw{background:#f107a3;color:#fff;margin-right:6px}
 button.lr{display:grid;width:100%;border:0;font:inherit;text-align:left;cursor:pointer}
@@ -211,6 +212,15 @@ button.lr{display:grid;width:100%;border:0;font:inherit;text-align:left;cursor:p
 .lp .wem .ws{display:inline-flex;align-items:center;justify-content:center;width:84px;height:84px;border-radius:50%;border:2px solid #f107a3;color:#ffd400;font-size:40px;box-shadow:0 0 22px rgba(241,7,163,.6),inset 0 0 14px rgba(241,7,163,.3)}
 .lp .wem h3{margin:22px 0 8px;font:400 30px/1 Anton,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#fff;text-shadow:0 0 12px rgba(241,7,163,.8)}
 .lp .wem p{margin:0 auto;max-width:300px;color:var(--mute);font-size:15px;line-height:1.4}
+.lp .wem .ws{animation:wsp 3.2s ease-in-out infinite}
+@keyframes wsp{0%,100%{box-shadow:0 0 16px rgba(241,7,163,.45),inset 0 0 10px rgba(241,7,163,.25);transform:scale(1)}50%{box-shadow:0 0 34px rgba(241,7,163,.95),inset 0 0 18px rgba(241,7,163,.45);transform:scale(1.04)}}
+.lp .wem .wwl{margin:34px 0 12px;font:800 11px/1 Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#ffd9f2}
+.lp .wem .wvs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:360px;margin:0 auto}
+.lp .wem .wv{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:7px 12px;border-radius:9px;border:1px solid rgba(255,255,255,.12);border-left:3px solid var(--vc);background:rgba(255,255,255,.04);text-align:left}
+.lp .wem .wv small{font:800 9px/1 Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:var(--vc)}
+.lp .wem .wv span{font:400 15px/1 Anton,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#fff}
+.lp .wem .wnt{margin:14px 0 0;font-size:12px;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){.lp .wem .ws,.wn .wc b.st{animation:none}}
 </style>
 </head>
 <body>
@@ -220,7 +230,7 @@ button.lr{display:grid;width:100%;border:0;font:inherit;text-align:left;cursor:p
 <svg class="seats" viewBox="0 0 1000 70" aria-hidden="true"><g transform="translate(40.0 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(123.6 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(207.2 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(290.8 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(374.4 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(458.0 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st me"/><path d="M-36 52H36V66H-36Z" class="st me"/></g><g transform="translate(541.6 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(625.2 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(708.8 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(792.4 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(876.0 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(959.6 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><path transform="translate(458 28) scale(1.3)" d="M0-10L[REDACTED-PAN]Z" fill="#111"/></svg>
 <div class="marq" aria-live="off"><div class="tk" id="tk"><span>Loading tonight's lineup…</span></div></div>
 <div class="stats" id="stats"></div>
-<button class="wn z" id="wn" type="button"><span class="wl"><i>★</i> Just Announced</span><span class="wc" id="wnc">Checking…</span><span class="wa" aria-hidden="true">→</span></button>
+<button class="wn" id="wn" type="button"><span class="wl"><i>★</i> Just Announced</span><span class="wc" id="wnc">Checking…</span><span class="wa" aria-hidden="true">→</span></button>
 </header>
 <nav class="chips" id="chips" aria-label="Venues"></nav>
 <nav class="wk" id="wk" aria-label="This week"></nav>
@@ -413,9 +423,8 @@ function wItems(){
 }
 function wnUpdate(){
  const n=wItems().length,b=document.getElementById("wn");
- b.classList.toggle("z",!n);
- document.getElementById("wnc").innerHTML=n?`<b>${n}</b>in the last 30 days`:"Nothing just announced";
- b.setAttribute("aria-label",n?`Just Announced: ${n} in the last 30 days`:"Just Announced: nothing just announced");
+ document.getElementById("wnc").innerHTML=n?`<b>${n}</b>in the last 30 days`:`<b class="st">Stay tuned</b>Newest shows land here first`;
+ b.setAttribute("aria-label",n?`Just Announced: ${n} in the last 30 days`:"Just Announced: stay tuned, the newest shows land here first");
  if(lcur==="new"&&document.getElementById("lp").classList.contains("on"))wrender();
 }
 function wrender(){
@@ -423,7 +432,7 @@ function wrender(){
  document.getElementById("lph").textContent="Just Announced";
  const it=wItems(),b=document.getElementById("lpb");
  document.getElementById("lps").innerHTML=it.length?`<i>${it.length}</i> ${it.length===1?"show":"shows"} · announced in the last 30 days`:"Announced in the last 30 days";
- if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><h3>Nothing just announced</h3><p>New shows at your venues show up here as soon as they're announced, and stay for 30 days.</p></div>`;return}
+ if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><h3>Stay tuned</h3><p>The freshest event announcements at your venues land here first, and stay for 30 days.</p><div class="wwl">On the watch</div><div class="wvs">${["pru","rog","nj","atl","nyc"].map(k=>`<div class="wv" style="--vc:${VC[k]}"><small>${esc(V[k].cy)}</small><span>${esc(V[k].vn||V[k].n)}</span></div>`).join("")}</div><p class="wnt">Checked every 2 hours, morning to midnight</p></div>`;return}
  const y=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1),yd=y.getFullYear()+"-"+pad(y.getMonth()+1)+"-"+pad(y.getDate());
  const w6=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6),wd=w6.getFullYear()+"-"+pad(w6.getMonth()+1)+"-"+pad(w6.getDate());
  let h="",g="";
@@ -454,7 +463,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17j";let EVU="";
+const BUILD="2026-12-17k";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(EVU&&j.updated+JSON.stringify(j.events)!==EVU)loadEvents()}).catch(()=>{});
