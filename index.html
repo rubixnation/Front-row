@@ -298,6 +298,25 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 .chips button.al[aria-pressed=true]{box-shadow:0 0 12px color-mix(in srgb,var(--vc) 55%,transparent)}
 .lp .wem button.wv{border:1.5px solid color-mix(in srgb,var(--vc) 62%,transparent);border-left:3px solid var(--vc);box-shadow:0 0 10px color-mix(in srgb,var(--vc) 32%,transparent)}
 .lp .wem button.wv[data-go=bar]{border-color:rgba(255,255,255,.7);border-left-color:#fff;box-shadow:0 0 10px rgba(255,255,255,.35)}
+.wn.aw{margin-top:10px;border-color:#2de2ff;background:linear-gradient(90deg,rgba(45,226,255,.2),rgba(45,226,255,.05));box-shadow:0 0 14px rgba(45,226,255,.45),inset 0 0 12px rgba(45,226,255,.18)}
+.wn.aw::before,.wn.aw::after{border-color:#2de2ff}
+.wn.aw .wl{text-shadow:0 0 10px rgba(45,226,255,.95)}
+.wn.aw .wl::before{background:linear-gradient(90deg,rgba(45,226,255,0),#2de2ff);box-shadow:0 0 8px rgba(45,226,255,.8)}
+.wn.aw .wl::after{background:linear-gradient(90deg,#2de2ff,rgba(45,226,255,0));box-shadow:0 0 8px rgba(45,226,255,.8)}
+.wn.aw .wc{color:#d6faff}
+.wn.aw .wc b{background:#2de2ff;color:#06222a;box-shadow:0 0 10px rgba(45,226,255,.8)}
+.wn.aw .wa svg{stroke:#7df0ff;filter:drop-shadow(0 0 4px rgba(45,226,255,.95))}
+.lp.law .top{background:linear-gradient(90deg,rgba(45,226,255,.4),rgba(45,226,255,.2) 45%,rgba(45,226,255,.32)),linear-gradient(180deg,rgba(255,255,255,.06),transparent 60%),#0d0b14}
+.lp.law .top h2{text-shadow:0 0 14px rgba(45,226,255,.95),0 0 2px #fff}
+.lp.law .lm small{color:#7df0ff}
+.lp .wem.awe .ws{border-color:#2de2ff;color:#2de2ff;box-shadow:0 0 22px rgba(45,226,255,.6),inset 0 0 14px rgba(45,226,255,.3)}
+.lp .wem.awe .wst{background:#2de2ff;color:#06222a;box-shadow:0 0 10px rgba(45,226,255,.8)}
+.lr.ar{grid-template-columns:58px 1fr auto}
+.lp.lpw .lr.ar{grid-template-columns:70px 1fr auto}
+.lr .tkt{align-self:center;display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:999px;background:#111;color:#fff;border:2px solid #2de2ff;box-shadow:0 0 8px rgba(45,226,255,.55);font:800 12px/1 Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.lp.lpw .lr .tkt{min-height:46px;padding:0 20px;font-size:13.5px}
+.lr .vp.aw{background:#2de2ff}
+@media(max-width:520px){.lr .tkt{padding:0 12px;font-size:11px;letter-spacing:1px}.lp.lpw .lr .tkt{padding:0 13px;font-size:12px}.lp.lpw .lr.ar{grid-template-columns:58px 1fr auto;gap:10px}}
 </style>
 </head>
 <body>
@@ -308,6 +327,7 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 <div class="marq" aria-live="off"><div class="tk" id="tk"><span>Loading tonight's lineup…</span></div></div>
 <div class="stats" id="stats"></div>
 <button class="wn" id="wn" type="button"><span class="wl"><i>★</i>Just Announced<i>★</i></span><span class="wc" id="wnc">Checking…</span></button>
+<button class="wn aw" id="aw" type="button"><span class="wl"><i>★</i>Artist Watch<i>★</i></span><span class="wc" id="awc">Checking…</span></button>
 </header>
 <nav class="chips" id="chips" aria-label="Venues"></nav>
 <nav class="wk" id="wk" aria-label="This week"></nav>
@@ -482,6 +502,7 @@ const LOK={nj:/^https:\/\/(www\.)?njpac\.org\//,bar:/^https:\/\/(www\.)?barclays
 const BG={"SOLD OUT":"so","Low tickets":"lo","Presale now":"ps"};
 function lrender(){
  if(lcur==="new"){wrender();return}
+ if(lcur==="art"){arender();return}
  const L=LS&&LS[lcur],v=V[lcur]||{};
  const lp=document.getElementById("lp");lp.style.setProperty("--lc",VC[lcur]||"#ffd400");
  document.getElementById("lph").textContent=lcur==="nj"?"NJPAC 2027":lcur==="bar"?"Barclays Center":lcur==="nyc"?"City Winery NYC":"City Winery ATL";
@@ -510,12 +531,13 @@ function lrender(){
 function wItems(){
  const a=EV.map((e,i)=>({k:"ev",i,e,d:e.d,added:String(e.added).slice(0,10),v:e.v})).filter(x=>isNew(x.e)&&x.d>=today&&!(V[x.v]?.until&&x.d>V[x.v].until));
  for(const k of ["nj","bar","atl","nyc"])for(const r of ((LS&&LS[k]&&LS[k].rows)||[]))if(isNew(r)&&r.d>=today)a.push({k:"ls",r,d:r.d,added:String(r.added).slice(0,10),v:k});
+ for(const x of arShows())if(isNew(x.s))a.push({k:"ar",A:x.A,s:x.s,d:x.s.date,added:String(x.s.added).slice(0,10)});
  return a.sort((x,y)=>x.added<y.added?1:x.added>y.added?-1:x.d<y.d?-1:x.d>y.d?1:0);
 }
 function wnUpdate(){
  const n=wItems().length,b=document.getElementById("wn");
  const c=document.getElementById("wnc"),top=n?wItems()[0]:null;c.classList.toggle("f",!!n);
- c.innerHTML=n?`<b>${n} new</b><span class="wt">${esc(top.k==="ev"?top.e.n:top.r.n)}</span><span class="wd">· ${esc(fmt(top.d,{month:"short",day:"numeric"}))}</span><span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7"/></svg></span>`:`<b>Stay tuned</b><span>Newest events land here first <span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7"/></svg></span></span>`;
+ c.innerHTML=n?`<b>${n} new</b><span class="wt">${esc(top.k==="ev"?top.e.n:top.k==="ar"?top.A.name:top.r.n)}</span><span class="wd">· ${esc(fmt(top.d,{month:"short",day:"numeric"}))}</span><span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7"/></svg></span>`:`<b>Stay tuned</b><span>Newest events land here first <span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7"/></svg></span></span>`;
  b.setAttribute("aria-label",n?`Just Announced: ${n} new ${n===1?"event":"events"} in the last 30 days`:"Just Announced: stay tuned, the newest event announcements land here first");
  if(lcur==="new"&&document.getElementById("lp").classList.contains("on"))wrender();
 }
@@ -530,6 +552,7 @@ function wrender(){
  let h="",g="";
  for(const x of it){
   if(x.added!==g){g=x.added;const md=fmt(g,{month:"short",day:"numeric"}),rec=g===today||g===yd||g>=wd;h+=`<div class="lm">${esc(g===today?"Today":g===yd?"Yesterday":rec?fmt(g,{weekday:"long"}):md)}<small>${rec?"Announced "+esc(md):"Announced"}</small></div>`}
+  if(x.k==="ar"){h+=arRow(x.A,x.s,true);continue}
   const v=V[x.v]||{},vp=`<span class="vp" style="--vc:${VC[x.v]||"#ffd400"}">${esc(v.n||"")}</span>`;
   const ds=`<div class="ds"><span class="w">${esc(fmt(x.d,{month:"short"}))}</span><span class="n">${esc(String(dt(x.d).getDate()))}</span></div>`;
   if(x.k==="ev"){const e=x.e;h+=`<button class="lr" type="button" data-ev="${x.i}">${ds}<div><div class="ln">${esc(dn(e))}</div><div class="lmeta">${esc(fmt(e.d,{weekday:"short"}))} · ${esc(e.time||"")}</div>${vp}</div></button>`}
@@ -538,11 +561,11 @@ function wrender(){
    const st=r.status?`<span class="bg ${BG[r.status]||"nt"}">${esc(r.status)}</span>`:"";
    h+=`<${tag} class="lr${r.status==="SOLD OUT"?" sold":""}"${ok?` href="${esc(r.u)}" target="_blank" rel="noopener"`:""}>${ds}<div><div class="ln">${esc(r.n)}</div><div class="lmeta">${meta}</div>${vp}${st}</div></${tag}>`}
  }
- h+=`<p class="lf">Tap an event for details. Events from the venue calendars open on the venue's own site.</p>`;
+ h+=`<p class="lf">Tap an event for details. Events from the venue calendars open on the venue's own site, and artist shows open their ticket page.</p>`;
  b.innerHTML=h;
 }
 function lopen(k){
- lcur=k;lhide=false;document.getElementById("lp").classList.add("on");document.getElementById("lp").classList.toggle("lpw",k==="new");document.body.style.overflow="hidden";
+ lcur=k;lhide=false;document.getElementById("lp").classList.add("on");document.getElementById("lp").classList.toggle("lpw",k==="new"||k==="art");document.getElementById("lp").classList.toggle("law",k==="art");document.body.style.overflow="hidden";
  document.getElementById("lpb").scrollTop=0;lrender();document.getElementById("lpx").focus();
  if(!LS)fetch("lists.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{LS=j;lrender()}).catch(()=>{LS=false;lrender();LS=null});
 }
@@ -550,14 +573,56 @@ function lclose(){document.getElementById("lp").classList.remove("on");document.
 document.getElementById("lpx").addEventListener("click",lclose);
 document.getElementById("lpb").addEventListener("click",ev=>{if(ev.target.id==="lph2"){lhide=!lhide;lrender();return}const g=ev.target.closest("[data-go]");if(g){const k=g.dataset.go,vv=V[k]||{};if(k==="nj"||k==="atl"||k==="nyc"||(vv.list&&vv.until&&today>vv.until)){lopen(k)}else{lclose();cur=k;try{localStorage.setItem("fr-v",cur)}catch(e){}chips();render();const hd=document.querySelector("header");scrollTo({top:Math.max(0,hd.getBoundingClientRect().bottom+scrollY)})}return}const w=ev.target.closest("[data-ev]");if(w)open(+w.dataset.ev)});
 document.getElementById("wn").addEventListener("click",()=>lopen("new"));
+let AR=null;
+const AWD=/[?&]aw=demo\b/.test(location.search),AWC="#2de2ff";
+const ARW=`<span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7"/></svg></span>`;
+function arUrl(u){try{const x=new URL(String(u||""));return x.protocol==="https:"?x.href:""}catch(e){return""}}
+function arList(){return ((AR&&AR.artists)||[]).filter(A=>A&&A.name)}
+function arShows(){const a=[];for(const A of arList())for(const s of (A.shows||[]))if(s&&/^\d{4}-\d\d-\d\d$/.test(s.date||"")&&s.date>=today)a.push({A,s});return a.sort((x,y)=>x.s.date<y.s.date?-1:x.s.date>y.s.date?1:0)}
+function arWhere(s){return [s.venue&&s.city?s.venue+", "+s.city:(s.venue||s.city),s.region||s.country].filter(Boolean).join(", ")}
+function arMeta(s){const y=s.date.slice(0,4)!==today.slice(0,4)?" "+s.date.slice(0,4):"";return [fmt(s.date,{weekday:"short"})+y,[s.time,s.tz].filter(Boolean).join(" ")].filter(Boolean).join(" · ")}
+function arRow(A,s,tag){
+ const u=arUrl(s.url),ds=`<div class="ds"><span class="w">${esc(fmt(s.date,{month:"short"}))}</span><span class="n">${esc(String(dt(s.date).getDate()))}</span></div>`;
+ const st=(isNew(s)&&!tag?`<span class="bg nw">Just announced</span>`:"")+(s.status?`<span class="bg ${BG[s.status]||"nt"}">${esc(s.status)}</span>`:"");
+ const top=tag?esc(A.name):esc(s.venue||s.city||"Venue to come");
+ const meta=tag?[arMeta(s),arWhere(s)].filter(Boolean).map(esc).join(" · "):[arMeta(s),[s.city,s.region||s.country].filter(Boolean).join(", ")].filter(Boolean).map(esc).join(" · ");
+ return `<div class="lr ar${s.status==="SOLD OUT"?" sold":""}">${ds}<div><div class="ln">${top}</div><div class="lmeta">${meta}</div>${tag?`<span class="vp aw">Artist watch</span>`:""}${st}</div>${u?`<a class="tkt" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Tickets for ${esc(A.name)} on ${esc(fmt(s.date,{month:"long",day:"numeric"}))}">Tickets</a>`:"<span></span>"}</div>`;
+}
+function awUpdate(){
+ const c=document.getElementById("awc"),b=document.getElementById("aw"),as=arList(),sh=arShows(),nx=sh[0];
+ c.classList.toggle("f",!!as.length);
+ c.innerHTML=!AR?"Checking…":as.length?`<b>${as.length} ${as.length===1?"artist":"artists"}</b><span class="wt">${sh.length} ${sh.length===1?"show":"shows"}${nx?" · next "+esc(nx.A.name):""}</span>${nx?`<span class="wd">· ${esc(fmt(nx.s.date,{month:"short",day:"numeric"}))}</span>`:""}${ARW}`:`<b>Name an artist</b><span>Their shows anywhere land here ${ARW}</span>`;
+ b.setAttribute("aria-label",as.length?`Artist Watch: ${as.length} ${as.length===1?"artist":"artists"}, ${sh.length} upcoming ${sh.length===1?"show":"shows"}`:"Artist Watch: no artists yet, name one in chat to add them");
+ if(lcur==="art"&&document.getElementById("lp").classList.contains("on"))arender();
+}
+function arender(){
+ const lp=document.getElementById("lp");lp.style.setProperty("--lc",AWC);
+ document.getElementById("lph").textContent="Artist Watch";
+ const as=arList(),sh=arShows(),b=document.getElementById("lpb");
+ if(!as.length){document.getElementById("lps").textContent="Any artist, any venue";b.innerHTML=`<div class="wem awe"><div class="ws">♪</div><div class="wst">Stay tuned</div><p>No artists on the watch yet. Name one in chat to add them, and every show they announce, at any venue, lands here.</p><p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
+ document.getElementById("lps").innerHTML=`<i>${as.length}</i> ${as.length===1?"artist":"artists"} · <i>${sh.length}</i> upcoming ${sh.length===1?"show":"shows"}`;
+ const nxt=A=>{const f=sh.find(x=>x.A===A);return f?f.s.date:"9999"};
+ let h="";
+ for(const A of as.slice().sort((x,y)=>nxt(x)<nxt(y)?-1:nxt(x)>nxt(y)?1:String(x.name).localeCompare(String(y.name)))){
+  const rows=sh.filter(x=>x.A===A);
+  h+=`<div class="lm">${esc(A.name)}<small>${rows.length?rows.length+" "+(rows.length===1?"show":"shows"):"No shows announced right now"}</small></div>`;
+  for(const x of rows)h+=arRow(A,x.s,false);
+ }
+ h+=`<p class="lf">Times are local to each venue. Tickets opens Ticketmaster, or the venue's own page when Ticketmaster doesn't sell that show.</p>`;
+ b.innerHTML=h;
+}
+function loadArtists(){fetch((AWD?"artists-demo.json":"artists.json")+"?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{AR=j&&typeof j==="object"?j:{artists:[]};awUpdate();wnUpdate()}).catch(()=>{if(!AR){AR={artists:[]};awUpdate()}})}
+document.getElementById("aw").addEventListener("click",()=>lopen("art"));
+
 function loadLists(){fetch("lists.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{LS=j;wnUpdate();if(document.getElementById("lp").classList.contains("on"))lrender()}).catch(()=>{})}
 document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.closest("[data-list]");if(c){lopen(c.dataset.list);return}const b=ev.target.closest(".p");if(b)open(+b.dataset.i)});
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17p";let EVU="";
+const BUILD="2026-12-17q";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
+ loadArtists();
  fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(EVU&&j.updated+JSON.stringify(j.events)!==EVU)loadEvents()}).catch(()=>{});
 }
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")fresh()});
@@ -571,6 +636,7 @@ fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>
  render();
  wnUpdate();
  if(!LS)loadLists();
+ loadArtists();
 }).catch(()=>{document.getElementById("tk").innerHTML="<span>Couldn't load the schedule. Pull down to refresh.</span>"});
 }
 loadEvents();
