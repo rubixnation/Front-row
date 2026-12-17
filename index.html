@@ -244,6 +244,9 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 .lp .wem button.wv:hover,.lp .wem button.wv:focus-visible{background:color-mix(in srgb,var(--vc) 14%,transparent);box-shadow:0 0 12px color-mix(in srgb,var(--vc) 45%,transparent);outline:none}
 .lp .wem button.wv:active{transform:scale(.97)}
 .chips button span{font-size:var(--cfs,17px)}
+.chips{gap:8px}
+.chips button{padding-left:12px;padding-right:20px}
+.chips button::after{right:7px}
 .chips button.al span{font-size:calc(var(--cfs,17px) + 1px)}
 </style>
 </head>
@@ -314,7 +317,7 @@ function sizeChips(){
  const widest=()=>{bs.forEach(b=>b.style.width="");return Math.max(...bs.map(b=>b.getBoundingClientRect().width))};
  nav.style.removeProperty("--cfs");let w=widest();
  if(w>target){const vb=bs.filter(b=>b.dataset.v!=="all"),wb=vb.reduce((a,b)=>b.getBoundingClientRect().width>a.getBoundingClientRect().width?b:a),sp=wb.querySelector("span"),tw=sp.getBoundingClientRect().width,other=wb.getBoundingClientRect().width-tw;
-  const fs=Math.max(14,Math.min(17,Math.floor(17*(target-other-2)/tw*2)/2));nav.style.setProperty("--cfs",fs+"px");w=widest()}
+  const fs=Math.max(13.5,Math.min(17,Math.floor(17*(target-other-2)/tw*2)/2));nav.style.setProperty("--cfs",fs+"px");w=widest()}
  const each=Math.ceil(Math.max(w,target));bs.forEach(b=>b.style.width=each+"px");
 }
 
