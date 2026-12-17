@@ -196,7 +196,7 @@ button.cta{width:100%;border:0;text-align:left;cursor:pointer}
 .wn{position:relative;display:flex;align-items:center;gap:10px;width:100%;margin-top:12px;min-height:46px;padding:8px 18px;border:2px solid #f107a3;border-radius:10px;background:linear-gradient(90deg,rgba(241,7,163,.22),rgba(241,7,163,.06));color:#fff;text-align:left;cursor:pointer;box-shadow:0 0 14px rgba(241,7,163,.5),inset 0 0 12px rgba(241,7,163,.2)}
 .wn::before,.wn::after{content:"";position:absolute;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:#0b0a12;border:2px solid #f107a3}
 .wn::before{left:-9px;clip-path:inset(0 0 0 50%)}.wn::after{right:-9px;clip-path:inset(0 50% 0 0)}
-.wn .wl{font:400 20px/1 Anton,sans-serif;letter-spacing:1.2px;text-transform:uppercase;text-shadow:0 0 10px rgba(241,7,163,.9)}
+.wn .wl{white-space:nowrap;font:400 20px/1 Anton,sans-serif;letter-spacing:1.2px;text-transform:uppercase;text-shadow:0 0 10px rgba(241,7,163,.9)}
 .wn .wl i{font-style:normal;color:#ffd400}
 .wn .wc{flex:1;font:800 11px/1.2 Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#ffd9f2}
 .wn .wc b{display:inline-block;min-width:22px;margin-right:6px;padding:4px 7px;border-radius:999px;background:#f107a3;color:#fff;text-align:center;box-shadow:0 0 10px rgba(241,7,163,.8)}
@@ -454,7 +454,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17i";let EVU="";
+const BUILD="2026-12-17j";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(EVU&&j.updated+JSON.stringify(j.events)!==EVU)loadEvents()}).catch(()=>{});
