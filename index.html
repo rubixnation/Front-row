@@ -317,6 +317,30 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 .lp.lpw .lr .tkt{min-height:46px;padding:0 20px;font-size:13.5px}
 .lr .vp.aw{background:#2de2ff}
 @media(max-width:520px){.lr .tkt{padding:0 12px;font-size:11px;letter-spacing:1px}.lp.lpw .lr .tkt{padding:0 13px;font-size:12px}.lp.lpw .lr.ar{grid-template-columns:58px 1fr auto;gap:10px}}
+.ah{display:flex;align-items:center;gap:12px;width:100%;margin:10px 0 0;padding:12px 12px 12px 16px;border-radius:16px;border:1.5px solid rgba(45,226,255,.45);background:rgba(45,226,255,.06);color:#fff;text-align:left;cursor:pointer;font:inherit;-webkit-tap-highlight-color:transparent;transition:background .2s,box-shadow .2s,border-color .2s}
+.ah .at{flex:1;min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px;row-gap:2px}
+.ah .an{font:400 26px/1.05 Anton,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#fff}
+.ah .ac{font:800 12px Inter,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:#7df0ff;white-space:nowrap}
+.ah .ac:before{content:"· ";color:rgba(125,240,255,.6)}
+.ah .pb{flex:none;width:44px;height:44px;filter:drop-shadow(0 0 6px rgba(45,226,255,.85));transition:transform .25s}
+.ah .pb circle{fill:rgba(45,226,255,.12);stroke:#2de2ff;stroke-width:2.5}
+.ah .pb path{fill:#bff8ff}
+.ah .pa{display:none}
+.ah[aria-expanded="true"]{background:rgba(45,226,255,.15);border-color:#2de2ff;box-shadow:0 0 16px rgba(45,226,255,.35)}
+.ah[aria-expanded="true"] .pl{display:none}
+.ah[aria-expanded="true"] .pa{display:inline}
+.ah:active .pb{transform:scale(.9)}
+.ah.none{opacity:.42;cursor:default;border-style:dashed;padding:12px 16px}
+.ah.none .ac{color:#cfeff5}
+.ah.gr{margin-top:30px;border-color:rgba(241,7,163,.55);background:rgba(241,7,163,.07)}
+.ah.gr .ac{color:#ff8fd6}
+.ah.gr .pb{filter:drop-shadow(0 0 6px rgba(241,7,163,.85))}
+.ah.gr .pb circle{fill:rgba(241,7,163,.14);stroke:#ff3dbb}
+.ah.gr[aria-expanded="true"]{background:rgba(241,7,163,.15);border-color:#ff3dbb;box-shadow:0 0 16px rgba(241,7,163,.35)}
+.ab{padding:2px 0 8px}
+.ab[hidden]{display:none}
+.lpw .ah .an{font-size:30px}
+.lpw .ah .ac{font-size:13px}
 .ml,.art svg.ml{position:static;display:inline-block;width:.86em;height:.86em;vertical-align:-.1em;margin-left:.3em;flex:none;filter:drop-shadow(0 0 1px rgba(255,255,255,.55))}
 .lr .lacts{font-size:12.5px;font-weight:700;color:#1b6f80;margin-top:4px;line-height:1.35}
 .lpw .lr .lacts{font-size:14.5px}
@@ -575,7 +599,7 @@ function lopen(k){
 }
 function lclose(){document.getElementById("lp").classList.remove("on");document.body.style.overflow=""}
 document.getElementById("lpx").addEventListener("click",lclose);
-document.getElementById("lpb").addEventListener("click",ev=>{if(ev.target.id==="lph2"){lhide=!lhide;lrender();return}const g=ev.target.closest("[data-go]");if(g){const k=g.dataset.go,vv=V[k]||{};if(k==="nj"||k==="atl"||k==="nyc"||(vv.list&&vv.until&&today>vv.until)){lopen(k)}else{lclose();cur=k;try{localStorage.setItem("fr-v",cur)}catch(e){}chips();render();const hd=document.querySelector("header");scrollTo({top:Math.max(0,hd.getBoundingClientRect().bottom+scrollY)})}return}const w=ev.target.closest("[data-ev]");if(w)open(+w.dataset.ev)});
+document.getElementById("lpb").addEventListener("click",ev=>{const ax=ev.target.closest("[data-ax]");if(ax){const k=ax.dataset.ax,op=ax.getAttribute("aria-expanded")!=="true";op?AWOPEN.add(k):AWOPEN.delete(k);ax.setAttribute("aria-expanded",String(op));const bd=document.getElementById(ax.getAttribute("aria-controls"));if(bd)bd.hidden=!op;return}if(ev.target.id==="lph2"){lhide=!lhide;lrender();return}const g=ev.target.closest("[data-go]");if(g){const k=g.dataset.go,vv=V[k]||{};if(k==="nj"||k==="atl"||k==="nyc"||(vv.list&&vv.until&&today>vv.until)){lopen(k)}else{lclose();cur=k;try{localStorage.setItem("fr-v",cur)}catch(e){}chips();render();const hd=document.querySelector("header");scrollTo({top:Math.max(0,hd.getBoundingClientRect().bottom+scrollY)})}return}const w=ev.target.closest("[data-ev]");if(w)open(+w.dataset.ev)});
 document.getElementById("wn").addEventListener("click",()=>lopen("new"));
 let AR=null;
 const AWC="#2de2ff";
@@ -584,6 +608,7 @@ function arUrl(u){try{const x=new URL(String(u||""));return x.protocol==="https:
 const AWOK=c=>/^(us|usa|u\.s\.a?\.?|united states( of america)?|canada|ca)$/i.test(String(c||"").trim());
 function arList(){return ((AR&&AR.artists)||[]).filter(A=>A&&A.name)}
 const ML=`<svg class="ml" viewBox="-2015 -2000 4030 4030" role="img" aria-label="Canada"><path fill="#D52B1E" d="m-90 2030 45-863a95 95 0 0 0-111-98l-859 151 116-320a65 65 0 0 0-20-73l-941-762 212-99a65 65 0 0 0 34-79l-186-572 542 115a65 65 0 0 0 73-38l105-247 423 454a65 65 0 0 0 111-57l-204-1052 327 189a65 65 0 0 0 91-27l332-652 332 652a65 65 0 0 0 91 27l327-189-204 1052a65 65 0 0 0 111 57l423-454 105 247a65 65 0 0 0 73 38l542-115-186 572a65 65 0 0 0 34 79l212 99-941 762a65 65 0 0 0-20 73l116 320-859-151a95 95 0 0 0-111 98l45 863z"/></svg>`;
+const AWOPEN=new Set(),PB=`<svg class="pb" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19.5"/><path class="pl" d="M18 13.5v17l13.5-8.5z"/><path class="pa" d="M15.5 14h4.6v16h-4.6zM23.9 14h4.6v16h-4.6z"/></svg>`;
 function isG(A){return A&&A.kind==="genre"}
 function arTitle(A,s){return s.title||(isG(A)?"":A.name)}
 function arUniq(sh){const k=new Set();for(const x of sh)k.add(x.s.date+"|"+(x.s.time||"")+"|"+(x.s.venue||x.s.city||x.A.name));return k.size}
@@ -610,18 +635,14 @@ function arender(){
  const all=arList(),as=all.filter(A=>!isG(A)),gs=all.filter(isG),sh=arShows(),sn=arUniq(sh),b=document.getElementById("lpb");
  if(!all.length){document.getElementById("lps").textContent="Any artist · Canada & USA";b.innerHTML=`<div class="wem awe"><div class="ws">♪</div><div class="wst">Stay tuned</div><p>No artists on the watch yet. Name one in chat to add them, and every show they announce in Canada and the USA lands here.</p><p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
  document.getElementById("lps").innerHTML=`Canada &amp; USA · <i>${as.length}</i> ${as.length===1?"artist":"artists"} · <i>${sn}</i> upcoming ${sn===1?"show":"shows"}`;
- const nxt=A=>{const f=sh.find(x=>x.A===A);return f?f.s.date:"9999"};
- let h="";
- for(const A of as.slice().sort((x,y)=>nxt(x)<nxt(y)?-1:nxt(x)>nxt(y)?1:String(x.name).localeCompare(String(y.name)))){
-  const rows=sh.filter(x=>x.A===A);
-  h+=`<div class="lm">${esc(A.name)}<small>${rows.length?rows.length+" "+(rows.length===1?"show":"shows"):"No Canada or USA dates yet"}</small></div>`;
-  for(const x of rows)h+=arRow(A,x.s,false);
- }
- for(const A of gs){
-  const rows=sh.filter(x=>x.A===A);
-  h+=`<div class="lm lg">${esc(A.name)}<small>${rows.length?rows.length+" "+(rows.length===1?"show":"shows")+" · Canada &amp; USA":"None in Canada or the USA yet"}</small></div>`;
-  for(const x of rows)h+=arRow(A,x.s,false);
- }
+ const cnt=A=>sh.filter(x=>x.A===A).length;
+ let h="",ix=0;
+ const one=(A,gr)=>{const rows=sh.filter(x=>x.A===A),n=rows.length,id="ab"+(ix++),op=n&&AWOPEN.has(A.name);
+  const lbl=`<span class="at"><span class="an">${esc(A.name)}</span><span class="ac">${n?n+" "+(n===1?"show":"shows"):"No dates yet"}</span></span>`;
+  if(!n){h+=`<div class="ah none${gr?" gr":""}">${lbl}</div>`;return}
+  h+=`<button type="button" class="ah${gr?" gr":""}" data-ax="${esc(A.name)}" aria-expanded="${op}" aria-controls="${id}" aria-label="${esc(A.name)}, ${n} ${n===1?"show":"shows"}">${lbl}${PB}</button><div class="ab" id="${id}"${op?"":" hidden"}>${rows.map(x=>arRow(A,x.s,false)).join("")}</div>`};
+ for(const A of as.slice().sort((x,y)=>cnt(y)-cnt(x)||String(x.name).localeCompare(String(y.name))))one(A,false);
+ for(const A of gs)one(A,true);
  h+=`<p class="lf">Shows in Canada and the USA only. Freestyle shows lists freestyle concerts, festivals and package shows, even when none of your artists are on the bill. Times are local to each venue. Tickets opens Ticketmaster, or the venue's own page when Ticketmaster doesn't sell that show.</p>`;
  b.innerHTML=h;
 }
@@ -633,7 +654,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17u";let EVU="";
+const BUILD="2026-12-17v";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  loadArtists();
