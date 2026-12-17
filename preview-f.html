@@ -28,10 +28,13 @@ h1 b{color:var(--acc);font-weight:400}
 .tagline{font:700 12px Inter,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:#ffd400;margin-top:4px}
 @media (prefers-reduced-motion:reduce){.logo{animation:none}}
 .sub{color:var(--mute);font-size:14px;margin-top:6px}
-.chips{display:flex;gap:10px;overflow-x:auto;padding:14px 18px 10px;position:sticky;top:0;background:var(--bg);z-index:5;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:14px 18px 10px;position:sticky;top:0;background:var(--bg);z-index:5;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .chips::-webkit-scrollbar{display:none}
-.chips button{--vc:var(--acc);flex:none;scroll-snap-align:start;position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-height:52px;padding:7px 16px 7px 15px;border:1px solid #2c2940;border-left:3px solid var(--vc);border-radius:10px;background:linear-gradient(180deg,#1d1a2b,#141220);color:var(--ink);text-align:left;cursor:pointer;transition:box-shadow .2s,background .2s}
-.chips button::after{content:"";position:absolute;right:-6px;top:50%;width:11px;height:11px;margin-top:-6px;border-radius:50%;background:var(--bg);border-left:1px solid #2c2940}
+.chips button{--vc:var(--acc);flex:none;position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-height:52px;padding:7px 16px 7px 15px;border:1px solid #2c2940;border-left:3px solid var(--vc);border-radius:10px;background:linear-gradient(180deg,#1d1a2b,#141220);color:var(--ink);text-align:left;cursor:pointer;transition:box-shadow .2s,background .2s}
+.chips button::after{content:"";position:absolute;right:9px;top:8px;bottom:8px;border-left:1px dashed rgba(255,255,255,.16)}
+.chips button{padding-right:22px}
+.chips button.al{padding-right:16px}.chips button.al::after{display:none}
+.chips button[aria-pressed=true]::after{border-color:rgba(0,0,0,.28)}
 .chips button small{font:800 10px/1 Inter,sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:var(--vc)}
 .chips button span{font:400 17px/1.05 Anton,Impact,sans-serif;letter-spacing:.9px;text-transform:uppercase;white-space:nowrap}
 .chips button.al{justify-content:center}
@@ -205,8 +208,8 @@ const V={
  rog:{n:"Rogers Arena",s:"Rogers",cy:"Vancouver",city:"YVR",place:"Vancouver, BC",tz:"PT",u:"https://rogersarena.com/events/"},
  bar:{n:"Barclays Center",s:"Barclays",cy:"Brooklyn",city:"NYC",place:"Brooklyn, NY",tz:"ET",until:"2026-12-31",u:"https://www.barclayscenter.com/events"},
  nj:{n:"NJPAC",s:"NJPAC",cy:"Newark",city:"NJ",place:"Newark, NJ",tz:"ET",u:"https://www.njpac.org/tickets-events/"},
- atl:{n:"City Winery Atlanta",s:"City Winery",cy:"Atlanta",city:"ATL",place:"Atlanta, GA",tz:"ET"},
- nyc:{n:"City Winery New York",s:"City Winery",cy:"New York",city:"NYC",place:"New York, NY",tz:"ET"}
+ atl:{n:"City Winery Atlanta",s:"City Winery",cy:"Atlanta",vn:"City Winery",city:"ATL",place:"Atlanta, GA",tz:"ET"},
+ nyc:{n:"City Winery New York",s:"City Winery",cy:"New York",vn:"City Winery",city:"NYC",place:"New York, NY",tz:"ET"}
 };
 const VC={pru:"#ff4d6d",rog:"#3ee0ff",bar:"#f5f5f5",nj:"#ffd400",atl:"#c77dff",nyc:"#ff9f1c"};
 const TL={hockey:"Hockey",basketball:"Basketball",concert:"Concert",show:"Show",festival:"Festival"};
@@ -237,7 +240,7 @@ function card(e,i,hero){
  return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span>${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${e.n.length>24?" xs":e.n.length>16?" sm":""}">${esc(e.n)}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div>${stubNames(e)?`<div class="tm">${esc(stubNames(e))}</div>`:""}<div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
 }
 function chips(){
- document.getElementById("chips").innerHTML=Object.entries(V).map(([k,v])=>k==="all"?`<button class="al" data-v="all" aria-pressed="${k===cur}"><span>All venues</span></button>`:`<button data-v="${k}" aria-pressed="${k===cur}" style="--vc:${VC[k]||"#ffd400"}" aria-label="${esc(v.n)}"><small>${esc(v.cy||v.city)}</small><span>${esc(v.s||v.n)}</span></button>`).join("");
+ document.getElementById("chips").innerHTML=Object.entries(V).map(([k,v])=>k==="all"?`<button class="al" data-v="all" aria-pressed="${k===cur}"><span>All venues</span></button>`:`<button data-v="${k}" aria-pressed="${k===cur}" style="--vc:${VC[k]||"#ffd400"}" aria-label="${esc(v.n)}"><small>${esc(v.cy||v.city)}</small><span>${esc(v.vn||v.n)}</span></button>`).join("");
 }
 function render(){
  const list=EV.map((e,i)=>({...e,i})).filter(e=>e.d>=today&&(cur==="all"||e.v===cur)).filter(e=>!(V[e.v]?.until&&e.d>V[e.v].until));
