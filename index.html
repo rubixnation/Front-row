@@ -317,6 +317,7 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 .lp.lpw .lr .tkt{min-height:46px;padding:0 20px;font-size:13.5px}
 .lr .vp.aw{background:#2de2ff}
 @media(max-width:520px){.lr .tkt{padding:0 12px;font-size:11px;letter-spacing:1px}.lp.lpw .lr .tkt{padding:0 13px;font-size:12px}.lp.lpw .lr.ar{grid-template-columns:58px 1fr auto;gap:10px}}
+.ml{display:inline-block;width:.86em;height:.86em;vertical-align:-.1em;margin-left:.3em;flex:none;filter:drop-shadow(0 0 1px rgba(255,255,255,.55))}
 .lr .lacts{font-size:12.5px;font-weight:700;color:#1b6f80;margin-top:4px;line-height:1.35}
 .lpw .lr .lacts{font-size:14.5px}
 .lm.lg{margin-top:34px;padding-top:18px;border-top:1px dashed rgba(45,226,255,.35)}
@@ -343,7 +344,7 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 const V={
  all:{n:"All venues",city:""},
  pru:{n:"Prudential Center",s:"Prudential",cy:"Newark",city:"NJ",place:"Newark, NJ",tz:"ET",u:"https://www.prucenter.com/events"},
- rog:{n:"Rogers Arena",s:"Rogers",cy:"Vancouver",city:"YVR",place:"Vancouver, BC",tz:"PT",u:"https://rogersarena.com/events/"},
+ rog:{n:"Rogers Arena",ca:1,s:"Rogers",cy:"Vancouver",city:"YVR",place:"Vancouver, BC",tz:"PT",u:"https://rogersarena.com/events/"},
  bar:{n:"Barclays Center",s:"Barclays",cy:"Brooklyn",city:"NYC",place:"Brooklyn, NY",tz:"ET",until:"2026-12-31",list:1,u:"https://www.barclayscenter.com/events"},
  nj:{n:"NJPAC",s:"NJPAC",cy:"Newark",city:"NJ",place:"Newark, NJ",tz:"ET",u:"https://www.njpac.org/tickets-events/"},
  atl:{n:"City Winery Atlanta",s:"City Winery",cy:"Atlanta",vn:"City Winery",city:"ATL",place:"Atlanta, GA",tz:"ET"},
@@ -378,10 +379,10 @@ function art(e,id){
 function when(d){const n=Math.round((dt(d)-dt(today))/864e5);return n<=0?"Today":n===1?"Tomorrow":"In "+n+" days"}
 function card(e,i,hero){
  const v=V[e.v]||{};
- return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span>${isNew(e)?`<span class="nw">Just announced</span>`:""}${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${e.n.length>24?" xs":e.n.length>16?" sm":""}">${esc(e.n)}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div>${stubNames(e)?`<div class="tm">${esc(stubNames(e))}</div>`:""}<div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
+ return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)}${v.ca?ML:""} · ${esc(TL[e.t]||"Event")}</span>${isNew(e)?`<span class="nw">Just announced</span>`:""}${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${e.n.length>24?" xs":e.n.length>16?" sm":""}">${esc(e.n)}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div>${stubNames(e)?`<div class="tm">${esc(stubNames(e))}</div>`:""}<div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}${v.ca?ML:""}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
 }
 function chips(){
- const nav=document.getElementById("chips");nav.innerHTML=Object.entries(V).filter(([k,v])=>!(v.until&&today>v.until&&!v.list)).map(([k,v])=>k==="all"?`<button class="al" data-v="all" aria-pressed="${k===cur}"><span>All venues</span></button>`:`<button data-v="${k}" aria-pressed="${k===cur}" style="--vc:${VC[k]||"#ffd400"}" aria-label="${esc(v.n)}"><small>${esc(v.cy||v.city)}</small><span>${esc(v.vn||v.n)}</span></button>`).join("");
+ const nav=document.getElementById("chips");nav.innerHTML=Object.entries(V).filter(([k,v])=>!(v.until&&today>v.until&&!v.list)).map(([k,v])=>k==="all"?`<button class="al" data-v="all" aria-pressed="${k===cur}"><span>All venues</span></button>`:`<button data-v="${k}" aria-pressed="${k===cur}" style="--vc:${VC[k]||"#ffd400"}" aria-label="${esc(v.n)}"><small>${esc(v.cy||v.city)}${v.ca?ML:""}</small><span>${esc(v.vn||v.n)}</span></button>`).join("");
  sizeChips();
 }
 function sizeChips(){
@@ -447,7 +448,7 @@ function week(list){
 }
 function marquee(){
  const up=EV.filter(e=>e.d>=today&&!(V[e.v]?.until&&e.d>V[e.v].until)).slice(0,6);
- const line=up.map(e=>`<b>${esc(when(e.d))}</b> ★ ${esc(dn(e))} · ${esc(V[e.v]?.n||"")} ${esc(e.time)}`).join(" &nbsp;&nbsp; ");
+ const line=up.map(e=>`<b>${esc(when(e.d))}</b> ★ ${esc(dn(e))} · ${esc(V[e.v]?.n||"")}${V[e.v]?.ca?ML:""} ${esc(e.time)}`).join(" &nbsp;&nbsp; ");
  const t=line||"Nothing on the board yet";
  TKT=t;runTk();
  const fut=EV.filter(e=>e.d>=today&&!(V[e.v]?.until&&e.d>V[e.v].until));
@@ -491,7 +492,7 @@ function fitNames(root){
 }
 function open(i){
  const e=EV[i],v=V[e.v]||{};
- document.getElementById("sin").innerHTML=`<div class="art">${art(e,"s"+i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span><div class="nm">${esc(dn(e))}</div></div><dl><dt>When</dt><dd>${esc(fmt(e.d,{weekday:"long",month:"long",day:"numeric"}))}</dd><dt>Starts</dt><dd>${esc(e.time)} (local)</dd><dt>Where</dt><dd>${esc(v.n)}, ${esc(v.place)}</dd>${visLine(e)}${e.s?`<dt>Details</dt><dd>${esc(e.s)}</dd>`:""}${e.warn?`<dt>Note</dt><dd>${esc(e.warn)}</dd>`:""}</dl>${links(e,v)}<button class="x" id="cls">Close</button>`;
+ document.getElementById("sin").innerHTML=`<div class="art">${art(e,"s"+i)}<span class="tag">${esc(v.city)}${v.ca?ML:""} · ${esc(TL[e.t]||"Event")}</span><div class="nm">${esc(dn(e))}</div></div><dl><dt>When</dt><dd>${esc(fmt(e.d,{weekday:"long",month:"long",day:"numeric"}))}</dd><dt>Starts</dt><dd>${esc(e.time)} (local)</dd><dt>Where</dt><dd>${esc(v.n)}, ${esc(v.place)}${v.ca?ML:""}</dd>${visLine(e)}${e.s?`<dt>Details</dt><dd>${esc(e.s)}</dd>`:""}${e.warn?`<dt>Note</dt><dd>${esc(e.warn)}</dd>`:""}</dl>${links(e,v)}<button class="x" id="cls">Close</button>`;
  document.getElementById("sheet").classList.add("on");
  fitNames(document.getElementById("sin"));
  document.getElementById("cls").focus();
@@ -549,14 +550,14 @@ function wrender(){
  document.getElementById("lph").textContent="Just Announced";
  const it=wItems(),b=document.getElementById("lpb");
  document.getElementById("lps").innerHTML=it.length?`<i>${it.length}</i> ${it.length===1?"event":"events"} · announced in the last 30 days`:"Announced in the last 30 days";
- if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><div class="wst">Stay tuned</div><p>The freshest event announcements at your venues land here first.</p><div class="wwl">On the watch</div><div class="wvs">${["pru","rog","bar","nj","atl","nyc"].map(k=>`<button class="wv" type="button" data-go="${k}" style="--vc:${VC[k]}" aria-label="Open ${esc(V[k].n)}"><small>${esc(V[k].cy)}</small><span>${esc(V[k].vn||V[k].n)}</span></button>`).join("")}</div><p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
+ if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><div class="wst">Stay tuned</div><p>The freshest event announcements at your venues land here first.</p><div class="wwl">On the watch</div><div class="wvs">${["pru","rog","bar","nj","atl","nyc"].map(k=>`<button class="wv" type="button" data-go="${k}" style="--vc:${VC[k]}" aria-label="Open ${esc(V[k].n)}"><small>${esc(V[k].cy)}${V[k].ca?ML:""}</small><span>${esc(V[k].vn||V[k].n)}</span></button>`).join("")}</div><p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
  const y=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1),yd=y.getFullYear()+"-"+pad(y.getMonth()+1)+"-"+pad(y.getDate());
  const w6=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6),wd=w6.getFullYear()+"-"+pad(w6.getMonth()+1)+"-"+pad(w6.getDate());
  let h="",g="";
  for(const x of it){
   if(x.added!==g){g=x.added;const md=fmt(g,{month:"short",day:"numeric"}),rec=g===today||g===yd||g>=wd;h+=`<div class="lm">${esc(g===today?"Today":g===yd?"Yesterday":rec?fmt(g,{weekday:"long"}):md)}<small>${rec?"Announced "+esc(md):"Announced"}</small></div>`}
   if(x.k==="ar"){h+=arRow(x.A,x.s,true);continue}
-  const v=V[x.v]||{},vp=`<span class="vp" style="--vc:${VC[x.v]||"#ffd400"}">${esc(v.n||"")}</span>`;
+  const v=V[x.v]||{},vp=`<span class="vp" style="--vc:${VC[x.v]||"#ffd400"}">${esc(v.n||"")}${v.ca?ML:""}</span>`;
   const ds=`<div class="ds"><span class="w">${esc(fmt(x.d,{month:"short"}))}</span><span class="n">${esc(String(dt(x.d).getDate()))}</span></div>`;
   if(x.k==="ev"){const e=x.e;h+=`<button class="lr" type="button" data-ev="${x.i}">${ds}<div><div class="ln">${esc(dn(e))}</div><div class="lmeta">${esc(fmt(e.d,{weekday:"short"}))} · ${esc(e.time||"")}</div>${vp}</div></button>`}
   else{const r=x.r,ok=LOK[x.v]&&LOK[x.v].test(r.u||""),tag=ok?"a":"div";
@@ -582,6 +583,7 @@ const ARW=`<span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d=
 function arUrl(u){try{const x=new URL(String(u||""));return x.protocol==="https:"?x.href:""}catch(e){return""}}
 const AWOK=c=>/^(us|usa|u\.s\.a?\.?|united states( of america)?|canada|ca)$/i.test(String(c||"").trim());
 function arList(){return ((AR&&AR.artists)||[]).filter(A=>A&&A.name)}
+const ML=`<svg class="ml" viewBox="-2015 -2000 4030 4030" role="img" aria-label="Canada"><path fill="#D52B1E" d="m-90 2030 45-863a95 95 0 0 0-111-98l-859 151 116-320a65 65 0 0 0-20-73l-941-762 212-99a65 65 0 0 0 34-79l-186-572 542 115a65 65 0 0 0 73-38l105-247 423 454a65 65 0 0 0 111-57l-204-1052 327 189a65 65 0 0 0 91-27l332-652 332 652a65 65 0 0 0 91 27l327-189-204 1052a65 65 0 0 0 111 57l423-454 105 247a65 65 0 0 0 73 38l542-115-186 572a65 65 0 0 0 34 79l212 99-941 762a65 65 0 0 0-20 73l116 320-859-151a95 95 0 0 0-111 98l45 863z"/></svg>`;
 function isG(A){return A&&A.kind==="genre"}
 function arTitle(A,s){return s.title||(isG(A)?"":A.name)}
 function arUniq(sh){const k=new Set();for(const x of sh)k.add(x.s.date+"|"+(x.s.time||"")+"|"+(x.s.venue||x.s.city||x.A.name));return k.size}
@@ -592,8 +594,8 @@ function arRow(A,s,tag){
  const u=arUrl(s.url),ds=`<div class="ds"><span class="w">${esc(fmt(s.date,{month:"short"}))}</span><span class="n">${esc(String(dt(s.date).getDate()))}</span></div>`;
  const st=(isNew(s)&&!tag?`<span class="bg nw">Just announced</span>`:"")+(s.status?`<span class="bg ${BG[s.status]||"nt"}">${esc(s.status)}</span>`:"")+(s.note?`<span class="bg nt">${esc(s.note)}</span>`:"");
  const ttl=s.title||"";const top=tag?esc(isG(A)?(ttl||s.venue||"Freestyle show"):A.name):esc(ttl||s.venue||s.city||"Venue to come");const plc=[s.city,s.region||s.country].filter(Boolean).join(", ");const vline=ttl&&!tag?[s.venue,plc].filter(Boolean).join(", "):plc;
- const meta=tag?[arMeta(s),arWhere(s)].filter(Boolean).map(esc).join(" · "):[arMeta(s),vline].filter(Boolean).map(esc).join(" · ");const acts=s.acts?`<div class="lacts">${esc(s.acts)}</div>`:"";
- return `<div class="lr ar${s.status==="SOLD OUT"?" sold":""}">${ds}<div><div class="ln">${top}</div><div class="lmeta">${meta}</div>${acts}${tag?`<span class="vp aw">${isG(A)?"Freestyle":"Artist watch"}</span>`:""}${st}</div>${u?`<a class="tkt" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Tickets for ${esc(A.name)} on ${esc(fmt(s.date,{month:"long",day:"numeric"}))}">Tickets</a>`:"<span></span>"}</div>`;
+ const meta=tag?[arMeta(s),arWhere(s)].filter(Boolean).map(esc).join(" · "):[arMeta(s),vline].filter(Boolean).map(esc).join(" · ");const CAN=s.country==="Canada"&&(s.city||s.region)?ML:"";const acts=s.acts?`<div class="lacts">${esc(s.acts)}</div>`:"";
+ return `<div class="lr ar${s.status==="SOLD OUT"?" sold":""}">${ds}<div><div class="ln">${top}</div><div class="lmeta">${meta}${CAN}</div>${acts}${tag?`<span class="vp aw">${isG(A)?"Freestyle":"Artist watch"}</span>`:""}${st}</div>${u?`<a class="tkt" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Tickets for ${esc(A.name)} on ${esc(fmt(s.date,{month:"long",day:"numeric"}))}">Tickets</a>`:"<span></span>"}</div>`;
 }
 function awUpdate(){
  const c=document.getElementById("awc"),b=document.getElementById("aw"),as=arList().filter(A=>!isG(A)),sh=arShows(),nx=sh[0],sn=arUniq(sh);
@@ -631,7 +633,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17t";let EVU="";
+const BUILD="2026-12-17u";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  loadArtists();
