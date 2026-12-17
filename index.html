@@ -65,6 +65,7 @@ main{padding:4px 18px 40px;max-width:900px;margin:0 auto}
 .sheet dl{display:grid;grid-template-columns:auto 1fr;gap:8px 14px;padding:16px 18px;margin:0}
 .sheet dt{color:var(--mute);font-size:14px}.sheet dd{margin:0;font-weight:600}
 .sheet .rp{display:flex;align-items:center;justify-content:center;margin:0 18px 10px;min-height:48px;border-radius:14px;border:2px solid var(--acc);color:var(--acc);font-weight:800;text-decoration:none}
+.sheet .links{display:flex;flex-direction:column;gap:10px;margin:0 18px 10px}.sheet .links .rp{margin:0}.sheet .rp2{border-color:var(--line,rgba(255,255,255,.25));color:inherit;font-weight:600}
 .sheet .x{margin:0 18px 18px;width:calc(100% - 36px);min-height:48px;border:0;border-radius:14px;background:var(--acc);color:#111;font:800 16px Inter,sans-serif}
 footer{color:var(--mute);font-size:13px;padding:10px 18px 30px;max-width:900px;margin:0 auto}
 @keyframes up{from{transform:translateY(40px);opacity:.4}}
@@ -130,7 +131,7 @@ header:before{content:"";position:absolute;inset:-40% -20% auto -20%;height:140%
 .seats{position:relative;display:block;width:100%;height:auto;margin-top:8px}
 .seats .st{fill:none;stroke:#f107a3;stroke-width:5;stroke-linejoin:round;filter:drop-shadow(0 0 5px rgba(241,7,163,.9))}
 .seats .st.me{fill:#ffd400;stroke:#ffd400;filter:drop-shadow(0 0 10px rgba(255,212,0,1))}
-.art .nm{overflow-wrap:anywhere;hyphens:auto;max-width:100%}
+.art .nm{overflow-wrap:normal;word-break:normal;hyphens:manual;max-width:100%}
 .art .nm.sm{font-size:23px}.art .nm.xs{font-size:19px}
 .hero .art .nm.sm{font-size:32px}.hero .art .nm.xs{font-size:26px}
 .p .art{padding:14px 14px 16px}
@@ -232,9 +233,9 @@ function render(){
  const m=document.getElementById("main");
  let h="";
  const NJCAL=`<button class="cta" data-list="nj"><span>Browse NJPAC's 2027 calendar<small>Everything advertised at NJPAC so far</small></span><span>→</span></button>`;
- if(cur==="nj"){if(!list.length){m.innerHTML=NJCAL+`<div class="empty" style="margin-top:10px">No NJPAC seats reserved yet. Once you book a show, tell me and it shows up here.</div>`;return}h+=NJCAL}
+ if(cur==="nj"){if(!list.length){m.innerHTML=NJCAL+`<div class="empty" style="margin-top:10px">No NJPAC seats reserved yet.</div>`;return}h+=NJCAL}
  const CWCAL=`<button class="cta" data-list="atl"><span>Browse City Winery Atlanta's calendar<small>Every show listed, sold-outs marked</small></span><span>→</span></button>`;
- if(cur==="atl"){if(!list.length){m.innerHTML=CWCAL+`<div class="empty" style="margin-top:10px">No tables booked yet. Once you reserve one, tell me and it shows up here.</div>`;return}h+=CWCAL}
+ if(cur==="atl"){if(!list.length){m.innerHTML=CWCAL+`<div class="empty" style="margin-top:10px">No tables booked yet.</div>`;return}h+=CWCAL}
  if(!list.length){m.innerHTML=`<div class="empty" style="margin-top:14px">Nothing coming up here right now.</div>`;return}
  h+=`<section class="hero"><div class="lab">Next up</div>${card(list[0],list[0].i,1)}</section>`;
  const days=[...new Set(list.map(e=>e.d))];
@@ -250,6 +251,7 @@ function render(){
  }
  m.innerHTML=h;
  week(list);
+ fitNames(m);
 }
 let TKT="",WKL=[],rT;
 function runTk(){
@@ -264,8 +266,8 @@ function runTk(){
  void tk.offsetWidth;
  tk.style.animation=`tick ${Math.max(18,Math.round(w*n/70))}s linear infinite`;
 }
-addEventListener("resize",()=>{clearTimeout(rT);rT=setTimeout(()=>{runTk();week(WKL)},200)});
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(runTk);
+addEventListener("resize",()=>{clearTimeout(rT);rT=setTimeout(()=>{runTk();week(WKL);fitNames()},200)});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{runTk();fitNames()});
 function week(list){
  WKL=list;const box=(document.getElementById("wk").clientWidth||400)-36;
  const cnt=Math.min(21,Math.max(7,Math.floor((box+8)/72)));
@@ -285,10 +287,27 @@ function marquee(){
  document.getElementById("stats").innerHTML=`<span><i>${fut.length}</i> shows</span><span><i>${ven}</i> venues</span><span><i>${wk}</i> this week</span>`;
 }
 function fmtISO(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
+function links(e,v){
+ const ev=/^https:\/\//.test(e.u||"")?e.u:"",vu=/^https:\/\//.test(v.u||"")?v.u:"";
+ let h="";
+ if(ev)h+=`<a class="rp" href="${esc(ev)}" target="_blank" rel="noopener">Event page</a>`;
+ if(vu&&vu!==ev)h+=`<a class="rp rp2" href="${esc(vu)}" target="_blank" rel="noopener">${esc(v.n)} venue info</a>`;
+ return h?`<div class="links">${h}</div>`:"";
+}
+function fitNames(root){
+ (root||document).querySelectorAll(".art .nm").forEach(el=>{
+  el.style.fontSize="";
+  let fs=parseFloat(getComputedStyle(el).fontSize),lh=parseFloat(getComputedStyle(el).lineHeight)||fs*1.05;
+  const maxH=()=>parseFloat(getComputedStyle(el).fontSize)*1.05*3+2;
+  let n=0;
+  while(fs>13&&n<40&&(el.scrollWidth>el.clientWidth+1||el.offsetHeight>maxH())){fs-=1;el.style.fontSize=fs+"px";n++}
+ });
+}
 function open(i){
  const e=EV[i],v=V[e.v]||{};
- document.getElementById("sin").innerHTML=`<div class="art">${art(e,"s"+i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span><div class="nm">${esc(e.n)}</div></div><dl><dt>When</dt><dd>${esc(fmt(e.d,{weekday:"long",month:"long",day:"numeric"}))}</dd><dt>Starts</dt><dd>${esc(e.time)} (local)</dd><dt>Where</dt><dd>${esc(v.n)}, ${esc(v.place)}</dd>${e.s?`<dt>Details</dt><dd>${esc(e.s)}</dd>`:""}${e.warn?`<dt>Note</dt><dd>${esc(e.warn)}</dd>`:""}</dl>${(e.u||v.u)?`<a class="rp" href="${esc(/^https:\/\//.test(e.u||"")?e.u:v.u)}" target="_blank" rel="noopener">See the real poster on the venue's site</a>`:""}<button class="x" id="cls">Close</button>`;
+ document.getElementById("sin").innerHTML=`<div class="art">${art(e,"s"+i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span><div class="nm">${esc(e.n)}</div></div><dl><dt>When</dt><dd>${esc(fmt(e.d,{weekday:"long",month:"long",day:"numeric"}))}</dd><dt>Starts</dt><dd>${esc(e.time)} (local)</dd><dt>Where</dt><dd>${esc(v.n)}, ${esc(v.place)}</dd>${e.s?`<dt>Details</dt><dd>${esc(e.s)}</dd>`:""}${e.warn?`<dt>Note</dt><dd>${esc(e.warn)}</dd>`:""}</dl>${links(e,v)}<button class="x" id="cls">Close</button>`;
  document.getElementById("sheet").classList.add("on");
+ fitNames(document.getElementById("sin"));
  document.getElementById("cls").focus();
 }
 function close(){document.getElementById("sheet").classList.remove("on")}
