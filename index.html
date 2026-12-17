@@ -193,17 +193,22 @@ button.cta{width:100%;border:0;text-align:left;cursor:pointer}
 .chips button{min-height:58px;gap:4px}
 .chips button small{font:800 9.5px/1 Inter,sans-serif;letter-spacing:1.6px;padding:3px 7px;border:1.5px solid var(--vc);border-radius:999px;background:color-mix(in srgb,var(--vc) 14%,transparent);box-shadow:0 0 8px color-mix(in srgb,var(--vc) 40%,transparent)}
 .chips button[aria-pressed=true] small{color:#111;border-color:rgba(0,0,0,.55);background:rgba(0,0,0,.08);box-shadow:none}
-.wn{position:relative;display:flex;align-items:center;gap:10px;width:100%;margin-top:12px;min-height:46px;padding:8px 18px;border:2px solid #f107a3;border-radius:10px;background:linear-gradient(90deg,rgba(241,7,163,.22),rgba(241,7,163,.06));color:#fff;text-align:left;cursor:pointer;box-shadow:0 0 14px rgba(241,7,163,.5),inset 0 0 12px rgba(241,7,163,.2)}
+.wn{position:relative;display:flex;flex-direction:column;align-items:stretch;gap:8px;width:100%;margin-top:12px;min-height:46px;padding:11px 22px 12px;border:2px solid #f107a3;border-radius:10px;background:linear-gradient(90deg,rgba(241,7,163,.22),rgba(241,7,163,.06));color:#fff;text-align:left;cursor:pointer;box-shadow:0 0 14px rgba(241,7,163,.5),inset 0 0 12px rgba(241,7,163,.2)}
 .wn::before,.wn::after{content:"";position:absolute;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:#0b0a12;border:2px solid #f107a3}
 .wn::before{left:-9px;clip-path:inset(0 0 0 50%)}.wn::after{right:-9px;clip-path:inset(0 50% 0 0)}
-.wn .wl{white-space:nowrap;font:400 20px/1 Anton,sans-serif;letter-spacing:1.2px;text-transform:uppercase;text-shadow:0 0 10px rgba(241,7,163,.9)}
+.wn .wl{display:flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;font:400 25px/1 Anton,sans-serif;letter-spacing:3px;text-transform:uppercase;text-shadow:0 0 10px rgba(241,7,163,.9)}
+.wn .wl::before,.wn .wl::after{content:"";flex:1;min-width:14px;height:2px;border-radius:2px;background:linear-gradient(90deg,rgba(241,7,163,0),#f107a3);box-shadow:0 0 8px rgba(241,7,163,.8)}
+.wn .wl::after{background:linear-gradient(90deg,#f107a3,rgba(241,7,163,0))}
 .wn .wl i{font-style:normal;color:#ffd400}
-.wn .wc{flex:1;font:800 11px/1.2 Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#ffd9f2}
-.wn .wc b{display:inline-block;min-width:22px;margin-right:6px;padding:4px 7px;border-radius:999px;background:#f107a3;color:#fff;text-align:center;box-shadow:0 0 10px rgba(241,7,163,.8)}
-.wn .wa{font:800 18px/1 Inter,sans-serif;color:#f107a3}
-.wn .wc b.st{min-width:0;padding:4px 9px;letter-spacing:1.6px;animation:wnp 2.8s ease-in-out infinite}
+.wn .wc{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 8px;min-width:0;font:800 11px/1.2 Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#ffd9f2}
+.wn .wc.f{flex-wrap:nowrap}
+.wn .wc .wt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#fff}
+.wn .wc .wd{flex:none;white-space:nowrap;color:#ffd400}
+.wn .wc b{flex:none;display:inline-block;padding:4px 9px;white-space:nowrap;letter-spacing:1.6px;animation:wnp 2.8s ease-in-out infinite;border-radius:999px;background:#f107a3;color:#fff;text-align:center;box-shadow:0 0 10px rgba(241,7,163,.8)}
+.wn .wa{flex:none;font:800 16px/1 Inter,sans-serif;color:#f107a3}
+
 @keyframes wnp{0%,100%{box-shadow:0 0 6px rgba(241,7,163,.55)}50%{box-shadow:0 0 16px rgba(241,7,163,1),0 0 26px rgba(241,7,163,.45)}}
-@media(max-width:520px){.wn{flex-wrap:wrap;row-gap:7px;padding:10px 18px}.wn .wl{flex:1}.wn .wa{order:2}.wn .wc{order:3;flex-basis:100%;font-size:10.5px;letter-spacing:1.1px}}
+@media(max-width:520px){.wn .wl{font-size:23px;letter-spacing:2.4px}.wn .wc{font-size:10.5px;letter-spacing:1.1px}}
 .art .nw{position:absolute;top:44px;left:12px;z-index:2;padding:4px 9px;border-radius:6px;background:#f107a3;color:#fff;font:800 11px/1 Inter,sans-serif;letter-spacing:1.6px;text-transform:uppercase;box-shadow:0 0 12px rgba(241,7,163,.85)}
 .lr .bg.nw{background:#f107a3;color:#fff;margin-right:6px}
 button.lr{display:grid;width:100%;border:0;font:inherit;text-align:left;cursor:pointer}
@@ -220,7 +225,7 @@ button.lr{display:grid;width:100%;border:0;font:inherit;text-align:left;cursor:p
 .lp .wem .wv small{font:800 9px/1 Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:var(--vc)}
 .lp .wem .wv span{font:400 15px/1 Anton,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#fff}
 .lp .wem .wnt{margin:16px auto 0;font-size:12px;color:var(--mute)}
-@media(prefers-reduced-motion:reduce){.lp .wem .ws,.wn .wc b.st{animation:none}}
+@media(prefers-reduced-motion:reduce){.lp .wem .ws,.wn .wc b{animation:none}}
 </style>
 </head>
 <body>
@@ -230,7 +235,7 @@ button.lr{display:grid;width:100%;border:0;font:inherit;text-align:left;cursor:p
 <svg class="seats" viewBox="0 0 1000 70" aria-hidden="true"><g transform="translate(40.0 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(123.6 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(207.2 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(290.8 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(374.4 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(458.0 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st me"/><path d="M-36 52H36V66H-36Z" class="st me"/></g><g transform="translate(541.6 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(625.2 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(708.8 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(792.4 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(876.0 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(959.6 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><path transform="translate(458 28) scale(1.3)" d="M0-10L[REDACTED-PAN]Z" fill="#111"/></svg>
 <div class="marq" aria-live="off"><div class="tk" id="tk"><span>Loading tonight's lineup…</span></div></div>
 <div class="stats" id="stats"></div>
-<button class="wn" id="wn" type="button"><span class="wl"><i>★</i> Just Announced</span><span class="wc" id="wnc">Checking…</span><span class="wa" aria-hidden="true">→</span></button>
+<button class="wn" id="wn" type="button"><span class="wl"><i>★</i>Just Announced<i>★</i></span><span class="wc" id="wnc">Checking…</span></button>
 </header>
 <nav class="chips" id="chips" aria-label="Venues"></nav>
 <nav class="wk" id="wk" aria-label="This week"></nav>
@@ -417,13 +422,15 @@ function lrender(){
  b.innerHTML=h;
 }
 function wItems(){
+ if(location.hash==="#preview-new"){return ["Def Leppard","Phoebe Bridgers","Nickelback"].map(p=>{const i=EV.findIndex(e=>String(e.n).startsWith(p)&&e.d>=today);return i<0?null:{k:"ev",i,e:EV[i],d:EV[i].d,added:today,v:EV[i].v}}).filter(Boolean)}
  const a=EV.map((e,i)=>({k:"ev",i,e,d:e.d,added:String(e.added).slice(0,10),v:e.v})).filter(x=>isNew(x.e)&&x.d>=today&&!(V[x.v]?.until&&x.d>V[x.v].until));
  for(const k of ["nj","atl","nyc"])for(const r of ((LS&&LS[k]&&LS[k].rows)||[]))if(isNew(r)&&r.d>=today)a.push({k:"ls",r,d:r.d,added:String(r.added).slice(0,10),v:k});
  return a.sort((x,y)=>x.added<y.added?1:x.added>y.added?-1:x.d<y.d?-1:x.d>y.d?1:0);
 }
 function wnUpdate(){
  const n=wItems().length,b=document.getElementById("wn");
- document.getElementById("wnc").innerHTML=n?`<b>${n}</b>new ${n===1?"event":"events"}`:`<b class="st">Stay tuned</b>Newest events land here first`;
+ const c=document.getElementById("wnc"),top=n?wItems()[0]:null;c.classList.toggle("f",!!n);
+ c.innerHTML=n?`<b>${n} new</b><span class="wt">${esc(top.k==="ev"?top.e.n:top.r.n)}</span><span class="wd">· ${esc(fmt(top.d,{month:"short",day:"numeric"}))}</span><span class="wa" aria-hidden="true">→</span>`:`<b>Stay tuned</b><span>Newest events land here first <span class="wa" aria-hidden="true">→</span></span>`;
  b.setAttribute("aria-label",n?`Just Announced: ${n} new ${n===1?"event":"events"} in the last 30 days`:"Just Announced: stay tuned, the newest event announcements land here first");
  if(lcur==="new"&&document.getElementById("lp").classList.contains("on"))wrender();
 }
@@ -463,7 +470,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17m";let EVU="";
+const BUILD="2026-12-17n";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(EVU&&j.updated+JSON.stringify(j.events)!==EVU)loadEvents()}).catch(()=>{});
