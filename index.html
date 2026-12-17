@@ -288,6 +288,16 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 .lp.lpw .lf{font-size:15.5px}
 }
 @media(max-width:520px){.lp.lpw .wem .wst{font-size:16px}.lp.lpw .wem p{font-size:16.5px;max-width:330px}.lp.lpw .wem .wwl{font-size:14px;padding:9px 20px}.lp.lpw .wem .wv span{font-size:18.5px}.lp.lpw .wem .wv small{font-size:10.5px}.lp.lpw .wem .wnt{font-size:13.5px}.lp.lpw .top h2{font-size:36px}.lp.lpw .top .ls{font-size:12px}}
+
+/* every venue button: same size in both states, full neon edge in its own colour */
+.chips button:not(.al){border:1.5px solid color-mix(in srgb,var(--vc) 62%,transparent);border-left:3px solid var(--vc);box-shadow:0 0 10px color-mix(in srgb,var(--vc) 38%,transparent),inset 0 0 8px -4px color-mix(in srgb,var(--vc) 55%,transparent)}
+.chips button:not(.al)[aria-pressed=true]{border:1.5px solid var(--vc);border-left:3px solid var(--vc);box-shadow:0 0 12px color-mix(in srgb,var(--vc) 55%,transparent)}
+.chips button[data-v=bar]{border-color:rgba(255,255,255,.7);border-left-color:#fff;box-shadow:0 0 10px rgba(255,255,255,.4),inset 0 0 8px -4px rgba(255,255,255,.6)}
+.chips button[data-v=bar][aria-pressed=true]{border-color:#fff;box-shadow:0 0 12px rgba(255,255,255,.6)}
+.chips button.al{border:1.5px solid rgba(241,7,163,.55);box-shadow:0 0 10px rgba(241,7,163,.3)}
+.chips button.al[aria-pressed=true]{box-shadow:0 0 12px color-mix(in srgb,var(--vc) 55%,transparent)}
+.lp .wem button.wv{border:1.5px solid color-mix(in srgb,var(--vc) 62%,transparent);border-left:3px solid var(--vc);box-shadow:0 0 10px color-mix(in srgb,var(--vc) 32%,transparent)}
+.lp .wem button.wv[data-go=bar]{border-color:rgba(255,255,255,.7);border-left-color:#fff;box-shadow:0 0 10px rgba(255,255,255,.35)}
 </style>
 </head>
 <body>
