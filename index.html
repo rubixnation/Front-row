@@ -353,6 +353,23 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 .lp .wem .wv.wa .wat>span{font:400 23px/1 Anton,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#fff;text-shadow:0 0 8px rgba(45,226,255,.8)}
 .lp.lpw .wem .wv.wa .wat>span{font-size:29px}
 .lp .wem .wv.wa .wat small{color:#2de2ff;text-transform:none;letter-spacing:.5px}
+.nwp.o{background:transparent;color:#f107a3;border:1.5px solid rgba(241,7,163,.75);box-shadow:none;text-shadow:none;padding:2px 6px 1px;opacity:.9}
+.lp .wem .wv.wa{min-height:60px;opacity:.78;gap:11px;padding-top:9px;padding-bottom:9px;border-color:rgba(45,226,255,.4);border-left-color:rgba(45,226,255,.75);background:rgba(45,226,255,.035);box-shadow:0 0 6px rgba(45,226,255,.2)}
+.lp.lpw .wem .wv.wa{min-height:68px}
+.lp .wem .wv.wa .mic{width:24px;height:24px;filter:none;opacity:.85}
+.lp .wem .wv.wa .wat>span,.lp.lpw .wem .wv.wa .wat>span{font-size:17px;letter-spacing:1.5px;color:#cfe9ef;text-shadow:none}
+.lp.lpw .wem .wv.wa .wat>span{font-size:19px}
+.lp .wem .wv.wa .wat small{font-size:11px;opacity:.85}
+.lp .lm.fyi{margin-top:44px;font-size:24px;letter-spacing:2px;-webkit-text-stroke:1px #2de2ff;text-shadow:none;opacity:.8}
+.lp.lpw .lm.fyi{font-size:28px}
+.lp .lm.fyi small{color:#8fd3e0;letter-spacing:2.5px}
+.lp .fyis{opacity:.85}
+.lp .lr.fyi,.lp.lpw .lr.fyi{min-height:48px;padding:7px 11px;margin:6px auto;background:#e3dccb;box-shadow:none}
+.lp.lpw .lr.fyi{grid-template-columns:58px 1fr auto}
+.lp .lr.fyi .ln,.lp.lpw .lr.fyi .ln{font-size:14.5px}
+.lp .lr.fyi .ds .n,.lp.lpw .lr.fyi .ds .n{font-size:24px}
+.lp .lm small .ml{width:20px;height:20px;margin:-6px 0 -6px 5px}
+#wnc .wx{margin-left:8px;font-size:.78em;opacity:.7;font-weight:600;white-space:nowrap}
 .lp .wem2,.lp.lpw .wem2{margin-top:28px}
 .lp .wem2 .wwl{margin-top:0}
 .lp .ac .nwp{margin-left:8px}
@@ -577,29 +594,29 @@ function wItems(){
  return a.sort((x,y)=>x.added<y.added?1:x.added>y.added?-1:x.d<y.d?-1:x.d>y.d?1:0);
 }
 function wnUpdate(){
- const n=wItems().length,b=document.getElementById("wn");
- const c=document.getElementById("wnc"),top=n?wItems()[0]:null;c.classList.toggle("f",!!n);
- c.innerHTML=n?`<b>${n} new</b><span class="wt">${esc(top.k==="ev"?top.e.n:top.k==="ar"?(isG(top.A)?(top.s.title||"Freestyle show"):top.A.name):top.r.n)}</span><span class="wd">· ${esc(fmt(top.d,{month:"short",day:"numeric"}))}</span><span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7"/></svg></span>`:`<b>Stay tuned</b><span>Newest events land here first <span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7"/></svg></span></span>`;
+ const all=wItems(),vi=all.filter(x=>x.k!=="ar"),xa=all.length-vi.length,n=vi.length,b=document.getElementById("wn");
+ const c=document.getElementById("wnc"),top=n?vi[0]:null;c.classList.toggle("f",!!n);
+ const ARR=`<span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7"/></svg></span>`,XA=xa?`<span class="wx">+${xa} artist ${xa===1?"date":"dates"}</span>`:"";
+ c.innerHTML=n?`<b>${n} new</b><span class="wt">${esc(top.k==="ev"?top.e.n:top.r.n)}</span><span class="wd">· ${esc(fmt(top.d,{month:"short",day:"numeric"}))}</span>${XA}${ARR}`:`<b>Stay tuned</b><span>Newest events land here first ${XA}${ARR}</span>`;
  b.setAttribute("aria-label",n?`Just Announced: ${n} new ${n===1?"event":"events"} in the last 30 days`:"Just Announced: stay tuned, the newest event announcements land here first");
  if(lcur==="new"&&document.getElementById("lp").classList.contains("on"))wrender();
 }
-const NWP=`<span class="nwp">NEW</span>`,MIC=`<svg class="mic" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5M8.5 21.5h7"/></svg>`;
+const NWP=`<span class="nwp">NEW</span>`,NWO=`<span class="nwp o">NEW</span>`,MIC=`<svg class="mic" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5M8.5 21.5h7"/></svg>`;
 function wTiles(it){
  const vn=new Set(it.filter(x=>x.v).map(x=>x.v)),as=arList().filter(A=>!isG(A)).length,sn=arUniq(arShows()),an=it.some(x=>x.k==="ar");
- return `<div class="wwl">On the watch</div><div class="wvs">${["pru","rog","bar","nj","atl","nyc"].map(k=>`<button class="wv" type="button" data-go="${k}" style="--vc:${VC[k]}" aria-label="Open ${esc(V[k].n)}">${vn.has(k)?NWP:""}<small>${esc(V[k].cy)}${V[k].ca?ML:""}</small><span>${esc(V[k].vn||V[k].n)}</span></button>`).join("")}<button class="wv wa" type="button" data-go="art" style="--vc:${AWC}" aria-label="Open Artist Watch">${an?NWP:""}${MIC}<span class="wat"><span>Artist Watch</span><small>${as} ${as===1?"artist":"artists"} · ${sn} ${sn===1?"show":"shows"}</small></span></button></div>`;
+ return `<div class="wwl">On the watch</div><div class="wvs">${["pru","rog","bar","nj","atl","nyc"].map(k=>`<button class="wv" type="button" data-go="${k}" style="--vc:${VC[k]}" aria-label="Open ${esc(V[k].n)}">${vn.has(k)?NWP:""}<small>${esc(V[k].cy)}${V[k].ca?ML:""}</small><span>${esc(V[k].vn||V[k].n)}</span></button>`).join("")}<button class="wv wa" type="button" data-go="art" style="--vc:${AWC}" aria-label="Open Artist Watch, for your information">${an?NWO:""}${MIC}<span class="wat"><span>FYI · Artist Watch</span><small>${as} ${as===1?"artist":"artists"} · ${sn} ${sn===1?"show":"shows"}</small></span></button></div>`;
 }
 function wrender(){
  const lp=document.getElementById("lp");lp.style.setProperty("--lc","#f107a3");
  document.getElementById("lph").textContent="Just Announced";
  const it=wItems(),b=document.getElementById("lpb");
- document.getElementById("lps").innerHTML=it.length?`<i>${it.length}</i> ${it.length===1?"event":"events"} · announced in the last 30 days`:"Announced in the last 30 days";
+ const vn=it.filter(x=>x.k!=="ar").length,an=it.length-vn;document.getElementById("lps").innerHTML=(vn?`<i>${vn}</i> ${vn===1?"event":"events"} · announced in the last 30 days`:"Announced in the last 30 days")+(an?` · +${an} artist ${an===1?"date":"dates"}`:"");
  if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><div class="wst">Stay tuned</div><p>The freshest event announcements and new artist dates land here first.</p>${wTiles(it)}<p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
- const y=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1),yd=y.getFullYear()+"-"+pad(y.getMonth()+1)+"-"+pad(y.getDate());
- const w6=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6),wd=w6.getFullYear()+"-"+pad(w6.getMonth()+1)+"-"+pad(w6.getDate());
+ const PR=["pru","rog","nj","bar","atl","nyc"],RK=k=>{const i=PR.indexOf(k);return i<0?99:i},cmp=(a,b)=>a.added<b.added?1:a.added>b.added?-1:a.d<b.d?-1:a.d>b.d?1:0;
+ const vi=it.filter(x=>x.k!=="ar").sort((a,b)=>RK(a.v)-RK(b.v)||cmp(a,b)),ai=it.filter(x=>x.k==="ar").sort(cmp);
  let h="",g="";
- for(const x of it){
-  if(x.added!==g){g=x.added;const md=fmt(g,{month:"short",day:"numeric"}),rec=g===today||g===yd||g>=wd;h+=`<div class="lm">${esc(g===today?"Today":g===yd?"Yesterday":rec?fmt(g,{weekday:"long"}):md)}<small>${rec?"Announced "+esc(md):"Announced"}</small></div>`}
-  if(x.k==="ar"){h+=arRow(x.A,x.s,true);continue}
+ for(const x of vi){
+  if(x.v!==g){g=x.v;const gv=V[g]||{},c=vi.filter(y=>y.v===g).length;h+=`<div class="lm" style="--lc:${VC[g]||"#ffd400"}">${esc(gv.vn||gv.n||"")}<small>${esc(gv.cy||"")}${gv.ca?ML:""} · ${c} new</small></div>`}
   const v=V[x.v]||{},vp=`<span class="vp" style="--vc:${VC[x.v]||"#ffd400"}">${esc(v.n||"")}${v.ca?ML:""}</span>`;
   const ds=`<div class="ds"><span class="w">${esc(fmt(x.d,{month:"short"}))}</span><span class="n">${esc(String(dt(x.d).getDate()))}</span></div>`;
   if(x.k==="ev"){const e=x.e;h+=`<button class="lr" type="button" data-ev="${x.i}">${ds}<div><div class="ln">${esc(dn(e))}${NWP}</div><div class="lmeta">${esc(fmt(e.d,{weekday:"short"}))} · ${esc(e.time||"")}</div>${vp}</div></button>`}
@@ -608,6 +625,7 @@ function wrender(){
    const st=r.status?`<span class="bg ${BG[r.status]||"nt"}">${esc(r.status)}</span>`:"";
    h+=`<${tag} class="lr${r.status==="SOLD OUT"?" sold":""}"${ok?` href="${esc(r.u)}" target="_blank" rel="noopener"`:""}>${ds}<div><div class="ln">${esc(r.n)}${NWP}</div><div class="lmeta">${meta}</div>${vp}${st}</div></${tag}>`}
  }
+ if(ai.length)h+=`<div class="lm fyi">FYI · Artist Watch<small>${ai.length} new artist ${ai.length===1?"date":"dates"}</small></div><div class="fyis">${ai.map(x=>arRow(x.A,x.s,true)).join("").replaceAll('class="lr ar','class="lr fyi ar')}</div>`;
  h+=`<div class="wem wem2">${wTiles(it)}</div>`;
  h+=`<p class="lf">Tap an event for details. Events from the venue calendars open on the venue's own site, and artist shows open their ticket page.</p>`;
  b.innerHTML=h;
@@ -640,7 +658,7 @@ function arRow(A,s,tag){
  const st=(isNew(s)&&!tag?`<span class="bg nw">Just announced</span>`:"")+(s.status?`<span class="bg ${BG[s.status]||"nt"}">${esc(s.status)}</span>`:"")+(s.note?`<span class="bg nt">${esc(s.note)}</span>`:"");
  const ttl=s.title||"";const top=tag?esc(isG(A)?(ttl||s.venue||"Freestyle show"):A.name):esc(ttl||s.venue||s.city||"Venue to come");const plc=[s.city,s.region||s.country].filter(Boolean).join(", ");const vline=ttl&&!tag?[s.venue,plc].filter(Boolean).join(", "):plc;
  const meta=tag?[arMeta(s),arWhere(s)].filter(Boolean).map(esc).join(" · "):[arMeta(s),vline].filter(Boolean).map(esc).join(" · ");const CAN=s.country==="Canada"&&(s.city||s.region)?ML:"";const acts=s.acts?`<div class="lacts">${esc(s.acts)}</div>`:"";
- return `<div class="lr ar${s.status==="SOLD OUT"?" sold":""}">${ds}<div><div class="ln">${top}${tag?NWP:""}</div><div class="lmeta">${meta}${CAN}</div>${acts}${tag?`<span class="vp aw">${isG(A)?"Freestyle":"Artist watch"}</span>`:""}${st}</div>${u?`<a class="tkt" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Tickets for ${esc(A.name)} on ${esc(fmt(s.date,{month:"long",day:"numeric"}))}">Tickets</a>`:"<span></span>"}</div>`;
+ return `<div class="lr ar${s.status==="SOLD OUT"?" sold":""}">${ds}<div><div class="ln">${top}${tag?NWO:""}</div><div class="lmeta">${meta}${CAN}</div>${acts}${tag?`<span class="vp aw">${isG(A)?"Freestyle":"Artist watch"}</span>`:""}${st}</div>${u?`<a class="tkt" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Tickets for ${esc(A.name)} on ${esc(fmt(s.date,{month:"long",day:"numeric"}))}">Tickets</a>`:"<span></span>"}</div>`;
 }
 function awUpdate(){
  const c=document.getElementById("awc"),b=document.getElementById("aw"),as=arList().filter(A=>!isG(A)),sh=arShows(),nx=sh[0],sn=arUniq(sh);
@@ -658,7 +676,7 @@ function arender(){
  const cnt=A=>sh.filter(x=>x.A===A).length;
  let h="",ix=0;
  const one=(A,gr)=>{const rows=sh.filter(x=>x.A===A),n=rows.length,id="ab"+(ix++),op=n&&AWOPEN.has(A.name);
-  const lbl=`<span class="at"><span class="an">${esc(A.name)}</span><span class="ac">${n?n+" "+(n===1?"show":"shows"):"No dates yet"}${(A.shows||[]).some(isNew)?NWP:""}</span></span>`;
+  const lbl=`<span class="at"><span class="an">${esc(A.name)}</span><span class="ac">${n?n+" "+(n===1?"show":"shows"):"No dates yet"}${(A.shows||[]).some(isNew)?NWO:""}</span></span>`;
   if(!n){h+=`<div class="ah none${gr?" gr":""}">${lbl}</div>`;return}
   h+=`<button type="button" class="ah${gr?" gr":""}" data-ax="${esc(A.name)}" aria-expanded="${op}" aria-controls="${id}" aria-label="${esc(A.name)}, ${n} ${n===1?"show":"shows"}">${lbl}${PB}</button><div class="ab" id="${id}"${op?"":" hidden"}>${rows.map(x=>arRow(A,x.s,false)).join("")}</div>`};
  for(const A of as.slice().sort((x,y)=>cnt(y)-cnt(x)||String(x.name).localeCompare(String(y.name))))one(A,false);
@@ -674,7 +692,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17x";let EVU="";
+const BUILD="2026-12-17y";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  loadArtists();
