@@ -184,6 +184,15 @@ button.cta{width:100%;border:0;text-align:left;cursor:pointer}
 .lp .nt a{color:var(--lc,#ffd400)}
 .lp .lf{color:var(--mute);font-size:13px;margin:26px auto 0}
 @media(prefers-reduced-motion:no-preference){.lp.on .bd{animation:up .25s ease}}
+.day{align-items:center;gap:12px}
+.day .tdy{background:var(--acc);color:#111;font:800 11px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:999px;box-shadow:0 0 14px rgba(255,210,63,.55)}
+.day .dw{position:relative;color:var(--acc);font:800 13px/1 Inter,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:7px 16px;border:2px solid var(--acc);border-radius:8px;background:rgba(255,210,63,.08);box-shadow:0 0 12px rgba(255,210,63,.45),inset 0 0 10px rgba(255,210,63,.18);text-shadow:0 0 8px rgba(255,210,63,.6)}
+.day .dw::before,.day .dw::after{content:"";position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#07060b;border:2px solid var(--acc)}
+.day .dw::before{left:-7px;clip-path:inset(0 0 0 50%)}
+.day .dw::after{right:-7px;clip-path:inset(0 50% 0 0)}
+.chips button{min-height:58px;gap:4px}
+.chips button small{font:800 9.5px/1 Inter,sans-serif;letter-spacing:1.6px;padding:3px 7px;border:1.5px solid var(--vc);border-radius:999px;background:color-mix(in srgb,var(--vc) 14%,transparent);box-shadow:0 0 8px color-mix(in srgb,var(--vc) 40%,transparent)}
+.chips button[aria-pressed=true] small{color:#111;border-color:rgba(0,0,0,.55);background:rgba(0,0,0,.08);box-shadow:none}
 </style>
 </head>
 <body>
@@ -260,7 +269,7 @@ function render(){
   const k=fmtISO(d),es=list.filter(e=>e.d===k);
   if(!es.length&&k>CUT)continue;
   const mk=k.slice(0,7);if(mk!==lastM){if(lastM)h+=`<div class="month"><span class="mn">${esc(fmt(k,{month:"long"}))}</span><span class="yr">${esc(k.slice(0,4))}</span></div>`;lastM=mk}
-  h+=`<div class="day${k===today?" today":""}" id="d-${k}"><span class="dn">${esc(fmt(k,{month:"short",day:"numeric"}))}</span><span class="dw">${esc(fmt(k,{weekday:"long"}))}${k===today?" · today":""}</span></div>`;
+  h+=`<div class="day${k===today?" today":""}" id="d-${k}"><span class="dn">${esc(fmt(k,{month:"short",day:"numeric"}))}</span><span class="dw">${esc(fmt(k,{weekday:"long"}))}</span>${k===today?`<span class="tdy">Today</span>`:""}</div>`;
   h+=es.length?`<div class="row">${es.map(e=>card(e,e.i)).join("")}</div>`:`<div class="quiet">– Nothing on</div>`;
  }
  m.innerHTML=h;
@@ -387,7 +396,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17g";let EVU="";
+const BUILD="2026-12-17h";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(EVU&&j.updated+JSON.stringify(j.events)!==EVU)loadEvents()}).catch(()=>{});
