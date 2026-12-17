@@ -422,7 +422,6 @@ function lrender(){
  b.innerHTML=h;
 }
 function wItems(){
- if(location.hash==="#preview-new"){return ["Def Leppard","Phoebe Bridgers","Nickelback"].map(p=>{const i=EV.findIndex(e=>String(e.n).startsWith(p)&&e.d>=today);return i<0?null:{k:"ev",i,e:EV[i],d:EV[i].d,added:today,v:EV[i].v}}).filter(Boolean)}
  const a=EV.map((e,i)=>({k:"ev",i,e,d:e.d,added:String(e.added).slice(0,10),v:e.v})).filter(x=>isNew(x.e)&&x.d>=today&&!(V[x.v]?.until&&x.d>V[x.v].until));
  for(const k of ["nj","atl","nyc"])for(const r of ((LS&&LS[k]&&LS[k].rows)||[]))if(isNew(r)&&r.d>=today)a.push({k:"ls",r,d:r.d,added:String(r.added).slice(0,10),v:k});
  return a.sort((x,y)=>x.added<y.added?1:x.added>y.added?-1:x.d<y.d?-1:x.d>y.d?1:0);
@@ -470,7 +469,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17n";let EVU="";
+const BUILD="2026-12-17o";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(EVU&&j.updated+JSON.stringify(j.events)!==EVU)loadEvents()}).catch(()=>{});
