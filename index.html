@@ -438,7 +438,7 @@ function wrender(){
  document.getElementById("lph").textContent="Just Announced";
  const it=wItems(),b=document.getElementById("lpb");
  document.getElementById("lps").innerHTML=it.length?`<i>${it.length}</i> ${it.length===1?"event":"events"} · announced in the last 30 days`:"Announced in the last 30 days";
- if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><h3>Stay tuned</h3><p>The freshest event announcements at your venues land here first, and stay for 30 days.</p><div class="wwl">On the watch</div><div class="wvs">${["pru","rog","nj","atl","nyc"].map(k=>`<div class="wv" style="--vc:${VC[k]}"><small>${esc(V[k].cy)}</small><span>${esc(V[k].vn||V[k].n)}</span></div>`).join("")}</div><p class="wnt">Checked every 2 hours, morning to midnight</p></div>`;return}
+ if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><h3>Stay tuned</h3><p>The freshest event announcements at your venues land here first.</p><div class="wwl">On the watch</div><div class="wvs">${["pru","rog","nj","atl","nyc"].map(k=>`<div class="wv" style="--vc:${VC[k]}"><small>${esc(V[k].cy)}</small><span>${esc(V[k].vn||V[k].n)}</span></div>`).join("")}</div><p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
  const y=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1),yd=y.getFullYear()+"-"+pad(y.getMonth()+1)+"-"+pad(y.getDate());
  const w6=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6),wd=w6.getFullYear()+"-"+pad(w6.getMonth()+1)+"-"+pad(w6.getDate());
  let h="",g="";
@@ -469,7 +469,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17o";let EVU="";
+const BUILD="2026-12-17p";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(EVU&&j.updated+JSON.stringify(j.events)!==EVU)loadEvents()}).catch(()=>{});
