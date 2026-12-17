@@ -1,4 +1,4 @@
-{"updated":"2026-12-17T05:10:00Z","events":[
+{"updated":"2026-12-17T05:20:00Z","events":[
 {"d":"2026-12-17","v":"pru","t":"hockey","n":"Devils vs Maple Leafs","time":"7:30 PM ET","u":"https://www.prucenter.com/devils/toronto-maple-leafs","c":["#ce1126","#111111"]},
 {"d":"2026-12-17","v":"rog","t":"concert","n":"Rush","s":"Second show","time":"8:00 PM PT","u":"https://rogersarena.com/event/rush-show-2/","c":["#7a0a0a","#e8c547"]},
 {"d":"2026-12-18","v":"rog","t":"show","n":"Warriors vs Swarm","s":"NLL lacrosse: Vancouver Warriors vs Georgia Swarm. Home opener","time":"7:00 PM PT","u":"https://rogersarena.com/event/warriors-home-opener/","c":["#111111","#c99700"]},
@@ -6,13 +6,9 @@
 {"d":"2026-12-19","v":"pru","t":"hockey","n":"Devils vs Bruins","time":"12:00 PM ET","c":["#ce1126","#111111"],"u":"https://www.prucenter.com/devils/boston-bruins"},
 {"d":"2026-12-19","v":"pru","t":"hockey","n":"Sirens vs Charge","s":"PWHL: New York Sirens vs Ottawa Charge","time":"7:00 PM ET","c":["#00594f","#7fd3c3"],"u":"https://www.prucenter.com/events/ny-sirens-vs-ottawa-2"},
 {"d":"2026-12-19","v":"bar","t":"concert","n":"Joé Dwèt Filé","time":"8:00 PM ET","c":["#2b1055","#d53369"],"u":"https://www.barclayscenter.com/events/detail/joe-dwet-file-2026"},
-{"d":"2026-12-19","v":"nj","t":"festival","n":"Kwanzaa Family Festival","time":"1:00 PM ET","c":["#0b6b3a","#c8102e"],"u":"https://www.njpac.org/event/kwanzaa-festival/"},
-{"d":"2026-12-19","v":"nj","t":"show","n":"Sacred Visions: Oru de Oro","time":"7:30 PM ET","c":["#3a1c71","#d4a017"],"u":"https://www.njpac.org/event/sacred-visions/"},
 {"d":"2026-12-19","v":"nj","t":"concert","n":"Musiq Soulchild & Kindred","s":"with Kindred the Family Soul","time":"8:00 PM ET","c":["#41295a","#f39c12"],"u":"https://www.njpac.org/event/musiq-soulchild/"},
 {"d":"2026-12-20","v":"pru","t":"hockey","n":"Devils vs Predators","time":"7:00 PM ET","c":["#ce1126","#111111"],"u":"https://www.prucenter.com/devils/nashville-predators"},
 {"d":"2026-12-20","v":"bar","t":"basketball","n":"Nets vs Wizards","time":"3:00 PM ET","c":["#111111","#6e6e6e"],"u":"https://www.barclayscenter.com/events/detail/brooklyn-nets-vs-washington-wizards-20261220"},
-{"d":"2026-12-20","v":"nj","t":"festival","n":"Holiday Market","time":"12:00 PM ET","c":["#7a0f1d","#1f6f43"],"u":"https://www.njpac.org/event/njpac-holiday-market/"},
-{"d":"2026-12-20","v":"nj","t":"concert","n":"KESMAS","s":"Kes the Band","time":"7:00 PM ET","c":["#ff512f","#dd2476"],"u":"https://www.njpac.org/event/kesmas-kes-the-band-live-in-concert/"},
 {"d":"2026-12-21","v":"pru","t":"concert","n":"Jonas Brothers","time":"7:30 PM ET","c":["#1d2b64","#f8cdda"],"u":"https://www.prucenter.com/events/jonas-brothers"},
 {"d":"2026-12-21","v":"rog","t":"hockey","n":"Canucks vs Mammoth","s":"Christmas game","time":"7:00 PM PT","c":["#00205b","#00843d"],"u":"https://rogersarena.com/event/utah-mammoth-at-vancouver-canucks-mon-dec-21/"},
 {"d":"2026-12-21","v":"bar","t":"basketball","n":"Nets vs Trail Blazers","time":"7:30 PM ET","c":["#111111","#6e6e6e"],"u":"https://www.barclayscenter.com/events/detail/brooklyn-nets-vs-portland-trail-blazers-20261221"},
@@ -21,7 +17,6 @@
 {"d":"2026-12-23","v":"bar","t":"basketball","n":"Nets vs Spurs","time":"7:30 PM ET","c":["#111111","#6e6e6e"],"u":"https://www.barclayscenter.com/events/detail/brooklyn-nets-vs-san-antonio-spurs-20261223"},
 {"d":"2026-12-26","v":"pru","t":"concert","n":"Trans-Siberian Orchestra","time":"3:00 PM and 7:30 PM ET","c":["#0f0c29","#c0392b"],"u":"https://www.prucenter.com/events/trans-siberian-orchestra"},
 {"d":"2026-12-26","v":"bar","t":"basketball","n":"Nets vs Pelicans","time":"6:00 PM ET","c":["#111111","#6e6e6e"],"u":"https://www.barclayscenter.com/events/detail/brooklyn-nets-vs-new-orleans-pelicans-20261226"},
-{"d":"2026-12-26","v":"nj","t":"show","n":"Cirque Dreams Holidaze","time":"4:00 PM and 8:00 PM ET","c":["#8e2de2","#f7b733"],"u":"https://www.njpac.org/event/cirque-dreams-holidaze/"},
 {"d":"2026-12-27","v":"pru","t":"hockey","n":"Devils vs Bruins","time":"7:00 PM ET","c":["#ce1126","#111111"],"u":"https://www.prucenter.com/devils/boston-bruins"},
 {"d":"2026-12-27","v":"bar","t":"concert","n":"Popcaan","time":"8:00 PM ET","c":["#134e5e","#f9d423"],"u":"https://www.barclayscenter.com/events/detail/reggae-fest-x-unruly-fest-presents-popcaan-2026"},
 {"d":"2026-12-28","v":"bar","t":"concert","n":"Popcaan","s":"Second night","time":"8:00 PM ET","c":["#134e5e","#f9d423"],"u":"https://www.barclayscenter.com/events/detail/reggae-fest-x-unruly-fest-presents-popcaan-2026"},
