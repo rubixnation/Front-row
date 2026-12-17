@@ -248,6 +248,17 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 .chips button{padding-left:12px;padding-right:20px}
 .chips button::after{right:7px}
 .chips button.al span{font-size:calc(var(--cfs,17px) + 1px)}
+
+.wn .wa{display:inline-flex;align-items:center;vertical-align:middle;margin-left:2px}
+.wn .wa svg{width:19px;height:19px;fill:none;stroke:#ff3dbb;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 4px rgba(241,7,163,.95))}
+.lp .wem .wst{display:table;margin:24px auto 14px;padding:10px 24px;border-radius:999px;background:#f107a3;color:#fff;font:800 17px/1 Inter,sans-serif;letter-spacing:3px;text-transform:uppercase;box-shadow:0 0 10px rgba(241,7,163,.8);animation:wnp 2.8s ease-in-out infinite}
+.lp .wem .wvs{max-width:660px;gap:12px}
+.lp .wem .wv{gap:6px;min-height:78px;padding:13px 30px 13px 15px;border-radius:12px;justify-content:center}
+.lp .wem .wv small{font-size:11px;letter-spacing:1.8px}
+.lp .wem .wv span{font-size:23px;line-height:1.05;letter-spacing:.8px}
+.lp .wem button.wv::after{right:10px;bottom:auto;top:50%;margin-top:-9px;font:900 17px/1 Inter,sans-serif;opacity:1;text-shadow:0 0 6px var(--vc)}
+@media(max-width:520px){.lp .wem .wvs{gap:9px}.lp .wem .wv{min-height:70px;padding:11px 22px 11px 11px}.lp .wem .wv small{font-size:9.5px;letter-spacing:1.3px}.lp .wem .wv span{font-size:17px}.lp .wem button.wv::after{right:7px;font-size:14px}.lp .wem .wst{font-size:15px;padding:9px 20px}}
+@media(prefers-reduced-motion:reduce){.lp .wem .wst{animation:none}}
 </style>
 </head>
 <body>
@@ -464,7 +475,7 @@ function wItems(){
 function wnUpdate(){
  const n=wItems().length,b=document.getElementById("wn");
  const c=document.getElementById("wnc"),top=n?wItems()[0]:null;c.classList.toggle("f",!!n);
- c.innerHTML=n?`<b>${n} new</b><span class="wt">${esc(top.k==="ev"?top.e.n:top.r.n)}</span><span class="wd">· ${esc(fmt(top.d,{month:"short",day:"numeric"}))}</span><span class="wa" aria-hidden="true">→</span>`:`<b>Stay tuned</b><span>Newest events land here first <span class="wa" aria-hidden="true">→</span></span>`;
+ c.innerHTML=n?`<b>${n} new</b><span class="wt">${esc(top.k==="ev"?top.e.n:top.r.n)}</span><span class="wd">· ${esc(fmt(top.d,{month:"short",day:"numeric"}))}</span><span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7"/></svg></span>`:`<b>Stay tuned</b><span>Newest events land here first <span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7"/></svg></span></span>`;
  b.setAttribute("aria-label",n?`Just Announced: ${n} new ${n===1?"event":"events"} in the last 30 days`:"Just Announced: stay tuned, the newest event announcements land here first");
  if(lcur==="new"&&document.getElementById("lp").classList.contains("on"))wrender();
 }
@@ -473,7 +484,7 @@ function wrender(){
  document.getElementById("lph").textContent="Just Announced";
  const it=wItems(),b=document.getElementById("lpb");
  document.getElementById("lps").innerHTML=it.length?`<i>${it.length}</i> ${it.length===1?"event":"events"} · announced in the last 30 days`:"Announced in the last 30 days";
- if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><h3>Stay tuned</h3><p>The freshest event announcements at your venues land here first.</p><div class="wwl">On the watch</div><div class="wvs">${["pru","rog","bar","nj","atl","nyc"].map(k=>`<button class="wv" type="button" data-go="${k}" style="--vc:${VC[k]}" aria-label="Open ${esc(V[k].n)}"><small>${esc(V[k].cy)}</small><span>${esc(V[k].vn||V[k].n)}</span></button>`).join("")}</div><p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
+ if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><div class="wst">Stay tuned</div><p>The freshest event announcements at your venues land here first.</p><div class="wwl">On the watch</div><div class="wvs">${["pru","rog","bar","nj","atl","nyc"].map(k=>`<button class="wv" type="button" data-go="${k}" style="--vc:${VC[k]}" aria-label="Open ${esc(V[k].n)}"><small>${esc(V[k].cy)}</small><span>${esc(V[k].vn||V[k].n)}</span></button>`).join("")}</div><p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
  const y=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1),yd=y.getFullYear()+"-"+pad(y.getMonth()+1)+"-"+pad(y.getDate());
  const w6=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6),wd=w6.getFullYear()+"-"+pad(w6.getMonth()+1)+"-"+pad(w6.getDate());
  let h="",g="";
