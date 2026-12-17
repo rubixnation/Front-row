@@ -518,8 +518,8 @@ const HN={Devils:"New Jersey Devils",Canucks:"Vancouver Canucks",Sirens:"New Yor
 const TM={
 nhl:{Ducks:["Anaheim","Anaheim, California"],Bruins:["Boston","Boston, Massachusetts"],Sabres:["Buffalo","Buffalo, New York"],Flames:["Calgary","Calgary, Alberta"],Hurricanes:["Carolina","Raleigh, North Carolina"],Blackhawks:["Chicago","Chicago, Illinois"],Avalanche:["Colorado","Denver, Colorado"],"Blue Jackets":["Columbus","Columbus, Ohio"],Stars:["Dallas","Dallas, Texas"],"Red Wings":["Detroit","Detroit, Michigan"],Oilers:["Edmonton","Edmonton, Alberta"],Panthers:["Florida","Sunrise, Florida"],Kings:["Los Angeles","Los Angeles, California"],Wild:["Minnesota","St. Paul, Minnesota"],Canadiens:["Montréal","Montréal, Québec"],Predators:["Nashville","Nashville, Tennessee"],Devils:["New Jersey","Newark, New Jersey"],Islanders:["New York","Elmont, New York"],Rangers:["New York","New York, New York"],Senators:["Ottawa","Ottawa, Ontario"],Flyers:["Philadelphia","Philadelphia, Pennsylvania"],Penguins:["Pittsburgh","Pittsburgh, Pennsylvania"],Sharks:["San Jose","San Jose, California"],Kraken:["Seattle","Seattle, Washington"],Blues:["St. Louis","St. Louis, Missouri"],Lightning:["Tampa Bay","Tampa, Florida"],"Maple Leafs":["Toronto","Toronto, Ontario"],Mammoth:["Utah","Salt Lake City, Utah"],Canucks:["Vancouver","Vancouver, British Columbia"],"Golden Knights":["Vegas","Las Vegas, Nevada"],Capitals:["Washington","Washington, D.C."],Jets:["Winnipeg","Winnipeg, Manitoba"]},
 pwhl:{Charge:["Ottawa","Ottawa, Ontario"],Frost:["Minnesota","St. Paul, Minnesota"],Goldeneyes:["Vancouver","Vancouver, British Columbia"],Havoc:["Hamilton","Hamilton, Ontario"],Sceptres:["Toronto","Toronto, Ontario"],"Sea Lions":["San Jose","San Jose, California"],Vanguards:["Vegas","Las Vegas, Nevada"],Victoire:["Montréal","Montréal, Québec"]},
-nll:{Bandits:["Buffalo","Buffalo, New York"],"Desert Dogs":["Las Vegas","Las Vegas, Nevada"],FireWolves:["Oshawa","Oshawa, Ontario"],Mammoth:["Colorado","Denver, Colorado"],Rock:["Toronto","Toronto, Ontario"],Roughnecks:["Calgary","Calgary, Alberta"],Rush:["Saskatchewan","Saskatoon, Saskatchewan"],Seals:["San Diego","San Diego, California"],Swarm:["Georgia","Duluth, Georgia"]},
-nba:{Pelicans:["New Orleans","New Orleans, Louisiana"],Spurs:["San Antonio","San Antonio, Texas"],"Trail Blazers":["Portland","Portland, Oregon"],Wizards:["Washington","Washington, D.C."]}};
+nll:{Bandits:["Buffalo","Buffalo, New York"],"Desert Dogs":["Las Vegas","Las Vegas, Nevada"],FireWolves:["Oshawa","Oshawa, Ontario"],Mammoth:["Colorado","Denver, Colorado"],Rock:["Toronto","Toronto, Ontario"],Roughnecks:["Calgary","Calgary, Alberta"],Rush:["Saskatchewan","Saskatoon, Saskatchewan"],Seals:["San Diego","San Diego, California"],Swarm:["Georgia","Duluth, Georgia"],Thunderbirds:["Halifax","Halifax, Nova Scotia"],"Black Bears":["Ottawa","Ottawa, Ontario"]},
+nba:{Raptors:["Toronto","Toronto, Ontario"],Pelicans:["New Orleans","New Orleans, Louisiana"],Spurs:["San Antonio","San Antonio, Texas"],"Trail Blazers":["Portland","Portland, Oregon"],Wizards:["Washington","Washington, D.C."]}};
 function vis(e){
  const m=/^(.+?) vs (.+)$/.exec(e.n||"");if(!m||!LG[m[1]])return null;
  const t=TM[LG[m[1]]][m[2]];if(t)return{home:m[1],team:m[2],city:t[0],place:t[1]};
@@ -529,11 +529,14 @@ function vis(e){
 const HC={Devils:"New Jersey",Canucks:"Vancouver",Sirens:"New York",Warriors:"Vancouver",Nets:"Brooklyn"};
 function cities(e){const x=vis(e);return x?`${HC[x.home]||""}${HC[x.home]?" · ":""}${x.city}`:""}
 function dn(e){const x=vis(e);return x?`${HN[x.home]||x.home} vs ${x.city} ${x.team}`:e.n}
-const CANT=new Set(["Canucks","Maple Leafs","Canadiens","Senators","Jets","Oilers","Flames"]);
-function caH(e){const x=vis(e);return !!(x&&LG[x.home]==="nhl"&&(CANT.has(x.home)||CANT.has(x.team)))}
-function stubHTML(e){const x=vis(e);if(!x)return "";const nhl=LG[x.home]==="nhl";return `${esc(HN[x.home]||x.home)}${nhl&&CANT.has(x.home)?MLS:""} · ${esc(x.city+" "+x.team)}${nhl&&CANT.has(x.team)?MLS:""}`}
+const CAP=/(Alberta|British Columbia|Manitoba|New Brunswick|Newfoundland|Nova Scotia|Ontario|Prince Edward Island|Qu[ée]bec|Saskatchewan)$/;
+const CAC=new Set(["Vancouver","Toronto","Montréal","Montreal","Ottawa","Calgary","Edmonton","Winnipeg","Hamilton","Halifax","Oshawa","Saskatchewan","Québec","Quebec","Laval","Victoria","Abbotsford","Brampton","Mississauga","Kitchener","London","Regina","Saskatoon"]);
+function caHome(x){return /(Vancouver|Toronto|Montréal|Ottawa|Calgary|Edmonton|Winnipeg|Halifax|Hamilton|Oshawa|Saskatchewan)/.test(HC[x.home]||"")}
+function caTeam(x){return x.place?CAP.test(x.place):CAC.has(x.city)}
+function caH(e){const x=vis(e);return !!(x&&(caHome(x)||caTeam(x)))}
+function stubHTML(e){const x=vis(e);if(!x)return "";return `${esc(HN[x.home]||x.home)}${caHome(x)?MLS:""} · ${esc(x.city+" "+x.team)}${caTeam(x)?MLS:""}`}
 function stubNames(e){const x=vis(e);return x?`${HN[x.home]||x.home} · ${x.city} ${x.team}`:""}
-function visLine(e){const x=vis(e);return x?`<dt>Visitors</dt><dd>${esc(x.city+" "+x.team)}${LG[x.home]==="nhl"&&CANT.has(x.team)?MLS:""}${x.place?" · "+esc(x.place):""}</dd>`:""}
+function visLine(e){const x=vis(e);return x?`<dt>Visitors</dt><dd>${esc(x.city+" "+x.team)}${caTeam(x)?MLS:""}${x.place?" · "+esc(x.place):""}</dd>`:""}
 function links(e,v){
  const ev=/^https:\/\//.test(e.u||"")?e.u:"",vu=/^https:\/\//.test(v.u||"")?v.u:"";
  let h="";
@@ -697,7 +700,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17z";let EVU="";
+const BUILD="2026-12-17za";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  loadArtists();
