@@ -379,6 +379,8 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 .lp .wem2,.lp.lpw .wem2{margin-top:28px}
 .lp .wem2 .wwl{margin-top:0}
 .lp .ac .nwp{margin-left:8px}
+.wn.aw>.nwp{position:absolute;top:-10px;right:12px;margin:0;z-index:3;background:#0d0b14;font-size:11px;padding:3px 8px 2px}
+.ah .an .nwp{vertical-align:6px}
 .lr .lacts{font-size:12.5px;font-weight:700;color:#1b6f80;margin-top:4px;line-height:1.35}
 .lpw .lr .lacts{font-size:14.5px}
 .lm.lg{margin-top:34px;padding-top:18px;border-top:1px dashed rgba(45,226,255,.35)}
@@ -392,7 +394,7 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 <div class="marq" aria-live="off"><div class="tk" id="tk"><span>Loading tonight's lineup…</span></div></div>
 <div class="stats" id="stats"></div>
 <button class="wn" id="wn" type="button"><span class="wl"><i>★</i>Just Announced<i>★</i></span><span class="wc" id="wnc">Checking…</span></button>
-<button class="wn aw" id="aw" type="button"><span class="wl"><i>★</i>Artist Watch<i>★</i></span><span class="wc" id="awc">Checking…</span></button>
+<button class="wn aw" id="aw" type="button"><span id="awn"></span><span class="wl"><i>★</i>Artist Watch<i>★</i></span><span class="wc" id="awc">Checking…</span></button>
 </header>
 <nav class="chips" id="chips" aria-label="Venues"></nav>
 <nav class="wk" id="wk" aria-label="This week"></nav>
@@ -667,14 +669,15 @@ function arWhere(s){return [s.venue&&s.city?s.venue+", "+s.city:(s.venue||s.city
 function arMeta(s){const y=s.date.slice(0,4)!==today.slice(0,4)?s.date.slice(0,4):"";return [fmt(s.date,{weekday:"short"}),y,[s.time,/^\d/.test(s.time||"")?s.tz:""].filter(Boolean).join(" ")].filter(Boolean).join(" · ")}
 function arRow(A,s,tag){
  const u=arUrl(s.url),ds=`<div class="ds"><span class="w">${esc(fmt(s.date,{month:"short"}))}</span><span class="n">${esc(String(dt(s.date).getDate()))}</span></div>`;
- const st=(isNew(s)&&!tag?`<span class="bg nw">Just announced</span>`:"")+(s.status?`<span class="bg ${BG[s.status]||"nt"}">${esc(s.status)}</span>`:"")+(s.note?`<span class="bg nt">${esc(s.note)}</span>`:"");
+ const st=(s.status?`<span class="bg ${BG[s.status]||"nt"}">${esc(s.status)}</span>`:"")+(s.note?`<span class="bg nt">${esc(s.note)}</span>`:"");
  const ttl=s.title||"";const top=tag?esc(isG(A)?(ttl||s.venue||"Freestyle show"):A.name):esc(ttl||s.venue||s.city||"Venue to come");const plc=[s.city,s.region||s.country].filter(Boolean).join(", ");const vline=ttl&&!tag?[s.venue,plc].filter(Boolean).join(", "):plc;
  const meta=tag?[arMeta(s),arWhere(s)].filter(Boolean).map(esc).join(" · "):[arMeta(s),vline].filter(Boolean).map(esc).join(" · ");const CAN=s.country==="Canada"&&(s.city||s.region)?ML:"";const acts=s.acts?`<div class="lacts">${esc(s.acts)}</div>`:"";
- return `<div class="lr ar${s.status==="SOLD OUT"?" sold":""}">${ds}<div><div class="ln">${top}${tag?NWO:""}</div><div class="lmeta">${meta}${CAN}</div>${acts}${tag?`<span class="vp aw">${isG(A)?"Freestyle":"Artist watch"}</span>`:""}${st}</div>${u?`<a class="tkt" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Tickets for ${esc(A.name)} on ${esc(fmt(s.date,{month:"long",day:"numeric"}))}">Tickets</a>`:"<span></span>"}</div>`;
+ return `<div class="lr ar${s.status==="SOLD OUT"?" sold":""}">${ds}<div><div class="ln">${top}${tag||isNew(s)?NWO:""}</div><div class="lmeta">${meta}${CAN}</div>${acts}${tag?`<span class="vp aw">${isG(A)?"Freestyle":"Artist watch"}</span>`:""}${st}</div>${u?`<a class="tkt" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Tickets for ${esc(A.name)} on ${esc(fmt(s.date,{month:"long",day:"numeric"}))}">Tickets</a>`:"<span></span>"}</div>`;
 }
 function awUpdate(){
  const c=document.getElementById("awc"),b=document.getElementById("aw"),as=arList().filter(A=>!isG(A)),sh=arShows(),nx=sh[0],sn=arUniq(sh);
  c.classList.toggle("f",!!as.length);
+ const anew=sh.some(x=>isNew(x.s)),nb=document.getElementById("awn");nb.className=anew?"nwp o":"";nb.textContent=anew?"NEW":"";
  c.innerHTML=!AR?"Checking…":as.length?`<b>${as.length} ${as.length===1?"artist":"artists"}</b><span class="wt">${sn} ${sn===1?"show":"shows"}${nx?" · next "+esc(isG(nx.A)?(nx.s.title||"freestyle show"):nx.A.name):""}</span>${nx?`<span class="wd">· ${esc(fmt(nx.s.date,{month:"short",day:"numeric"}))}</span>`:""}${ARW}`:`<b>Name an artist</b><span>Their Canada &amp; USA shows land here ${ARW}</span>`;
  b.setAttribute("aria-label",as.length?`Artist Watch: ${as.length} ${as.length===1?"artist":"artists"}, ${sn} upcoming ${sn===1?"show":"shows"}`:"Artist Watch: no artists yet, name one in chat to add them");
  if(lcur==="art"&&document.getElementById("lp").classList.contains("on"))arender();
@@ -688,7 +691,7 @@ function arender(){
  const cnt=A=>sh.filter(x=>x.A===A).length;
  let h="",ix=0;
  const one=(A,gr)=>{const rows=sh.filter(x=>x.A===A),n=rows.length,id="ab"+(ix++),op=n&&AWOPEN.has(A.name);
-  const lbl=`<span class="at"><span class="an">${esc(A.name)}</span><span class="ac">${n?n+" "+(n===1?"show":"shows"):"No dates yet"}${(A.shows||[]).some(isNew)?NWO:""}</span></span>`;
+  const lbl=`<span class="at"><span class="an">${esc(A.name)}${rows.some(x=>isNew(x.s))?NWO:""}</span><span class="ac">${n?n+" "+(n===1?"show":"shows"):"No dates yet"}</span></span>`;
   if(!n){h+=`<div class="ah none${gr?" gr":""}">${lbl}</div>`;return}
   h+=`<button type="button" class="ah${gr?" gr":""}" data-ax="${esc(A.name)}" aria-expanded="${op}" aria-controls="${id}" aria-label="${esc(A.name)}, ${n} ${n===1?"show":"shows"}">${lbl}${PB}</button><div class="ab" id="${id}"${op?"":" hidden"}>${rows.map(x=>arRow(A,x.s,false)).join("")}</div>`};
  for(const A of as.slice().sort((x,y)=>cnt(y)-cnt(x)||String(x.name).localeCompare(String(y.name))))one(A,false);
@@ -704,7 +707,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17zg";let EVU="";
+const BUILD="2026-12-17zh";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  loadArtists();

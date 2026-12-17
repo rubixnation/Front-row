@@ -839,6 +839,900 @@
    ]
   },
   {
+   "name": "SZA",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-04-11",
+     "time": "Time to come",
+     "tz": "PT",
+     "venue": "Empire Polo Club",
+     "city": "Indio",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/festival/coachella-2027",
+     "title": "Coachella",
+     "note": "Festival, weekend 1",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-04-18",
+     "time": "Time to come",
+     "tz": "PT",
+     "venue": "Empire Polo Club",
+     "city": "Indio",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/festival/coachella-2027",
+     "title": "Coachella",
+     "note": "Festival, weekend 2",
+     "added": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "name": "Summer Walker",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Tweet",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-06-06",
+     "time": "Time to come",
+     "tz": "ET",
+     "venue": "Merriweather Post Pavilion",
+     "city": "Columbia",
+     "region": "MD",
+     "country": "USA",
+     "url": "https://www.jambase.com/festival/a-fest-called-soul-2027",
+     "title": "A Fest Called Soul",
+     "note": "Festival",
+     "added": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "name": "Nick Hakim",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Solange",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Meshell Ndegeocello",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-01-21",
+     "time": "Time to come",
+     "tz": "ET",
+     "venue": "Variety Playhouse",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-variety-playhouse-20270121",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-24",
+     "time": "Time to come",
+     "tz": "ET",
+     "venue": "The 8X10",
+     "city": "Baltimore",
+     "region": "MD",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-the-8x10-20270124",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-03-26",
+     "time": "Time to come",
+     "tz": "PT",
+     "venue": "The Freight",
+     "city": "Berkeley",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-the-freight-20270326",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-03-27",
+     "time": "Time to come",
+     "tz": "PT",
+     "venue": "The Freight",
+     "city": "Berkeley",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-the-freight-20270327",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-04-01",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270401",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-04-01",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270401-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-04-02",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270402",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-04-02",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270402-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-04-03",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270403",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-04-03",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270403-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-04-04",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270404",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-04-04",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270404-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-04-05",
+     "time": "Time to come",
+     "tz": "PT",
+     "venue": "Belly Up Solana Beach",
+     "city": "Solana Beach",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/meshell-ndegeocello-belly-up-solana-beach-20270405",
+     "added": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "name": "James Tillman",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Sampha",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Rimon",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Sade",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Esperanza Spalding",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2026-12-18",
+     "time": "Time to come",
+     "tz": "ET",
+     "venue": "Zankel Hall at Carnegie Hall",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.carnegiehall.org/Calendar",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Blue Note Jazz Club",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.bluenotejazz.com/nyc/",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-23",
+     "time": "10:30 PM",
+     "tz": "ET",
+     "venue": "Blue Note Jazz Club",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.bluenotejazz.com/nyc/",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-24",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Blue Note Jazz Club",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.bluenotejazz.com/nyc/",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-24",
+     "time": "10:30 PM",
+     "tz": "ET",
+     "venue": "Blue Note Jazz Club",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.bluenotejazz.com/nyc/",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Blue Note Jazz Club",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.bluenotejazz.com/nyc/",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "10:30 PM",
+     "tz": "ET",
+     "venue": "Blue Note Jazz Club",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.bluenotejazz.com/nyc/",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Blue Note Jazz Club",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.bluenotejazz.com/nyc/",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-26",
+     "time": "10:30 PM",
+     "tz": "ET",
+     "venue": "Blue Note Jazz Club",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.bluenotejazz.com/nyc/",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-27",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Blue Note Jazz Club",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.bluenotejazz.com/nyc/",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-27",
+     "time": "10:30 PM",
+     "tz": "ET",
+     "venue": "Blue Note Jazz Club",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.bluenotejazz.com/nyc/",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-28",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Blue Note Jazz Club",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.bluenotejazz.com/nyc/",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-28",
+     "time": "10:30 PM",
+     "tz": "ET",
+     "venue": "Blue Note Jazz Club",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.bluenotejazz.com/nyc/",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-05-06",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Stern Auditorium at Carnegie Hall",
+     "city": "New York",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.carnegiehall.org/Calendar/2027/05/06/esperanza-spalding-0800PM",
+     "added": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "name": "H.E.R.",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Willow",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-03-12",
+     "time": "Time to come",
+     "tz": "ET",
+     "venue": "GroundUP Music Festival",
+     "city": "Miami Beach",
+     "region": "FL",
+     "country": "USA",
+     "url": "https://www.jambase.com/festival/groundup-music-festival-2027",
+     "title": "GroundUP Music Festival",
+     "note": "Festival",
+     "added": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "name": "Sabrina Claudio",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Cynthia Erivo",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Robert Glasper",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2026-12-17",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "Yoshi's",
+     "city": "Oakland",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261217-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Yoshi's",
+     "city": "Oakland",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261217",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "Yoshi's",
+     "city": "Oakland",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261218",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Yoshi's",
+     "city": "Oakland",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261218-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "Yoshi's",
+     "city": "Oakland",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261219-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Yoshi's",
+     "city": "Oakland",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261219",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Yoshi's",
+     "city": "Oakland",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261220",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2026-12-20",
+     "time": "9:00 PM",
+     "tz": "PT",
+     "venue": "Yoshi's",
+     "city": "Oakland",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261220-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-06",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270106",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-06",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270106-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-07",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270107",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-07",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270107-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270108",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270108-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-09",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270109",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-09",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270109-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-10",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270110",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-10",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270110-2",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-19",
+     "time": "6:00 PM",
+     "tz": "ET",
+     "venue": "City Winery Atlanta",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-xtjmfs",
+     "title": "Robert Glasper ATL Takeover",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-19",
+     "time": "9:30 PM",
+     "tz": "ET",
+     "venue": "City Winery Atlanta",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-dg0hbw",
+     "title": "Robert Glasper ATL Takeover",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-20",
+     "time": "6:00 PM",
+     "tz": "ET",
+     "venue": "City Winery Atlanta",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-121f76",
+     "title": "Robert Glasper ATL Takeover",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-20",
+     "time": "9:30 PM",
+     "tz": "ET",
+     "venue": "City Winery Atlanta",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-zbiqmv",
+     "title": "Robert Glasper ATL Takeover",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-21",
+     "time": "6:00 PM",
+     "tz": "ET",
+     "venue": "City Winery Atlanta",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-ppt8v0",
+     "title": "Robert Glasper ATL Takeover",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-21",
+     "time": "9:30 PM",
+     "tz": "ET",
+     "venue": "City Winery Atlanta",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-9pxv5y",
+     "title": "Robert Glasper ATL Takeover",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-23",
+     "time": "Time to come",
+     "tz": "CT",
+     "venue": "Iron City",
+     "city": "Birmingham",
+     "region": "AL",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/robert-glasper-iron-city-20270123",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-26",
+     "time": "6:00 PM",
+     "tz": "ET",
+     "venue": "City Winery Atlanta",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-ybg2ok",
+     "title": "Robert Glasper ATL Takeover",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-26",
+     "time": "9:30 PM",
+     "tz": "ET",
+     "venue": "City Winery Atlanta",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-wx0nxy",
+     "title": "Robert Glasper ATL Takeover",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-27",
+     "time": "6:00 PM",
+     "tz": "ET",
+     "venue": "City Winery Atlanta",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-m5o8p7",
+     "title": "Robert Glasper ATL Takeover",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-27",
+     "time": "9:30 PM",
+     "tz": "ET",
+     "venue": "City Winery Atlanta",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-q109gt",
+     "title": "Robert Glasper ATL Takeover",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-28",
+     "time": "6:00 PM",
+     "tz": "ET",
+     "venue": "City Winery Atlanta",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-lvsmbh",
+     "title": "Robert Glasper ATL Takeover",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-01-28",
+     "time": "9:30 PM",
+     "tz": "ET",
+     "venue": "City Winery Atlanta",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-u5xugf",
+     "title": "Robert Glasper ATL Takeover",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-04-04",
+     "time": "Time to come",
+     "tz": "ET",
+     "venue": "Various venues",
+     "city": "Knoxville",
+     "region": "TN",
+     "country": "USA",
+     "url": "https://www.jambase.com/festival/big-ears-2027",
+     "title": "Big Ears Festival",
+     "note": "Festival",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-04-22",
+     "time": "Time to come",
+     "tz": "CT",
+     "venue": "Fair Grounds Race Course",
+     "city": "New Orleans",
+     "region": "LA",
+     "country": "USA",
+     "url": "https://www.jambase.com/festival/new-orleans-jazz-heritage-festival-2027",
+     "title": "New Orleans Jazz & Heritage Festival",
+     "note": "Festival",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2027-06-05",
+     "time": "Time to come",
+     "tz": "ET",
+     "venue": "Merriweather Post Pavilion",
+     "city": "Columbia",
+     "region": "MD",
+     "country": "USA",
+     "url": "https://www.jambase.com/festival/a-fest-called-soul-2027",
+     "title": "A Fest Called Soul",
+     "note": "Festival",
+     "added": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "name": "Madison McFerrin",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Alex Isley",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-06-05",
+     "time": "Time to come",
+     "tz": "ET",
+     "venue": "Merriweather Post Pavilion",
+     "city": "Columbia",
+     "region": "MD",
+     "country": "USA",
+     "url": "https://www.jambase.com/festival/a-fest-called-soul-2027",
+     "title": "A Fest Called Soul",
+     "note": "Festival",
+     "added": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "name": "Lianne La Havas",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Coco Jones",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Ella Mai",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Arkose",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2026-12-18",
+     "time": "6:00 PM",
+     "tz": "CT",
+     "venue": "Schubas Tavern",
+     "city": "Chicago",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://www.arkosemusic.com/shows-1/schubas-tavern-in-chicago",
+     "added": "2026-12-17"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "7:00 PM",
+     "tz": "ET",
+     "venue": "Soul on Ice",
+     "city": "Detroit",
+     "region": "MI",
+     "country": "USA",
+     "url": "https://www.arkosemusic.com/shows-1/soul-on-ice-in-detroit",
+     "added": "2026-12-17"
+    }
+   ]
+  },
+  {
    "name": "Freestyle shows",
    "kind": "genre",
    "read": "2026-12-17",
