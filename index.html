@@ -193,6 +193,24 @@ button.cta{width:100%;border:0;text-align:left;cursor:pointer}
 .chips button{min-height:58px;gap:4px}
 .chips button small{font:800 9.5px/1 Inter,sans-serif;letter-spacing:1.6px;padding:3px 7px;border:1.5px solid var(--vc);border-radius:999px;background:color-mix(in srgb,var(--vc) 14%,transparent);box-shadow:0 0 8px color-mix(in srgb,var(--vc) 40%,transparent)}
 .chips button[aria-pressed=true] small{color:#111;border-color:rgba(0,0,0,.55);background:rgba(0,0,0,.08);box-shadow:none}
+.wn{position:relative;display:flex;align-items:center;gap:10px;width:100%;margin-top:12px;min-height:46px;padding:8px 18px;border:2px solid #f107a3;border-radius:10px;background:linear-gradient(90deg,rgba(241,7,163,.22),rgba(241,7,163,.06));color:#fff;text-align:left;cursor:pointer;box-shadow:0 0 14px rgba(241,7,163,.5),inset 0 0 12px rgba(241,7,163,.2)}
+.wn::before,.wn::after{content:"";position:absolute;top:50%;width:14px;height:14px;margin-top:-7px;border-radius:50%;background:#0b0a12;border:2px solid #f107a3}
+.wn::before{left:-9px;clip-path:inset(0 0 0 50%)}.wn::after{right:-9px;clip-path:inset(0 50% 0 0)}
+.wn .wl{font:400 20px/1 Anton,sans-serif;letter-spacing:1.2px;text-transform:uppercase;text-shadow:0 0 10px rgba(241,7,163,.9)}
+.wn .wl i{font-style:normal;color:#ffd400}
+.wn .wc{flex:1;font:800 11px/1.2 Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#ffd9f2}
+.wn .wc b{display:inline-block;min-width:22px;margin-right:6px;padding:4px 7px;border-radius:999px;background:#f107a3;color:#fff;text-align:center;box-shadow:0 0 10px rgba(241,7,163,.8)}
+.wn .wa{font:800 18px/1 Inter,sans-serif;color:#f107a3}
+.wn.z{box-shadow:none;background:rgba(241,7,163,.06);border-color:rgba(241,7,163,.55)}
+.wn.z .wl{text-shadow:none}.wn.z .wc{color:var(--mute)}
+.art .nw{position:absolute;top:44px;left:12px;z-index:2;padding:4px 9px;border-radius:6px;background:#f107a3;color:#fff;font:800 11px/1 Inter,sans-serif;letter-spacing:1.6px;text-transform:uppercase;box-shadow:0 0 12px rgba(241,7,163,.85)}
+.lr .bg.nw{background:#f107a3;color:#fff;margin-right:6px}
+button.lr{display:grid;width:100%;border:0;font:inherit;text-align:left;cursor:pointer}
+.lr .vp{display:inline-block;margin:6px 6px 0 0;padding:3px 9px;border-radius:7px;background:var(--vc);color:#111;font:800 11px Inter,sans-serif;letter-spacing:1px;text-transform:uppercase}
+.lp .wem{text-align:center;margin:70px auto 0;padding:0 10px}
+.lp .wem .ws{display:inline-flex;align-items:center;justify-content:center;width:84px;height:84px;border-radius:50%;border:2px solid #f107a3;color:#ffd400;font-size:40px;box-shadow:0 0 22px rgba(241,7,163,.6),inset 0 0 14px rgba(241,7,163,.3)}
+.lp .wem h3{margin:22px 0 8px;font:400 30px/1 Anton,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#fff;text-shadow:0 0 12px rgba(241,7,163,.8)}
+.lp .wem p{margin:0 auto;max-width:300px;color:var(--mute);font-size:15px;line-height:1.4}
 </style>
 </head>
 <body>
@@ -202,6 +220,7 @@ button.cta{width:100%;border:0;text-align:left;cursor:pointer}
 <svg class="seats" viewBox="0 0 1000 70" aria-hidden="true"><g transform="translate(40.0 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(123.6 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(207.2 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(290.8 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(374.4 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(458.0 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st me"/><path d="M-36 52H36V66H-36Z" class="st me"/></g><g transform="translate(541.6 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(625.2 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(708.8 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(792.4 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(876.0 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(959.6 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><path transform="translate(458 28) scale(1.3)" d="M0-10L[REDACTED-PAN]Z" fill="#111"/></svg>
 <div class="marq" aria-live="off"><div class="tk" id="tk"><span>Loading tonight's lineup…</span></div></div>
 <div class="stats" id="stats"></div>
+<button class="wn z" id="wn" type="button"><span class="wl"><i>★</i> Just Announced</span><span class="wc" id="wnc">Checking…</span><span class="wa" aria-hidden="true">→</span></button>
 </header>
 <nav class="chips" id="chips" aria-label="Venues"></nav>
 <nav class="wk" id="wk" aria-label="This week"></nav>
@@ -228,6 +247,8 @@ const now=new Date(),today=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(n
 const dt=d=>{const [y,m,x]=String(d||"").slice(0,10).split("-").map(Number);return new Date(y,m-1,x)};
 const fmt=(d,o)=>dt(d).toLocaleDateString("en-US",o);
 let EV=[],cur="all";
+const NEWFROM=(()=>{const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()-29);return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())})();
+const isNew=x=>{const a=String(x&&x.added||"").slice(0,10);return /^\d{4}-\d\d-\d\d$/.test(a)&&a>=NEWFROM&&a<=today};
 try{cur=localStorage.getItem("fr-v")||"all"}catch(e){}
 
 function art(e,id){
@@ -246,7 +267,7 @@ function art(e,id){
 function when(d){const n=Math.round((dt(d)-dt(today))/864e5);return n<=0?"Today":n===1?"Tomorrow":"In "+n+" days"}
 function card(e,i,hero){
  const v=V[e.v]||{};
- return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span>${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${e.n.length>24?" xs":e.n.length>16?" sm":""}">${esc(e.n)}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div>${stubNames(e)?`<div class="tm">${esc(stubNames(e))}</div>`:""}<div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
+ return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span>${isNew(e)?`<span class="nw">Just announced</span>`:""}${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${e.n.length>24?" xs":e.n.length>16?" sm":""}">${esc(e.n)}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div>${stubNames(e)?`<div class="tm">${esc(stubNames(e))}</div>`:""}<div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
 }
 function chips(){
  document.getElementById("chips").innerHTML=Object.entries(V).filter(([k,v])=>!(v.until&&today>v.until)).map(([k,v])=>k==="all"?`<button class="al" data-v="all" aria-pressed="${k===cur}"><span>All venues</span></button>`:`<button data-v="${k}" aria-pressed="${k===cur}" style="--vc:${VC[k]||"#ffd400"}" aria-label="${esc(v.n)}"><small>${esc(v.cy||v.city)}</small><span>${esc(v.vn||v.n)}</span></button>`).join("");
@@ -359,6 +380,7 @@ let LS=null,lcur="",lhide=false;
 const LOK={nj:/^https:\/\/(www\.)?njpac\.org\//,atl:/^https:\/\/([a-z0-9-]+\.)?citywinery\.com\//,nyc:/^https:\/\/([a-z0-9-]+\.)?citywinery\.com\//};
 const BG={"SOLD OUT":"so","Low tickets":"lo","Presale now":"ps"};
 function lrender(){
+ if(lcur==="new"){wrender();return}
  const L=LS&&LS[lcur],v=V[lcur]||{};
  const lp=document.getElementById("lp");lp.style.setProperty("--lc",VC[lcur]||"#ffd400");
  document.getElementById("lph").textContent=lcur==="nj"?"NJPAC 2027":lcur==="nyc"?"City Winery NYC":"City Winery ATL";
@@ -375,13 +397,47 @@ function lrender(){
   for(const r of show.filter(r=>r.d.slice(0,7)===m)){
    const ok=LOK[lcur]&&LOK[lcur].test(r.u||""),tag=ok?"a":"div";
    const meta=[r.dl,r.time,r.hall,r.t].filter(Boolean).map(esc).join(" · ");
-   const st=r.status?`<span class="bg ${BG[r.status]||"nt"}">${esc(r.status)}</span>`:"";
+   const st=(isNew(r)?`<span class="bg nw">Just announced</span>`:"")+(r.status?`<span class="bg ${BG[r.status]||"nt"}">${esc(r.status)}</span>`:"");
    const nt=r.note?` <span class="bg nt">${esc(r.note)}</span>`:"";
    h+=`<${tag} class="lr${r.status==="SOLD OUT"?" sold":""}"${ok?` href="${esc(r.u)}" target="_blank" rel="noopener"`:""}><div class="ds"><span class="w">${esc(fmt(r.d,{weekday:"short"}))}</span><span class="n">${esc(String(dt(r.d).getDate()))}</span></div><div><div class="ln">${esc(r.n)}</div><div class="lmeta">${meta}</div>${st}${nt}</div></${tag}>`;
   }
   for(const n of (L.notes||[]).filter(n=>n.m===m))h+=`<p class="nt">${esc(n.text)}${n.u&&LOK[lcur]&&LOK[lcur].test(n.u)?` <a href="${esc(n.u)}" target="_blank" rel="noopener">Details</a>`:""}</p>`;
  }
  h+=`<p class="lf">Times are ${esc(v.tz||"local")}, at ${esc(v.n||"")}. Tap a show to open its page on ${lcur==="nj"?"njpac.org":"citywinery.com"}.</p>`;
+ b.innerHTML=h;
+}
+function wItems(){
+ const a=EV.map((e,i)=>({k:"ev",i,e,d:e.d,added:String(e.added).slice(0,10),v:e.v})).filter(x=>isNew(x.e)&&x.d>=today&&!(V[x.v]?.until&&x.d>V[x.v].until));
+ for(const k of ["nj","atl","nyc"])for(const r of ((LS&&LS[k]&&LS[k].rows)||[]))if(isNew(r)&&r.d>=today)a.push({k:"ls",r,d:r.d,added:String(r.added).slice(0,10),v:k});
+ return a.sort((x,y)=>x.added<y.added?1:x.added>y.added?-1:x.d<y.d?-1:x.d>y.d?1:0);
+}
+function wnUpdate(){
+ const n=wItems().length,b=document.getElementById("wn");
+ b.classList.toggle("z",!n);
+ document.getElementById("wnc").innerHTML=n?`<b>${n}</b>in the last 30 days`:"Nothing just announced";
+ b.setAttribute("aria-label",n?`Just Announced: ${n} in the last 30 days`:"Just Announced: nothing just announced");
+ if(lcur==="new"&&document.getElementById("lp").classList.contains("on"))wrender();
+}
+function wrender(){
+ const lp=document.getElementById("lp");lp.style.setProperty("--lc","#f107a3");
+ document.getElementById("lph").textContent="Just Announced";
+ const it=wItems(),b=document.getElementById("lpb");
+ document.getElementById("lps").innerHTML=it.length?`<i>${it.length}</i> ${it.length===1?"show":"shows"} · announced in the last 30 days`:"Announced in the last 30 days";
+ if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><h3>Nothing just announced</h3><p>New shows at your venues show up here as soon as they're announced, and stay for 30 days.</p></div>`;return}
+ const y=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1),yd=y.getFullYear()+"-"+pad(y.getMonth()+1)+"-"+pad(y.getDate());
+ const w6=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6),wd=w6.getFullYear()+"-"+pad(w6.getMonth()+1)+"-"+pad(w6.getDate());
+ let h="",g="";
+ for(const x of it){
+  if(x.added!==g){g=x.added;const md=fmt(g,{month:"short",day:"numeric"}),rec=g===today||g===yd||g>=wd;h+=`<div class="lm">${esc(g===today?"Today":g===yd?"Yesterday":rec?fmt(g,{weekday:"long"}):md)}<small>${rec?"Announced "+esc(md):"Announced"}</small></div>`}
+  const v=V[x.v]||{},vp=`<span class="vp" style="--vc:${VC[x.v]||"#ffd400"}">${esc(v.n||"")}</span>`;
+  const ds=`<div class="ds"><span class="w">${esc(fmt(x.d,{month:"short"}))}</span><span class="n">${esc(String(dt(x.d).getDate()))}</span></div>`;
+  if(x.k==="ev"){const e=x.e;h+=`<button class="lr" type="button" data-ev="${x.i}">${ds}<div><div class="ln">${esc(dn(e))}</div><div class="lmeta">${esc(fmt(e.d,{weekday:"short"}))} · ${esc(e.time||"")}</div>${vp}</div></button>`}
+  else{const r=x.r,ok=LOK[x.v]&&LOK[x.v].test(r.u||""),tag=ok?"a":"div";
+   const meta=[fmt(r.d,{weekday:"short"}),r.time,r.hall].filter(Boolean).map(esc).join(" · ");
+   const st=r.status?`<span class="bg ${BG[r.status]||"nt"}">${esc(r.status)}</span>`:"";
+   h+=`<${tag} class="lr${r.status==="SOLD OUT"?" sold":""}"${ok?` href="${esc(r.u)}" target="_blank" rel="noopener"`:""}>${ds}<div><div class="ln">${esc(r.n)}</div><div class="lmeta">${meta}</div>${vp}${st}</div></${tag}>`}
+ }
+ h+=`<p class="lf">Tap a game or show for details. City Winery and NJPAC shows open on the venue's own site.</p>`;
  b.innerHTML=h;
 }
 function lopen(k){
@@ -391,12 +447,14 @@ function lopen(k){
 }
 function lclose(){document.getElementById("lp").classList.remove("on");document.body.style.overflow=""}
 document.getElementById("lpx").addEventListener("click",lclose);
-document.getElementById("lpb").addEventListener("click",ev=>{if(ev.target.id==="lph2"){lhide=!lhide;lrender()}});
+document.getElementById("lpb").addEventListener("click",ev=>{if(ev.target.id==="lph2"){lhide=!lhide;lrender();return}const w=ev.target.closest("[data-ev]");if(w)open(+w.dataset.ev)});
+document.getElementById("wn").addEventListener("click",()=>lopen("new"));
+function loadLists(){fetch("lists.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{LS=j;wnUpdate();if(document.getElementById("lp").classList.contains("on"))lrender()}).catch(()=>{})}
 document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.closest("[data-list]");if(c){lopen(c.dataset.list);return}const b=ev.target.closest(".p");if(b)open(+b.dataset.i)});
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17h";let EVU="";
+const BUILD="2026-12-17i";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(EVU&&j.updated+JSON.stringify(j.events)!==EVU)loadEvents()}).catch(()=>{});
@@ -410,6 +468,8 @@ fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>
  EV=j.events||[];
  marquee();
  render();
+ wnUpdate();
+ if(!LS)loadLists();
 }).catch(()=>{document.getElementById("tk").innerHTML="<span>Couldn't load the schedule. Pull down to refresh.</span>"});
 }
 loadEvents();
