@@ -193,8 +193,8 @@ const V={
  all:{n:"All",city:""},
  pru:{n:"Prudential Center",s:"Prudential",city:"NJ",place:"Newark, NJ",tz:"ET",u:"https://www.prucenter.com/events"},
  rog:{n:"Rogers Arena",s:"Rogers",city:"YVR",place:"Vancouver, BC",tz:"PT",u:"https://rogersarena.com/events/"},
- bar:{n:"Barclays Center",s:"Barclays",city:"NYC",place:"Brooklyn, NY",tz:"ET",until:"2026-12-31",u:"https://www.barclayscenter.com"},
- nj:{n:"NJPAC",s:"NJPAC",city:"NJ",place:"Newark, NJ",tz:"ET",u:"https://www.njpac.org/events"},
+ bar:{n:"Barclays Center",s:"Barclays",city:"NYC",place:"Brooklyn, NY",tz:"ET",until:"2026-12-31",u:"https://www.barclayscenter.com/events"},
+ nj:{n:"NJPAC",s:"NJPAC",city:"NJ",place:"Newark, NJ",tz:"ET",u:"https://www.njpac.org/tickets-events/"},
  atl:{n:"City Winery Atlanta",s:"City Winery",city:"ATL",place:"Atlanta, GA",tz:"ET"}
 };
 const VC={pru:"#ff4d6d",rog:"#3ee0ff",bar:"#f5f5f5",nj:"#ffd400",atl:"#c77dff"};
@@ -223,7 +223,7 @@ function art(e,id){
 function when(d){const n=Math.round((dt(d)-dt(today))/864e5);return n<=0?"Today":n===1?"Tomorrow":"In "+n+" days"}
 function card(e,i,hero){
  const v=V[e.v]||{};
- return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span>${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${dn(e).length>24?" xs":dn(e).length>16?" sm":""}">${esc(dn(e))}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div><div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
+ return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span>${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${dn(e).length>24?" xs":dn(e).length>16?" sm":""}"${dn(e).length>30?' style="text-wrap:balance"':""}>${esc(dn(e))}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div><div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
 }
 function chips(){
  document.getElementById("chips").innerHTML=Object.entries(V).map(([k,v])=>`<button data-v="${k}" aria-pressed="${k===cur}">${esc(v.s||v.n)}</button>`).join("");
@@ -279,7 +279,7 @@ function week(list){
 }
 function marquee(){
  const up=EV.filter(e=>e.d>=today&&!(V[e.v]?.until&&e.d>V[e.v].until)).slice(0,6);
- const line=up.map(e=>`<b>${esc(when(e.d))}</b> ★ ${esc(e.n)} · ${esc(V[e.v]?.s||"")} ${esc(e.time)}`).join(" &nbsp;&nbsp; ");
+ const line=up.map(e=>`<b>${esc(when(e.d))}</b> ★ ${esc(dn(e))} · ${esc(V[e.v]?.s||"")} ${esc(e.time)}`).join(" &nbsp;&nbsp; ");
  const t=line||"Nothing on the board yet";
  TKT=t;runTk();
  const fut=EV.filter(e=>e.d>=today&&!(V[e.v]?.until&&e.d>V[e.v].until));
@@ -288,6 +288,7 @@ function marquee(){
 }
 function fmtISO(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
 const LG={Devils:"nhl",Canucks:"nhl",Sirens:"pwhl",Warriors:"nll",Nets:"nba"};
+const HN={Devils:"New Jersey Devils",Canucks:"Vancouver Canucks",Sirens:"New York Sirens",Warriors:"Vancouver Warriors",Nets:"Brooklyn Nets"};
 const TM={
 nhl:{Ducks:["Anaheim","Anaheim, California"],Bruins:["Boston","Boston, Massachusetts"],Sabres:["Buffalo","Buffalo, New York"],Flames:["Calgary","Calgary, Alberta"],Hurricanes:["Carolina","Raleigh, North Carolina"],Blackhawks:["Chicago","Chicago, Illinois"],Avalanche:["Colorado","Denver, Colorado"],"Blue Jackets":["Columbus","Columbus, Ohio"],Stars:["Dallas","Dallas, Texas"],"Red Wings":["Detroit","Detroit, Michigan"],Oilers:["Edmonton","Edmonton, Alberta"],Panthers:["Florida","Sunrise, Florida"],Kings:["Los Angeles","Los Angeles, California"],Wild:["Minnesota","St. Paul, Minnesota"],Canadiens:["Montréal","Montréal, Québec"],Predators:["Nashville","Nashville, Tennessee"],Devils:["New Jersey","Newark, New Jersey"],Islanders:["New York","Elmont, New York"],Rangers:["New York","New York, New York"],Senators:["Ottawa","Ottawa, Ontario"],Flyers:["Philadelphia","Philadelphia, Pennsylvania"],Penguins:["Pittsburgh","Pittsburgh, Pennsylvania"],Sharks:["San Jose","San Jose, California"],Kraken:["Seattle","Seattle, Washington"],Blues:["St. Louis","St. Louis, Missouri"],Lightning:["Tampa Bay","Tampa, Florida"],"Maple Leafs":["Toronto","Toronto, Ontario"],Mammoth:["Utah","Salt Lake City, Utah"],Canucks:["Vancouver","Vancouver, British Columbia"],"Golden Knights":["Vegas","Las Vegas, Nevada"],Capitals:["Washington","Washington, D.C."],Jets:["Winnipeg","Winnipeg, Manitoba"]},
 pwhl:{Charge:["Ottawa","Ottawa, Ontario"],Frost:["Minnesota","St. Paul, Minnesota"],Goldeneyes:["Vancouver","Vancouver, British Columbia"],Havoc:["Hamilton","Hamilton, Ontario"],Sceptres:["Toronto","Toronto, Ontario"],"Sea Lions":["San Jose","San Jose, California"],Vanguards:["Vegas","Las Vegas, Nevada"],Victoire:["Montréal","Montréal, Québec"]},
@@ -299,13 +300,13 @@ function vis(e){
  const f=new RegExp("vs ([^.:]+?) "+m[2].replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"\\b").exec(e.s||"");
  return f?{home:m[1],team:m[2],city:f[1],place:""}:null;
 }
-function dn(e){const x=vis(e);return x?`${x.home} vs ${x.city} ${x.team}`:e.n}
+function dn(e){const x=vis(e);return x?`${HN[x.home]||x.home} vs ${x.city} ${x.team}`:e.n}
 function visLine(e){const x=vis(e);return x?`<dt>Visitors</dt><dd>${esc(x.city+" "+x.team)}${x.place?" · "+esc(x.place):""}</dd>`:""}
 function links(e,v){
  const ev=/^https:\/\//.test(e.u||"")?e.u:"",vu=/^https:\/\//.test(v.u||"")?v.u:"";
  let h="";
  if(ev)h+=`<a class="rp" href="${esc(ev)}" target="_blank" rel="noopener">Official event page</a>`;
- if(vu&&vu!==ev)h+=`<a class="rp rp2" href="${esc(vu)}" target="_blank" rel="noopener">${esc(v.n)} venue info</a>`;
+ if(vu&&vu!==ev)h+=`<a class="rp rp2" href="${esc(vu)}" target="_blank" rel="noopener">${esc(v.n)} events calendar</a>`;
  return h?`<div class="links">${h}</div>`:"";
 }
 function fitNames(root){
@@ -369,12 +370,24 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-fetch("events.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{
+const BUILD="2026-12-17c";let EVU="";
+function fresh(){
+ if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
+ fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(EVU&&j.updated+JSON.stringify(j.events)!==EVU)loadEvents()}).catch(()=>{});
+}
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")fresh()});
+addEventListener("pageshow",ev=>{if(ev.persisted)fresh()});
+setTimeout(fresh,1500);
+function loadEvents(){
+fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{
+ EVU=j.updated+JSON.stringify(j.events);
  EV=j.events||[];
  marquee();
  document.getElementById("foot").textContent="Times are local to each venue. Updated "+fmt(j.updated,{month:"short",day:"numeric",year:"numeric"})+". Barclays shown through Dec 31.";
  render();
 }).catch(()=>{document.getElementById("tk").innerHTML="<span>Couldn't load the schedule. Pull down to refresh.</span>"});
+}
+loadEvents();
 }
 </script>
 </body>
