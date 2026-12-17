@@ -290,7 +290,7 @@ function fmtISO(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getD
 function links(e,v){
  const ev=/^https:\/\//.test(e.u||"")?e.u:"",vu=/^https:\/\//.test(v.u||"")?v.u:"";
  let h="";
- if(ev)h+=`<a class="rp" href="${esc(ev)}" target="_blank" rel="noopener">Event page</a>`;
+ if(ev)h+=`<a class="rp" href="${esc(ev)}" target="_blank" rel="noopener">Official event page</a>`;
  if(vu&&vu!==ev)h+=`<a class="rp rp2" href="${esc(vu)}" target="_blank" rel="noopener">${esc(v.n)} venue info</a>`;
  return h?`<div class="links">${h}</div>`:"";
 }
