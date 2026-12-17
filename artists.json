@@ -522,6 +522,7 @@
    "shows": [
     {
      "date": "2027-05-19",
+     "time": "Time to come",
      "tz": "AT",
      "venue": "Centre Jean-Daigle",
      "city": "Edmundston",
@@ -531,6 +532,7 @@
     },
     {
      "date": "2027-05-22",
+     "time": "Time to come",
      "tz": "ET",
      "venue": "OLG Stage at Fallsview Casino",
      "city": "Niagara Falls",
@@ -551,6 +553,7 @@
    "shows": [
     {
      "date": "2026-12-29",
+     "time": "Time to come",
      "tz": "PT",
      "venue": "Harrah's Showroom at Harrah's Las Vegas",
      "city": "Las Vegas",
@@ -560,6 +563,7 @@
     },
     {
      "date": "2026-12-30",
+     "time": "Time to come",
      "tz": "PT",
      "venue": "Harrah's Showroom at Harrah's Las Vegas",
      "city": "Las Vegas",
@@ -569,6 +573,7 @@
     },
     {
      "date": "2026-12-31",
+     "time": "Time to come",
      "tz": "PT",
      "venue": "Harrah's Showroom at Harrah's Las Vegas",
      "city": "Las Vegas",
@@ -578,6 +583,7 @@
     },
     {
      "date": "2027-01-02",
+     "time": "Time to come",
      "tz": "PT",
      "venue": "Harrah's Showroom at Harrah's Las Vegas",
      "city": "Las Vegas",
@@ -587,6 +593,7 @@
     },
     {
      "date": "2027-02-12",
+     "time": "Time to come",
      "tz": "CT",
      "venue": "Margaritaville Resort Casino",
      "city": "Bossier City",
@@ -674,6 +681,7 @@
     },
     {
      "date": "2027-04-10",
+     "time": "Time to come",
      "tz": "ET",
      "venue": "Sound Board at MotorCity Casino Hotel",
      "city": "Detroit",
