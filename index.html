@@ -342,6 +342,20 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 .lpw .ah .an{font-size:30px}
 .lpw .ah .ac{font-size:13px}
 .ml,.art svg.ml{position:static;display:inline-block;width:max(22px,1.8em);height:max(22px,1.8em);vertical-align:middle;margin:-.6em .15em -.6em .4em;flex:none;overflow:visible;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 5px rgba(213,43,30,.95)) drop-shadow(0 0 10px rgba(255,40,40,.55))}
+.nwp{display:inline-block;vertical-align:middle;margin:-3px 0 -3px 8px;padding:3px 7px 2px;border-radius:999px;background:#f107a3;color:#fff;font:800 10px/1.1 Inter,sans-serif;letter-spacing:1.5px;text-transform:uppercase;box-shadow:0 0 6px rgba(241,7,163,.95),0 0 14px rgba(241,7,163,.6);text-shadow:0 0 4px rgba(255,255,255,.6)}
+.lp.lpw .nwp{font-size:11.5px;padding:4px 9px 3px}
+.lp .wem button.wv{position:relative}
+.lp .wem .wv>.nwp{position:absolute;top:-9px;right:-6px;margin:0;z-index:2}
+.lp .wem .wv small .ml{width:30px;height:30px;margin:-10px 0 -10px 7px}
+.lp .wem .wv.wa{grid-column:1/-1;flex-direction:row;align-items:center;gap:14px;border:1.5px solid color-mix(in srgb,#2de2ff 75%,transparent);border-left:3px solid #2de2ff;background:rgba(45,226,255,.07);box-shadow:0 0 14px rgba(45,226,255,.45),inset 0 0 12px -4px rgba(45,226,255,.6)}
+.lp .wem .wv.wa .mic{flex:none;width:34px;height:34px;fill:none;stroke:#2de2ff;stroke-width:1.8;stroke-linecap:round;filter:drop-shadow(0 0 5px rgba(45,226,255,.9))}
+.lp .wem .wv.wa .wat{display:flex;flex-direction:column;gap:6px;min-width:0}
+.lp .wem .wv.wa .wat>span{font:400 23px/1 Anton,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#fff;text-shadow:0 0 8px rgba(45,226,255,.8)}
+.lp.lpw .wem .wv.wa .wat>span{font-size:29px}
+.lp .wem .wv.wa .wat small{color:#2de2ff;text-transform:none;letter-spacing:.5px}
+.lp .wem2,.lp.lpw .wem2{margin-top:28px}
+.lp .wem2 .wwl{margin-top:0}
+.lp .ac .nwp{margin-left:8px}
 .lr .lacts{font-size:12.5px;font-weight:700;color:#1b6f80;margin-top:4px;line-height:1.35}
 .lpw .lr .lacts{font-size:14.5px}
 .lm.lg{margin-top:34px;padding-top:18px;border-top:1px dashed rgba(45,226,255,.35)}
@@ -569,12 +583,17 @@ function wnUpdate(){
  b.setAttribute("aria-label",n?`Just Announced: ${n} new ${n===1?"event":"events"} in the last 30 days`:"Just Announced: stay tuned, the newest event announcements land here first");
  if(lcur==="new"&&document.getElementById("lp").classList.contains("on"))wrender();
 }
+const NWP=`<span class="nwp">NEW</span>`,MIC=`<svg class="mic" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="2.5" width="7" height="12" rx="3.5"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3.5M8.5 21.5h7"/></svg>`;
+function wTiles(it){
+ const vn=new Set(it.filter(x=>x.v).map(x=>x.v)),as=arList().filter(A=>!isG(A)).length,sn=arUniq(arShows()),an=it.some(x=>x.k==="ar");
+ return `<div class="wwl">On the watch</div><div class="wvs">${["pru","rog","bar","nj","atl","nyc"].map(k=>`<button class="wv" type="button" data-go="${k}" style="--vc:${VC[k]}" aria-label="Open ${esc(V[k].n)}">${vn.has(k)?NWP:""}<small>${esc(V[k].cy)}${V[k].ca?ML:""}</small><span>${esc(V[k].vn||V[k].n)}</span></button>`).join("")}<button class="wv wa" type="button" data-go="art" style="--vc:${AWC}" aria-label="Open Artist Watch">${an?NWP:""}${MIC}<span class="wat"><span>Artist Watch</span><small>${as} ${as===1?"artist":"artists"} · ${sn} ${sn===1?"show":"shows"}</small></span></button></div>`;
+}
 function wrender(){
  const lp=document.getElementById("lp");lp.style.setProperty("--lc","#f107a3");
  document.getElementById("lph").textContent="Just Announced";
  const it=wItems(),b=document.getElementById("lpb");
  document.getElementById("lps").innerHTML=it.length?`<i>${it.length}</i> ${it.length===1?"event":"events"} · announced in the last 30 days`:"Announced in the last 30 days";
- if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><div class="wst">Stay tuned</div><p>The freshest event announcements at your venues land here first.</p><div class="wwl">On the watch</div><div class="wvs">${["pru","rog","bar","nj","atl","nyc"].map(k=>`<button class="wv" type="button" data-go="${k}" style="--vc:${VC[k]}" aria-label="Open ${esc(V[k].n)}"><small>${esc(V[k].cy)}${V[k].ca?ML:""}</small><span>${esc(V[k].vn||V[k].n)}</span></button>`).join("")}</div><p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
+ if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><div class="wst">Stay tuned</div><p>The freshest event announcements and new artist dates land here first.</p>${wTiles(it)}<p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
  const y=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1),yd=y.getFullYear()+"-"+pad(y.getMonth()+1)+"-"+pad(y.getDate());
  const w6=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6),wd=w6.getFullYear()+"-"+pad(w6.getMonth()+1)+"-"+pad(w6.getDate());
  let h="",g="";
@@ -583,12 +602,13 @@ function wrender(){
   if(x.k==="ar"){h+=arRow(x.A,x.s,true);continue}
   const v=V[x.v]||{},vp=`<span class="vp" style="--vc:${VC[x.v]||"#ffd400"}">${esc(v.n||"")}${v.ca?ML:""}</span>`;
   const ds=`<div class="ds"><span class="w">${esc(fmt(x.d,{month:"short"}))}</span><span class="n">${esc(String(dt(x.d).getDate()))}</span></div>`;
-  if(x.k==="ev"){const e=x.e;h+=`<button class="lr" type="button" data-ev="${x.i}">${ds}<div><div class="ln">${esc(dn(e))}</div><div class="lmeta">${esc(fmt(e.d,{weekday:"short"}))} · ${esc(e.time||"")}</div>${vp}</div></button>`}
+  if(x.k==="ev"){const e=x.e;h+=`<button class="lr" type="button" data-ev="${x.i}">${ds}<div><div class="ln">${esc(dn(e))}${NWP}</div><div class="lmeta">${esc(fmt(e.d,{weekday:"short"}))} · ${esc(e.time||"")}</div>${vp}</div></button>`}
   else{const r=x.r,ok=LOK[x.v]&&LOK[x.v].test(r.u||""),tag=ok?"a":"div";
    const meta=[fmt(r.d,{weekday:"short"}),r.time,r.hall].filter(Boolean).map(esc).join(" · ");
    const st=r.status?`<span class="bg ${BG[r.status]||"nt"}">${esc(r.status)}</span>`:"";
-   h+=`<${tag} class="lr${r.status==="SOLD OUT"?" sold":""}"${ok?` href="${esc(r.u)}" target="_blank" rel="noopener"`:""}>${ds}<div><div class="ln">${esc(r.n)}</div><div class="lmeta">${meta}</div>${vp}${st}</div></${tag}>`}
+   h+=`<${tag} class="lr${r.status==="SOLD OUT"?" sold":""}"${ok?` href="${esc(r.u)}" target="_blank" rel="noopener"`:""}>${ds}<div><div class="ln">${esc(r.n)}${NWP}</div><div class="lmeta">${meta}</div>${vp}${st}</div></${tag}>`}
  }
+ h+=`<div class="wem wem2">${wTiles(it)}</div>`;
  h+=`<p class="lf">Tap an event for details. Events from the venue calendars open on the venue's own site, and artist shows open their ticket page.</p>`;
  b.innerHTML=h;
 }
@@ -599,7 +619,7 @@ function lopen(k){
 }
 function lclose(){document.getElementById("lp").classList.remove("on");document.body.style.overflow=""}
 document.getElementById("lpx").addEventListener("click",lclose);
-document.getElementById("lpb").addEventListener("click",ev=>{const ax=ev.target.closest("[data-ax]");if(ax){const k=ax.dataset.ax,op=ax.getAttribute("aria-expanded")!=="true";op?AWOPEN.add(k):AWOPEN.delete(k);ax.setAttribute("aria-expanded",String(op));const bd=document.getElementById(ax.getAttribute("aria-controls"));if(bd)bd.hidden=!op;return}if(ev.target.id==="lph2"){lhide=!lhide;lrender();return}const g=ev.target.closest("[data-go]");if(g){const k=g.dataset.go,vv=V[k]||{};if(k==="nj"||k==="atl"||k==="nyc"||(vv.list&&vv.until&&today>vv.until)){lopen(k)}else{lclose();cur=k;try{localStorage.setItem("fr-v",cur)}catch(e){}chips();render();const hd=document.querySelector("header");scrollTo({top:Math.max(0,hd.getBoundingClientRect().bottom+scrollY)})}return}const w=ev.target.closest("[data-ev]");if(w)open(+w.dataset.ev)});
+document.getElementById("lpb").addEventListener("click",ev=>{const ax=ev.target.closest("[data-ax]");if(ax){const k=ax.dataset.ax,op=ax.getAttribute("aria-expanded")!=="true";op?AWOPEN.add(k):AWOPEN.delete(k);ax.setAttribute("aria-expanded",String(op));const bd=document.getElementById(ax.getAttribute("aria-controls"));if(bd)bd.hidden=!op;return}if(ev.target.id==="lph2"){lhide=!lhide;lrender();return}const g=ev.target.closest("[data-go]");if(g){const k=g.dataset.go,vv=V[k]||{};if(k==="art"||k==="nj"||k==="atl"||k==="nyc"||(vv.list&&vv.until&&today>vv.until)){lopen(k)}else{lclose();cur=k;try{localStorage.setItem("fr-v",cur)}catch(e){}chips();render();const hd=document.querySelector("header");scrollTo({top:Math.max(0,hd.getBoundingClientRect().bottom+scrollY)})}return}const w=ev.target.closest("[data-ev]");if(w)open(+w.dataset.ev)});
 document.getElementById("wn").addEventListener("click",()=>lopen("new"));
 let AR=null;
 const AWC="#2de2ff";
@@ -620,7 +640,7 @@ function arRow(A,s,tag){
  const st=(isNew(s)&&!tag?`<span class="bg nw">Just announced</span>`:"")+(s.status?`<span class="bg ${BG[s.status]||"nt"}">${esc(s.status)}</span>`:"")+(s.note?`<span class="bg nt">${esc(s.note)}</span>`:"");
  const ttl=s.title||"";const top=tag?esc(isG(A)?(ttl||s.venue||"Freestyle show"):A.name):esc(ttl||s.venue||s.city||"Venue to come");const plc=[s.city,s.region||s.country].filter(Boolean).join(", ");const vline=ttl&&!tag?[s.venue,plc].filter(Boolean).join(", "):plc;
  const meta=tag?[arMeta(s),arWhere(s)].filter(Boolean).map(esc).join(" · "):[arMeta(s),vline].filter(Boolean).map(esc).join(" · ");const CAN=s.country==="Canada"&&(s.city||s.region)?ML:"";const acts=s.acts?`<div class="lacts">${esc(s.acts)}</div>`:"";
- return `<div class="lr ar${s.status==="SOLD OUT"?" sold":""}">${ds}<div><div class="ln">${top}</div><div class="lmeta">${meta}${CAN}</div>${acts}${tag?`<span class="vp aw">${isG(A)?"Freestyle":"Artist watch"}</span>`:""}${st}</div>${u?`<a class="tkt" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Tickets for ${esc(A.name)} on ${esc(fmt(s.date,{month:"long",day:"numeric"}))}">Tickets</a>`:"<span></span>"}</div>`;
+ return `<div class="lr ar${s.status==="SOLD OUT"?" sold":""}">${ds}<div><div class="ln">${top}${tag?NWP:""}</div><div class="lmeta">${meta}${CAN}</div>${acts}${tag?`<span class="vp aw">${isG(A)?"Freestyle":"Artist watch"}</span>`:""}${st}</div>${u?`<a class="tkt" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Tickets for ${esc(A.name)} on ${esc(fmt(s.date,{month:"long",day:"numeric"}))}">Tickets</a>`:"<span></span>"}</div>`;
 }
 function awUpdate(){
  const c=document.getElementById("awc"),b=document.getElementById("aw"),as=arList().filter(A=>!isG(A)),sh=arShows(),nx=sh[0],sn=arUniq(sh);
@@ -638,7 +658,7 @@ function arender(){
  const cnt=A=>sh.filter(x=>x.A===A).length;
  let h="",ix=0;
  const one=(A,gr)=>{const rows=sh.filter(x=>x.A===A),n=rows.length,id="ab"+(ix++),op=n&&AWOPEN.has(A.name);
-  const lbl=`<span class="at"><span class="an">${esc(A.name)}</span><span class="ac">${n?n+" "+(n===1?"show":"shows"):"No dates yet"}</span></span>`;
+  const lbl=`<span class="at"><span class="an">${esc(A.name)}</span><span class="ac">${n?n+" "+(n===1?"show":"shows"):"No dates yet"}${(A.shows||[]).some(isNew)?NWP:""}</span></span>`;
   if(!n){h+=`<div class="ah none${gr?" gr":""}">${lbl}</div>`;return}
   h+=`<button type="button" class="ah${gr?" gr":""}" data-ax="${esc(A.name)}" aria-expanded="${op}" aria-controls="${id}" aria-label="${esc(A.name)}, ${n} ${n===1?"show":"shows"}">${lbl}${PB}</button><div class="ab" id="${id}"${op?"":" hidden"}>${rows.map(x=>arRow(A,x.s,false)).join("")}</div>`};
  for(const A of as.slice().sort((x,y)=>cnt(y)-cnt(x)||String(x.name).localeCompare(String(y.name))))one(A,false);
@@ -654,7 +674,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17w";let EVU="";
+const BUILD="2026-12-17x";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  loadArtists();
