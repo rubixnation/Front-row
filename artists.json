@@ -618,6 +618,18 @@
      "url": "https://www.stnj.org/events/detail/freestyle-flashback-concert-2027",
      "title": "Freestyle Flashback Concert 2027",
      "acts": "TKA, George LaMond, Judy Torres, Cynthia, Lisette Melendez, Rockell, Soave, Tony Moran, Sammy Zone"
+    },
+    {
+     "date": "2027-02-13",
+     "time": "9:00 PM",
+     "tz": "CT",
+     "venue": "V-Live Music & Entertainment",
+     "city": "Chicago",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://www.eventbrite.com/e/freestyle-fever-george-lamond-cynthia-live-in-concert-tickets-2005491323535",
+     "title": "Freestyle Fever",
+     "acts": "George Lamond, Cynthia"
     }
    ]
   },
@@ -635,7 +647,7 @@
      "country": "USA",
      "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
      "title": "Freestyle Explosion",
-     "acts": "Stevie B, Exposé and more"
+     "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
     },
     {
      "date": "2027-03-07",
@@ -659,7 +671,7 @@
      "country": "USA",
      "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
      "title": "Beyond the Beat Live",
-     "acts": "Jody Watley, Stevie B, Safire, Robin S., GEORGIO and more"
+     "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
     }
    ]
   },
@@ -677,7 +689,7 @@
      "country": "USA",
      "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
      "title": "Freestyle Explosion",
-     "acts": "Stevie B, Exposé and more"
+     "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
     },
     {
      "date": "2027-04-10",
@@ -702,8 +714,42 @@
    "shows": []
   },
   {
-   "name": "Freestyle shows",
-   "kind": "genre",
+   "name": "Shannon",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "The Cover Girls",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-02-12",
+     "time": "8:00 PM",
+     "tz": "CT",
+     "venue": "Warehouse Live Midtown",
+     "city": "Houston",
+     "region": "TX",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVPa",
+     "title": "The Cover Girls",
+     "note": "18 and over"
+    },
+    {
+     "date": "2027-03-06",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "YouTube Theater",
+     "city": "Inglewood",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
+     "title": "Freestyle Explosion",
+     "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
+    }
+   ]
+  },
+  {
+   "name": "Lisette Melendez",
    "read": "2026-12-17",
    "shows": [
     {
@@ -721,6 +767,66 @@
     {
      "date": "2027-03-06",
      "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "St. George Theatre",
+     "city": "Staten Island",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/freestyle-forever-2027-staten-island-new-york-03-06-2027/event/0000653DB305B50D",
+     "title": "Freestyle Forever 2027",
+     "acts": "TKA/K7, Coro, Lisette Melendez, C-Bank, Soave, Tony Moran, Pretty Poison, Fascination"
+    },
+    {
+     "date": "2027-05-01",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Hard Rock Live at Etess Arena",
+     "city": "Atlantic City",
+     "region": "NJ",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
+     "title": "Beyond the Beat Live",
+     "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
+    }
+   ]
+  },
+  {
+   "name": "Safire",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-05-01",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Hard Rock Live at Etess Arena",
+     "city": "Atlantic City",
+     "region": "NJ",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
+     "title": "Beyond the Beat Live",
+     "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
+    }
+   ]
+  },
+  {
+   "name": "Trinere",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-01-30",
+     "time": "8:00 PM",
+     "tz": "PT",
+     "venue": "Oxnard Performing Arts Center",
+     "city": "Oxnard",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P30E",
+     "title": "Lisa Lisa with Trinere",
+     "acts": "Lisa Lisa, Trinere"
+    },
+    {
+     "date": "2027-03-06",
+     "time": "7:30 PM",
      "tz": "PT",
      "venue": "YouTube Theater",
      "city": "Inglewood",
@@ -728,7 +834,98 @@
      "country": "USA",
      "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
      "title": "Freestyle Explosion",
-     "acts": "Stevie B, Exposé and more"
+     "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
+    }
+   ]
+  },
+  {
+   "name": "Freestyle shows",
+   "kind": "genre",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-01-30",
+     "time": "8:00 PM",
+     "tz": "PT",
+     "venue": "Oxnard Performing Arts Center",
+     "city": "Oxnard",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P30E",
+     "title": "Lisa Lisa with Trinere",
+     "acts": "Lisa Lisa, Trinere"
+    },
+    {
+     "date": "2027-02-06",
+     "time": "7:00 PM",
+     "tz": "ET",
+     "venue": "State Theatre New Jersey",
+     "city": "New Brunswick",
+     "region": "NJ",
+     "country": "USA",
+     "url": "https://www.stnj.org/events/detail/freestyle-flashback-concert-2027",
+     "title": "Freestyle Flashback Concert 2027",
+     "acts": "TKA, George LaMond, Judy Torres, Cynthia, Lisette Melendez, Rockell, Soave, Tony Moran, Sammy Zone"
+    },
+    {
+     "date": "2027-02-12",
+     "time": "8:00 PM",
+     "tz": "CT",
+     "venue": "Warehouse Live Midtown",
+     "city": "Houston",
+     "region": "TX",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVPa",
+     "title": "The Cover Girls",
+     "note": "18 and over"
+    },
+    {
+     "date": "2027-02-13",
+     "time": "8:00 PM",
+     "tz": "CT",
+     "venue": "Distro Music Hall",
+     "city": "Berwyn",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://www.eventbrite.com/e/freestyle-takeover-valentines-edition-concert-dance-party-tickets-2005063257177",
+     "title": "Freestyle TakeOver Valentine's Edition",
+     "acts": "April, Rochelle, Troy Guy with Lucy Love, Jasmin, Jesse B, Jen La Faire"
+    },
+    {
+     "date": "2027-02-13",
+     "time": "9:00 PM",
+     "tz": "CT",
+     "venue": "V-Live Music & Entertainment",
+     "city": "Chicago",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://www.eventbrite.com/e/freestyle-fever-george-lamond-cynthia-live-in-concert-tickets-2005491323535",
+     "title": "Freestyle Fever",
+     "acts": "George Lamond, Cynthia"
+    },
+    {
+     "date": "2027-03-06",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "YouTube Theater",
+     "city": "Inglewood",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
+     "title": "Freestyle Explosion",
+     "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
+    },
+    {
+     "date": "2027-03-06",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "St. George Theatre",
+     "city": "Staten Island",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/freestyle-forever-2027-staten-island-new-york-03-06-2027/event/0000653DB305B50D",
+     "title": "Freestyle Forever 2027",
+     "acts": "TKA/K7, Coro, Lisette Melendez, C-Bank, Soave, Tony Moran, Pretty Poison, Fascination"
     },
     {
      "date": "2027-03-07",
@@ -764,7 +961,7 @@
      "country": "USA",
      "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
      "title": "Beyond the Beat Live",
-     "acts": "Jody Watley, Stevie B, Safire, Robin S., GEORGIO and more"
+     "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
     },
     {
      "date": "2027-11-13",
