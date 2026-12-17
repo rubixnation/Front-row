@@ -574,7 +574,7 @@ document.getElementById("lpx").addEventListener("click",lclose);
 document.getElementById("lpb").addEventListener("click",ev=>{if(ev.target.id==="lph2"){lhide=!lhide;lrender();return}const g=ev.target.closest("[data-go]");if(g){const k=g.dataset.go,vv=V[k]||{};if(k==="nj"||k==="atl"||k==="nyc"||(vv.list&&vv.until&&today>vv.until)){lopen(k)}else{lclose();cur=k;try{localStorage.setItem("fr-v",cur)}catch(e){}chips();render();const hd=document.querySelector("header");scrollTo({top:Math.max(0,hd.getBoundingClientRect().bottom+scrollY)})}return}const w=ev.target.closest("[data-ev]");if(w)open(+w.dataset.ev)});
 document.getElementById("wn").addEventListener("click",()=>lopen("new"));
 let AR=null;
-const AWD=/[?&]aw=demo\b/.test(location.search),AWC="#2de2ff";
+const AWC="#2de2ff";
 const ARW=`<span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7"/></svg></span>`;
 function arUrl(u){try{const x=new URL(String(u||""));return x.protocol==="https:"?x.href:""}catch(e){return""}}
 const AWOK=c=>/^(us|usa|u\.s\.a?\.?|united states( of america)?|canada|ca)$/i.test(String(c||"").trim());
@@ -612,7 +612,7 @@ function arender(){
  h+=`<p class="lf">Shows in Canada and the USA only. Times are local to each venue. Tickets opens Ticketmaster, or the venue's own page when Ticketmaster doesn't sell that show.</p>`;
  b.innerHTML=h;
 }
-function loadArtists(){fetch((AWD?"artists-demo.json":"artists.json")+"?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{AR=j&&typeof j==="object"?j:{artists:[]};awUpdate();wnUpdate()}).catch(()=>{if(!AR){AR={artists:[]};awUpdate()}})}
+function loadArtists(){fetch("artists.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(j=>{AR=j&&typeof j==="object"?j:{artists:[]};awUpdate();wnUpdate()}).catch(()=>{if(!AR){AR={artists:[]};awUpdate()}})}
 document.getElementById("aw").addEventListener("click",()=>lopen("art"));
 
 function loadLists(){fetch("lists.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{LS=j;wnUpdate();if(document.getElementById("lp").classList.contains("on"))lrender()}).catch(()=>{})}
