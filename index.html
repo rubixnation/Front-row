@@ -31,10 +31,10 @@ h1 b{color:var(--acc);font-weight:400}
 .chips{display:flex;gap:10px;overflow-x:auto;padding:14px 18px 10px;position:sticky;top:0;background:var(--bg);z-index:5;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .chips::-webkit-scrollbar{display:none}
 .chips button{--vc:var(--acc);flex:none;position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-height:52px;padding:7px 16px 7px 15px;border:1px solid #2c2940;border-left:3px solid var(--vc);border-radius:10px;background:linear-gradient(180deg,#1d1a2b,#141220);color:var(--ink);text-align:left;cursor:pointer;transition:box-shadow .2s,background .2s}
-.chips button::after{content:"";position:absolute;right:9px;top:8px;bottom:8px;border-left:1px dashed rgba(255,255,255,.16)}
+.chips button::after{content:"";position:absolute;right:8px;top:7px;bottom:7px;width:4px;background:radial-gradient(circle,rgba(255,255,255,.55) 0 1.5px,transparent 2px) 50% 0/4px 7px repeat-y}
 .chips button{padding-right:22px}
-.chips button.al{padding-right:16px}.chips button.al::after{display:none}
-.chips button[aria-pressed=true]::after{border-color:rgba(0,0,0,.28)}
+.chips button.al{padding-right:22px}
+.chips button[aria-pressed=true]::after{background-image:radial-gradient(circle,rgba(0,0,0,.5) 0 1.5px,transparent 2px)}
 .chips button small{font:800 10px/1 Inter,sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:var(--vc)}
 .chips button span{font:400 17px/1.05 Anton,Impact,sans-serif;letter-spacing:.9px;text-transform:uppercase;white-space:nowrap}
 .chips button.al{justify-content:center}
@@ -229,12 +229,26 @@ button.lr{display:grid;width:100%;border:0;font:inherit;text-align:left;cursor:p
 .lp .wem .wv span{font:400 15px/1 Anton,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#fff}
 .lp .wem .wnt{margin:16px auto 0;font-size:12px;color:var(--mute)}
 @media(prefers-reduced-motion:reduce){.lp .wem .ws,.wn .wc b{animation:none}}
+
+.chips button{box-shadow:-4px 0 14px -6px var(--vc),inset 3px 0 8px -6px var(--vc)}
+.chips button.al{align-items:center}
+.chips button[data-v=bar]{border-left-color:#fff;box-shadow:-4px 0 16px -5px rgba(255,255,255,.95),inset 3px 0 10px -6px #fff}
+.chips button[data-v=bar] small{color:#fff;border-color:#fff;background:rgba(255,255,255,.12);box-shadow:0 0 6px rgba(255,255,255,.9),0 0 14px rgba(200,210,255,.55)}
+.chips button[data-v=bar][aria-pressed=true]{box-shadow:0 0 0 1px #fff,0 0 22px rgba(255,255,255,.75)}
+.chips button[data-v=bar][aria-pressed=true] small{color:#111;border-color:rgba(0,0,0,.55);background:rgba(0,0,0,.08);box-shadow:none}
+.kick{display:table;margin:10px auto 14px;padding:5px 9px 5px 14px;font:800 12.5px/1.2 Inter,sans-serif;letter-spacing:5px;color:#ffe14d;text-shadow:0 0 6px rgba(255,212,0,.55);background:rgba(7,6,11,.62);border:1.5px solid rgba(255,212,0,.55);border-radius:999px;box-shadow:0 0 12px rgba(255,212,0,.25);z-index:1}
+header{padding-top:max(26px,env(safe-area-inset-top))}
+.wm{width:calc(100% + 12px);margin:0 -6px}
+.lp .wem button.wv{font:inherit;color:inherit;cursor:pointer;position:relative;padding-right:18px;transition:background .2s,box-shadow .2s}
+.lp .wem button.wv::after{content:"→";position:absolute;right:7px;bottom:6px;font:700 11px/1 Inter,sans-serif;color:var(--vc);opacity:.85}
+.lp .wem button.wv:hover,.lp .wem button.wv:focus-visible{background:color-mix(in srgb,var(--vc) 14%,transparent);box-shadow:0 0 12px color-mix(in srgb,var(--vc) 45%,transparent);outline:none}
+.lp .wem button.wv:active{transform:scale(.97)}
 </style>
 </head>
 <body>
 <header>
 <div class="kick">★ All access ★ Every event ★</div>
-<svg class="wm" viewBox="0 0 1000 250" role="img" aria-label="Front Row"><defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffd9f2"/></linearGradient><linearGradient id="wg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3a0"/><stop offset="1" stop-color="#ffb800"/></linearGradient></defs><text x="0" y="225" textLength="1000" lengthAdjust="spacingAndGlyphs" class="wt"><tspan fill="url(#wg)">FRONT</tspan><tspan fill="url(#wg2)" dx="28">ROW</tspan></text></svg>
+<svg class="wm" viewBox="0 0 1000 266" role="img" aria-label="Front Row"><defs><linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffd9f2"/></linearGradient><linearGradient id="wg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3a0"/><stop offset="1" stop-color="#ffb800"/></linearGradient></defs><text x="0" y="225" transform="scale(1 1.065)" textLength="1000" lengthAdjust="spacingAndGlyphs" class="wt"><tspan fill="url(#wg)">FRONT</tspan><tspan fill="url(#wg2)" dx="28">ROW</tspan></text></svg>
 <svg class="seats" viewBox="0 0 1000 70" aria-hidden="true"><g transform="translate(40.0 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(123.6 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(207.2 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(290.8 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(374.4 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(458.0 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st me"/><path d="M-36 52H36V66H-36Z" class="st me"/></g><g transform="translate(541.6 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(625.2 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(708.8 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(792.4 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(876.0 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><g transform="translate(959.6 0)"><path d="M-30 52V18Q-30 0 -12 0H12Q30 0 30 18V52" class="st"/><path d="M-36 52H36V66H-36Z" class="st"/></g><path transform="translate(458 28) scale(1.3)" d="M0-10L[REDACTED-PAN]Z" fill="#111"/></svg>
 <div class="marq" aria-live="off"><div class="tk" id="tk"><span>Loading tonight's lineup…</span></div></div>
 <div class="stats" id="stats"></div>
@@ -288,7 +302,15 @@ function card(e,i,hero){
  return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span>${isNew(e)?`<span class="nw">Just announced</span>`:""}${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${e.n.length>24?" xs":e.n.length>16?" sm":""}">${esc(e.n)}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div>${stubNames(e)?`<div class="tm">${esc(stubNames(e))}</div>`:""}<div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
 }
 function chips(){
- document.getElementById("chips").innerHTML=Object.entries(V).filter(([k,v])=>!(v.until&&today>v.until&&!v.list)).map(([k,v])=>k==="all"?`<button class="al" data-v="all" aria-pressed="${k===cur}"><span>All venues</span></button>`:`<button data-v="${k}" aria-pressed="${k===cur}" style="--vc:${VC[k]||"#ffd400"}" aria-label="${esc(v.n)}"><small>${esc(v.cy||v.city)}</small><span>${esc(v.vn||v.n)}</span></button>`).join("");
+ const nav=document.getElementById("chips");nav.innerHTML=Object.entries(V).filter(([k,v])=>!(v.until&&today>v.until&&!v.list)).map(([k,v])=>k==="all"?`<button class="al" data-v="all" aria-pressed="${k===cur}"><span>All venues</span></button>`:`<button data-v="${k}" aria-pressed="${k===cur}" style="--vc:${VC[k]||"#ffd400"}" aria-label="${esc(v.n)}"><small>${esc(v.cy||v.city)}</small><span>${esc(v.vn||v.n)}</span></button>`).join("");
+ sizeChips();
+}
+function sizeChips(){
+ const nav=document.getElementById("chips"),bs=[...nav.querySelectorAll("button")];if(!bs.length)return;
+ bs.forEach(b=>b.style.width="");
+ const w=Math.ceil(Math.max(...bs.map(b=>b.getBoundingClientRect().width))),cs=getComputedStyle(nav),gap=parseFloat(cs.columnGap)||10;
+ const room=nav.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-gap*(bs.length-1);
+ const each=Math.max(w,Math.floor(room/bs.length));bs.forEach(b=>b.style.width=each+"px");
 }
 function render(){
  const list=EV.map((e,i)=>({...e,i})).filter(e=>e.d>=today&&(cur==="all"||e.v===cur)).filter(e=>!(V[e.v]?.until&&e.d>V[e.v].until));
@@ -329,8 +351,8 @@ function runTk(){
  void tk.offsetWidth;
  tk.style.animation=`tick ${Math.max(18,Math.round(w*n/70))}s linear infinite`;
 }
-addEventListener("resize",()=>{clearTimeout(rT);rT=setTimeout(()=>{runTk();week(WKL);fitNames()},200)});
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{runTk();fitNames()});
+addEventListener("resize",()=>{clearTimeout(rT);rT=setTimeout(()=>{runTk();week(WKL);fitNames();sizeChips()},200)});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{runTk();fitNames();sizeChips()});
 function week(list){
  WKL=list;const box=(document.getElementById("wk").clientWidth||400)-36;
  const cnt=Math.min(21,Math.max(7,Math.floor((box+8)/72)));
@@ -442,7 +464,7 @@ function wrender(){
  document.getElementById("lph").textContent="Just Announced";
  const it=wItems(),b=document.getElementById("lpb");
  document.getElementById("lps").innerHTML=it.length?`<i>${it.length}</i> ${it.length===1?"event":"events"} · announced in the last 30 days`:"Announced in the last 30 days";
- if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><h3>Stay tuned</h3><p>The freshest event announcements at your venues land here first.</p><div class="wwl">On the watch</div><div class="wvs">${["pru","rog","bar","nj","atl","nyc"].map(k=>`<div class="wv" style="--vc:${VC[k]}"><small>${esc(V[k].cy)}</small><span>${esc(V[k].vn||V[k].n)}</span></div>`).join("")}</div><p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
+ if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><h3>Stay tuned</h3><p>The freshest event announcements at your venues land here first.</p><div class="wwl">On the watch</div><div class="wvs">${["pru","rog","bar","nj","atl","nyc"].map(k=>`<button class="wv" type="button" data-go="${k}" style="--vc:${VC[k]}" aria-label="Open ${esc(V[k].n)}"><small>${esc(V[k].cy)}</small><span>${esc(V[k].vn||V[k].n)}</span></button>`).join("")}</div><p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
  const y=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1),yd=y.getFullYear()+"-"+pad(y.getMonth()+1)+"-"+pad(y.getDate());
  const w6=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6),wd=w6.getFullYear()+"-"+pad(w6.getMonth()+1)+"-"+pad(w6.getDate());
  let h="",g="";
@@ -466,7 +488,7 @@ function lopen(k){
 }
 function lclose(){document.getElementById("lp").classList.remove("on");document.body.style.overflow=""}
 document.getElementById("lpx").addEventListener("click",lclose);
-document.getElementById("lpb").addEventListener("click",ev=>{if(ev.target.id==="lph2"){lhide=!lhide;lrender();return}const w=ev.target.closest("[data-ev]");if(w)open(+w.dataset.ev)});
+document.getElementById("lpb").addEventListener("click",ev=>{if(ev.target.id==="lph2"){lhide=!lhide;lrender();return}const g=ev.target.closest("[data-go]");if(g){const k=g.dataset.go,vv=V[k]||{};if(k==="nj"||k==="atl"||k==="nyc"||(vv.list&&vv.until&&today>vv.until)){lopen(k)}else{lclose();cur=k;try{localStorage.setItem("fr-v",cur)}catch(e){}chips();render();const hd=document.querySelector("header");scrollTo({top:Math.max(0,hd.getBoundingClientRect().bottom+scrollY)})}return}const w=ev.target.closest("[data-ev]");if(w)open(+w.dataset.ev)});
 document.getElementById("wn").addEventListener("click",()=>lopen("new"));
 function loadLists(){fetch("lists.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{LS=j;wnUpdate();if(document.getElementById("lp").classList.contains("on"))lrender()}).catch(()=>{})}
 document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.closest("[data-list]");if(c){lopen(c.dataset.list);return}const b=ev.target.closest(".p");if(b)open(+b.dataset.i)});
