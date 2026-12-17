@@ -243,6 +243,8 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 .lp .wem button.wv::after{content:"→";position:absolute;right:7px;bottom:6px;font:700 11px/1 Inter,sans-serif;color:var(--vc);opacity:.85}
 .lp .wem button.wv:hover,.lp .wem button.wv:focus-visible{background:color-mix(in srgb,var(--vc) 14%,transparent);box-shadow:0 0 12px color-mix(in srgb,var(--vc) 45%,transparent);outline:none}
 .lp .wem button.wv:active{transform:scale(.97)}
+.chips button span{font-size:var(--cfs,17px)}
+.chips button.al span{font-size:calc(var(--cfs,17px) + 1px)}
 </style>
 </head>
 <body>
@@ -307,11 +309,15 @@ function chips(){
 }
 function sizeChips(){
  const nav=document.getElementById("chips"),bs=[...nav.querySelectorAll("button")];if(!bs.length)return;
- bs.forEach(b=>b.style.width="");
- const w=Math.ceil(Math.max(...bs.map(b=>b.getBoundingClientRect().width))),cs=getComputedStyle(nav),gap=parseFloat(cs.columnGap)||10;
- const room=nav.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-gap*(bs.length-1);
- const each=Math.max(w,Math.floor(room/bs.length));bs.forEach(b=>b.style.width=each+"px");
+ const cs=getComputedStyle(nav),gap=parseFloat(cs.columnGap)||10,n=bs.length;
+ const room=nav.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-gap*(n-1),target=Math.floor(room/n);
+ const widest=()=>{bs.forEach(b=>b.style.width="");return Math.max(...bs.map(b=>b.getBoundingClientRect().width))};
+ nav.style.removeProperty("--cfs");let w=widest();
+ if(w>target){const vb=bs.filter(b=>b.dataset.v!=="all"),wb=vb.reduce((a,b)=>b.getBoundingClientRect().width>a.getBoundingClientRect().width?b:a),sp=wb.querySelector("span"),tw=sp.getBoundingClientRect().width,other=wb.getBoundingClientRect().width-tw;
+  const fs=Math.max(14,Math.min(17,Math.floor(17*(target-other-2)/tw*2)/2));nav.style.setProperty("--cfs",fs+"px");w=widest()}
+ const each=Math.ceil(Math.max(w,target));bs.forEach(b=>b.style.width=each+"px");
 }
+
 function render(){
  const list=EV.map((e,i)=>({...e,i})).filter(e=>e.d>=today&&(cur==="all"||e.v===cur)).filter(e=>!(V[e.v]?.until&&e.d>V[e.v].until));
  const m=document.getElementById("main");
