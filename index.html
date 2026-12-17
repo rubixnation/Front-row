@@ -191,6 +191,7 @@ button.cta{width:100%;border:0;text-align:left;cursor:pointer}
 .day .dw::before,.day .dw::after{content:"";position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#07060b;border:2px solid var(--acc)}
 .day .dw::before{left:-7px;clip-path:inset(0 0 0 50%)}
 .day .dw::after{right:-7px;clip-path:inset(0 50% 0 0)}
+.day{margin-top:30px}.day::after{content:"";flex:1;height:1px;margin-left:4px;background:linear-gradient(90deg,rgba(255,210,63,.6),rgba(255,210,63,.18) 70%,rgba(255,210,63,0));box-shadow:0 0 6px rgba(255,210,63,.35)}
 .chips button{min-height:58px;gap:4px}
 .chips button small{font:800 9.5px/1 Inter,sans-serif;letter-spacing:1.6px;padding:3px 7px;border:1.5px solid var(--vc);border-radius:999px;background:color-mix(in srgb,var(--vc) 14%,transparent);box-shadow:0 0 8px color-mix(in srgb,var(--vc) 40%,transparent)}
 .chips button[aria-pressed=true] small{color:#111;border-color:rgba(0,0,0,.55);background:rgba(0,0,0,.08);box-shadow:none}
@@ -701,7 +702,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17zb";let EVU="";
+const BUILD="2026-12-17zc";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  loadArtists();
