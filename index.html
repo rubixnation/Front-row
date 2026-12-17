@@ -28,9 +28,19 @@ h1 b{color:var(--acc);font-weight:400}
 .tagline{font:700 12px Inter,sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:#ffd400;margin-top:4px}
 @media (prefers-reduced-motion:reduce){.logo{animation:none}}
 .sub{color:var(--mute);font-size:14px;margin-top:6px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 18px 8px;position:sticky;top:0;background:var(--bg);z-index:5;scrollbar-width:none}
-.chips button{flex:none;border:1px solid #2c2940;background:var(--card);color:var(--ink);border-radius:999px;padding:10px 14px;font:600 14px Inter,sans-serif;min-height:44px}
-.chips button[aria-pressed=true]{background:var(--acc);color:#111;border-color:var(--acc)}
+.chips{display:flex;gap:10px;overflow-x:auto;padding:14px 18px 10px;position:sticky;top:0;background:var(--bg);z-index:5;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chips button{--vc:var(--acc);flex:none;position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-height:52px;padding:7px 16px 7px 15px;border:1px solid #2c2940;border-left:3px solid var(--vc);border-radius:10px;background:linear-gradient(180deg,#1d1a2b,#141220);color:var(--ink);text-align:left;cursor:pointer;transition:box-shadow .2s,background .2s}
+.chips button::after{content:"";position:absolute;right:9px;top:8px;bottom:8px;border-left:1px dashed rgba(255,255,255,.16)}
+.chips button{padding-right:22px}
+.chips button.al{padding-right:16px}.chips button.al::after{display:none}
+.chips button[aria-pressed=true]::after{border-color:rgba(0,0,0,.28)}
+.chips button small{font:800 10px/1 Inter,sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:var(--vc)}
+.chips button span{font:400 17px/1.05 Anton,Impact,sans-serif;letter-spacing:.9px;text-transform:uppercase;white-space:nowrap}
+.chips button.al{justify-content:center}
+.chips button.al span{font-size:18px}
+.chips button[aria-pressed=true]{background:var(--vc);border-color:var(--vc);color:#111;box-shadow:0 0 0 1px var(--vc),0 0 18px color-mix(in srgb,var(--vc) 60%,transparent)}
+.chips button[aria-pressed=true] small{color:rgba(0,0,0,.62)}
 main{padding:4px 18px 40px;max-width:900px;margin:0 auto}
 .hero{margin:10px 0 18px}
 .hero .lab{font-size:13px;color:var(--acc);font-weight:800;margin-bottom:8px}
@@ -193,19 +203,20 @@ button.cta{width:100%;border:0;text-align:left;cursor:pointer}
 <script>
 {
 const V={
- all:{n:"All",city:""},
- pru:{n:"Prudential Center",s:"Prudential",city:"NJ",place:"Newark, NJ",tz:"ET",u:"https://www.prucenter.com/events"},
- rog:{n:"Rogers Arena",s:"Rogers",city:"YVR",place:"Vancouver, BC",tz:"PT",u:"https://rogersarena.com/events/"},
- bar:{n:"Barclays Center",s:"Barclays",city:"NYC",place:"Brooklyn, NY",tz:"ET",until:"2026-12-31",u:"https://www.barclayscenter.com/events"},
- nj:{n:"NJPAC",s:"NJPAC",city:"NJ",place:"Newark, NJ",tz:"ET",u:"https://www.njpac.org/tickets-events/"},
- atl:{n:"City Winery Atlanta",s:"City Winery",city:"ATL",place:"Atlanta, GA",tz:"ET"}
+ all:{n:"All venues",city:""},
+ pru:{n:"Prudential Center",s:"Prudential",cy:"Newark",city:"NJ",place:"Newark, NJ",tz:"ET",u:"https://www.prucenter.com/events"},
+ rog:{n:"Rogers Arena",s:"Rogers",cy:"Vancouver",city:"YVR",place:"Vancouver, BC",tz:"PT",u:"https://rogersarena.com/events/"},
+ bar:{n:"Barclays Center",s:"Barclays",cy:"Brooklyn",city:"NYC",place:"Brooklyn, NY",tz:"ET",until:"2026-12-31",u:"https://www.barclayscenter.com/events"},
+ nj:{n:"NJPAC",s:"NJPAC",cy:"Newark",city:"NJ",place:"Newark, NJ",tz:"ET",u:"https://www.njpac.org/tickets-events/"},
+ atl:{n:"City Winery Atlanta",s:"City Winery",cy:"Atlanta",vn:"City Winery",city:"ATL",place:"Atlanta, GA",tz:"ET"},
+ nyc:{n:"City Winery New York",s:"City Winery",cy:"New York",vn:"City Winery",city:"NYC",place:"New York, NY",tz:"ET"}
 };
-const VC={pru:"#ff4d6d",rog:"#3ee0ff",bar:"#f5f5f5",nj:"#ffd400",atl:"#c77dff"};
+const VC={pru:"#ff4d6d",rog:"#3ee0ff",bar:"#f5f5f5",nj:"#ffd400",atl:"#c77dff",nyc:"#ff9f1c"};
 const TL={hockey:"Hockey",basketball:"Basketball",concert:"Concert",show:"Show",festival:"Festival"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pad=n=>String(n).padStart(2,"0");
 const now=new Date(),today=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
-const dt=d=>{const [y,m,x]=d.split("-").map(Number);return new Date(y,m-1,x)};
+const dt=d=>{const [y,m,x]=String(d||"").slice(0,10).split("-").map(Number);return new Date(y,m-1,x)};
 const fmt=(d,o)=>dt(d).toLocaleDateString("en-US",o);
 let EV=[],cur="all";
 try{cur=localStorage.getItem("fr-v")||"all"}catch(e){}
@@ -229,7 +240,7 @@ function card(e,i,hero){
  return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span>${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${e.n.length>24?" xs":e.n.length>16?" sm":""}">${esc(e.n)}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div>${stubNames(e)?`<div class="tm">${esc(stubNames(e))}</div>`:""}<div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
 }
 function chips(){
- document.getElementById("chips").innerHTML=Object.entries(V).map(([k,v])=>`<button data-v="${k}" aria-pressed="${k===cur}">${esc(v.n)}</button>`).join("");
+ document.getElementById("chips").innerHTML=Object.entries(V).filter(([k,v])=>!(v.until&&today>v.until)).map(([k,v])=>k==="all"?`<button class="al" data-v="all" aria-pressed="${k===cur}"><span>All venues</span></button>`:`<button data-v="${k}" aria-pressed="${k===cur}" style="--vc:${VC[k]||"#ffd400"}" aria-label="${esc(v.n)}"><small>${esc(v.cy||v.city)}</small><span>${esc(v.vn||v.n)}</span></button>`).join("");
 }
 function render(){
  const list=EV.map((e,i)=>({...e,i})).filter(e=>e.d>=today&&(cur==="all"||e.v===cur)).filter(e=>!(V[e.v]?.until&&e.d>V[e.v].until));
@@ -237,8 +248,8 @@ function render(){
  let h="";
  const NJCAL=`<button class="cta" data-list="nj"><span>Browse NJPAC's 2027 calendar<small>Everything advertised at NJPAC so far</small></span><span>→</span></button>`;
  if(cur==="nj"){if(!list.length){m.innerHTML=NJCAL+`<div class="empty" style="margin-top:10px">No NJPAC seats reserved yet.</div>`;return}h+=NJCAL}
- const CWCAL=`<button class="cta" data-list="atl"><span>Browse City Winery Atlanta's calendar<small>Every show listed, sold-outs marked</small></span><span>→</span></button>`;
- if(cur==="atl"){if(!list.length){m.innerHTML=CWCAL+`<div class="empty" style="margin-top:10px">No tables booked yet.</div>`;return}h+=CWCAL}
+ const CWCAL=`<button class="cta" data-list="${cur}"><span>Browse ${esc(V[cur]?.n||"")}'s calendar<small>Every show listed, sold-outs marked</small></span><span>→</span></button>`;
+ if(cur==="atl"||cur==="nyc"){if(!list.length){m.innerHTML=CWCAL+`<div class="empty" style="margin-top:10px">No tables booked yet.</div>`;return}h+=CWCAL}
  if(!list.length){m.innerHTML=`<div class="empty" style="margin-top:14px">Nothing coming up here right now.</div>`;return}
  h+=`<section class="hero"><div class="lab">Next up</div>${card(list[0],list[0].i,1)}</section>`;
  const days=[...new Set(list.map(e=>e.d))];
@@ -282,11 +293,11 @@ function week(list){
 }
 function marquee(){
  const up=EV.filter(e=>e.d>=today&&!(V[e.v]?.until&&e.d>V[e.v].until)).slice(0,6);
- const line=up.map(e=>`<b>${esc(when(e.d))}</b> ★ ${esc(e.n)} · ${esc(V[e.v]?.n||"")} ${esc(e.time)}`).join(" &nbsp;&nbsp; ");
+ const line=up.map(e=>`<b>${esc(when(e.d))}</b> ★ ${esc(dn(e))} · ${esc(V[e.v]?.n||"")} ${esc(e.time)}`).join(" &nbsp;&nbsp; ");
  const t=line||"Nothing on the board yet";
  TKT=t;runTk();
  const fut=EV.filter(e=>e.d>=today&&!(V[e.v]?.until&&e.d>V[e.v].until));
- const ven=new Set(fut.map(e=>e.v)).size,wk=fut.filter(e=>(dt(e.d)-dt(today))/864e5<7).length;
+ const ven=Object.keys(V).filter(k=>k!=="all"&&!(V[k].until&&today>V[k].until)).length,wk=fut.filter(e=>(dt(e.d)-dt(today))/864e5<7).length;
  document.getElementById("stats").innerHTML=`<span><i>${fut.length}</i> shows</span><span><i>${ven}</i> venues</span><span><i>${wk}</i> this week</span>`;
 }
 function fmtISO(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
@@ -336,12 +347,12 @@ document.getElementById("chips").addEventListener("click",ev=>{const b=ev.target
 document.getElementById("wk").addEventListener("click",ev=>{const a=ev.target.closest("a");if(!a)return;ev.preventDefault();if(cur!=="all"){cur="all";try{localStorage.setItem("fr-v",cur)}catch(e){}chips();render()}const t=document.getElementById(a.getAttribute("href").slice(1));if(t)scrollTo({top:t.getBoundingClientRect().top+scrollY-130,behavior:"smooth"})});
 
 let LS=null,lcur="",lhide=false;
-const LOK={nj:/^https:\/\/(www\.)?njpac\.org\//,atl:/^https:\/\/([a-z0-9-]+\.)?citywinery\.com\//};
+const LOK={nj:/^https:\/\/(www\.)?njpac\.org\//,atl:/^https:\/\/([a-z0-9-]+\.)?citywinery\.com\//,nyc:/^https:\/\/([a-z0-9-]+\.)?citywinery\.com\//};
 const BG={"SOLD OUT":"so","Low tickets":"lo","Presale now":"ps"};
 function lrender(){
  const L=LS&&LS[lcur],v=V[lcur]||{};
  const lp=document.getElementById("lp");lp.style.setProperty("--lc",VC[lcur]||"#ffd400");
- document.getElementById("lph").textContent=lcur==="nj"?"NJPAC 2027":"City Winery ATL";
+ document.getElementById("lph").textContent=lcur==="nj"?"NJPAC 2027":lcur==="nyc"?"City Winery NYC":"City Winery ATL";
  const b=document.getElementById("lpb");
  if(!L){document.getElementById("lps").textContent="";b.innerHTML=`<p class="intro">${LS===false?"Couldn't load this list. Close and try again.":"Loading…"}</p>`;return}
  const rows=(L.rows||[]).filter(r=>r.d>=today),so=rows.filter(r=>r.status==="SOLD OUT").length;
@@ -376,7 +387,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17e";let EVU="";
+const BUILD="2026-12-17g";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(EVU&&j.updated+JSON.stringify(j.events)!==EVU)loadEvents()}).catch(()=>{});
@@ -389,7 +400,6 @@ fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>
  EVU=j.updated+JSON.stringify(j.events);
  EV=j.events||[];
  marquee();
- document.getElementById("foot").textContent="Times are local to each venue. Updated "+fmt(j.updated,{month:"short",day:"numeric",year:"numeric"})+". Barclays shown through Dec 31.";
  render();
 }).catch(()=>{document.getElementById("tk").innerHTML="<span>Couldn't load the schedule. Pull down to refresh.</span>"});
 }
