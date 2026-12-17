@@ -129,6 +129,647 @@
    "name": "Janelle Monáe",
    "read": "2026-12-17",
    "shows": []
+  },
+  {
+   "name": "Jhené Aiko",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-03-10",
+     "time": "7:30 PM",
+     "tz": "CT",
+     "venue": "Enterprise Center",
+     "city": "St. Louis",
+     "region": "MO",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0600656BBBB5AAC8"
+    },
+    {
+     "date": "2027-03-12",
+     "time": "7:30 PM",
+     "tz": "CT",
+     "venue": "Target Center",
+     "city": "Minneapolis",
+     "region": "MN",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0600656DD5BD1DD5"
+    },
+    {
+     "date": "2027-03-13",
+     "time": "7:30 PM",
+     "tz": "CT",
+     "venue": "Fiserv Forum",
+     "city": "Milwaukee",
+     "region": "WI",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0700656DBEF9957E"
+    },
+    {
+     "date": "2027-03-15",
+     "time": "7:30 PM",
+     "tz": "CT",
+     "venue": "T-Mobile Center",
+     "city": "Kansas City",
+     "region": "MO",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0600656DFBDB8956"
+    },
+    {
+     "date": "2027-03-18",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "Nationwide Arena",
+     "city": "Columbus",
+     "region": "OH",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0500656DFDACA67C"
+    },
+    {
+     "date": "2027-03-19",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "KeyBank Center",
+     "city": "Buffalo",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0000656DCF3A294D"
+    },
+    {
+     "date": "2027-03-21",
+     "time": "7:30 PM",
+     "tz": "CT",
+     "venue": "United Center",
+     "city": "Chicago",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0400656DD5DD929E"
+    },
+    {
+     "date": "2027-03-22",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "Little Caesars Arena",
+     "city": "Detroit",
+     "region": "MI",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0800656CA6D744CF"
+    },
+    {
+     "date": "2027-03-24",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "Scotiabank Arena",
+     "city": "Toronto",
+     "region": "ON",
+     "country": "Canada",
+     "url": "https://www.ticketmaster.ca/jhene-aiko-presents-ark-to-agartha-toronto-ontario-03-24-2027/event/1000656B90865C8C"
+    },
+    {
+     "date": "2027-03-26",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "Barclays Center",
+     "city": "Brooklyn",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/3000656C9A4649CA"
+    },
+    {
+     "date": "2027-03-27",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "TD Garden",
+     "city": "Boston",
+     "region": "MA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0100656BA4E99F63"
+    },
+    {
+     "date": "2027-03-29",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "PPG Paints Arena",
+     "city": "Pittsburgh",
+     "region": "PA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/1600656D9C3E7346"
+    },
+    {
+     "date": "2027-04-01",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "Capital One Arena",
+     "city": "Washington",
+     "region": "DC",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/1500656A1E19AB74"
+    },
+    {
+     "date": "2027-04-02",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "Prudential Center",
+     "city": "Newark",
+     "region": "NJ",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0200656CE61A4D98"
+    },
+    {
+     "date": "2027-04-03",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "Xfinity Mobile Arena",
+     "city": "Philadelphia",
+     "region": "PA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/3000656DCE0894DC"
+    },
+    {
+     "date": "2027-04-05",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "Colonial Life Arena",
+     "city": "Columbia",
+     "region": "SC",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/2D00656C172FF90A"
+    },
+    {
+     "date": "2027-04-07",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "Spectrum Center",
+     "city": "Charlotte",
+     "region": "NC",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/2D00656EE5986580"
+    },
+    {
+     "date": "2027-04-08",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "Lenovo Center",
+     "city": "Raleigh",
+     "region": "NC",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/2D006570AA318FAB"
+    },
+    {
+     "date": "2027-04-10",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "State Farm Arena",
+     "city": "Atlanta",
+     "region": "GA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0E00656DB826CBCB"
+    },
+    {
+     "date": "2027-04-12",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "Kia Center",
+     "city": "Orlando",
+     "region": "FL",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/220065709D572F97"
+    },
+    {
+     "date": "2027-04-14",
+     "time": "7:30 PM",
+     "tz": "ET",
+     "venue": "Amerant Bank Arena",
+     "city": "Sunrise",
+     "region": "FL",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4az"
+    },
+    {
+     "date": "2027-04-16",
+     "time": "7:30 PM",
+     "tz": "CT",
+     "venue": "FedExForum",
+     "city": "Memphis",
+     "region": "TN",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/1B00656CB3E4DDAD"
+    },
+    {
+     "date": "2027-04-17",
+     "time": "7:30 PM",
+     "tz": "CT",
+     "venue": "Smoothie King Center",
+     "city": "New Orleans",
+     "region": "LA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/1B00656D84D36E46"
+    },
+    {
+     "date": "2027-04-20",
+     "time": "7:30 PM",
+     "tz": "CT",
+     "venue": "Ariat Arena",
+     "city": "Fort Worth",
+     "region": "TX",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0C00656D6D9D20EE"
+    },
+    {
+     "date": "2027-04-22",
+     "time": "7:30 PM",
+     "tz": "CT",
+     "venue": "Moody Center",
+     "city": "Austin",
+     "region": "TX",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/3A00656D1B7EC8F7"
+    },
+    {
+     "date": "2027-04-24",
+     "time": "7:30 PM",
+     "tz": "CT",
+     "venue": "Toyota Center",
+     "city": "Houston",
+     "region": "TX",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4ay"
+    },
+    {
+     "date": "2027-04-27",
+     "time": "7:30 PM",
+     "tz": "MT",
+     "venue": "Ball Arena",
+     "city": "Denver",
+     "region": "CO",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/1E00656D974A426D"
+    },
+    {
+     "date": "2027-04-29",
+     "time": "7:30 PM",
+     "tz": "MT",
+     "venue": "Mortgage Matchup Center",
+     "city": "Phoenix",
+     "region": "AZ",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/1900656DD81E9E06"
+    },
+    {
+     "date": "2027-04-30",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "T-Mobile Arena",
+     "city": "Las Vegas",
+     "region": "NV",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA41Z"
+    },
+    {
+     "date": "2027-05-01",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "Honda Center",
+     "city": "Anaheim",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0900656CC740F0BE"
+    },
+    {
+     "date": "2027-05-07",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "Chase Center",
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/1C00656AF77737C3"
+    },
+    {
+     "date": "2027-05-09",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "Golden 1 Center",
+     "city": "Sacramento",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/1C00656CC5E41325"
+    },
+    {
+     "date": "2027-05-12",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "Moda Center",
+     "city": "Portland",
+     "region": "OR",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0F00656BCACEBED4"
+    },
+    {
+     "date": "2027-05-13",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "Climate Pledge Arena",
+     "city": "Seattle",
+     "region": "WA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/0F00656DC4109AB2"
+    },
+    {
+     "date": "2027-05-15",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "Rogers Arena",
+     "city": "Vancouver",
+     "region": "BC",
+     "country": "Canada",
+     "url": "https://www.ticketmaster.ca/jhene-aiko-presents-ark-to-agartha-vancouver-british-columbia-05-15-2027/event/1100656C9DCE5B44"
+    },
+    {
+     "date": "2027-05-19",
+     "time": "7:30 PM",
+     "tz": "MT",
+     "venue": "Maverik Center",
+     "city": "West Valley City",
+     "region": "UT",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/1E00656CD21F7D9D"
+    },
+    {
+     "date": "2027-05-21",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "Crypto.com Arena",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/2C00656DB3C11474"
+    },
+    {
+     "date": "2027-05-22",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "Crypto.com Arena",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/event/2C006570ECFD1353"
+    }
+   ]
+  },
+  {
+   "name": "Bryan Adams",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-05-19",
+     "tz": "AT",
+     "venue": "Centre Jean-Daigle",
+     "city": "Edmundston",
+     "region": "NB",
+     "country": "Canada",
+     "url": "https://artsedmundston.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=30493"
+    },
+    {
+     "date": "2027-05-22",
+     "tz": "ET",
+     "venue": "OLG Stage at Fallsview Casino",
+     "city": "Niagara Falls",
+     "region": "ON",
+     "country": "Canada",
+     "url": "https://www.ticketmaster.ca/event/1000656487AB61F5"
+    }
+   ]
+  },
+  {
+   "name": "Michael Bublé",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Taylor Dayne",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2026-12-29",
+     "tz": "PT",
+     "venue": "Harrah's Showroom at Harrah's Las Vegas",
+     "city": "Las Vegas",
+     "region": "NV",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/tell-it-to-my-heart-the-las-vegas-nevada-12-29-2026/event/390064F7A30A3735"
+    },
+    {
+     "date": "2026-12-30",
+     "tz": "PT",
+     "venue": "Harrah's Showroom at Harrah's Las Vegas",
+     "city": "Las Vegas",
+     "region": "NV",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/tell-it-to-my-heart-the-las-vegas-nevada-12-30-2026/event/390064F7A310382B"
+    },
+    {
+     "date": "2026-12-31",
+     "tz": "PT",
+     "venue": "Harrah's Showroom at Harrah's Las Vegas",
+     "city": "Las Vegas",
+     "region": "NV",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/tell-it-to-my-heart-the-las-vegas-nevada-12-31-2026/event/390064F7A3153889"
+    },
+    {
+     "date": "2027-01-02",
+     "tz": "PT",
+     "venue": "Harrah's Showroom at Harrah's Las Vegas",
+     "city": "Las Vegas",
+     "region": "NV",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/tell-it-to-my-heart-the-las-vegas-nevada-01-02-2027/event/390064F7A3F4399D"
+    },
+    {
+     "date": "2027-02-12",
+     "tz": "CT",
+     "venue": "Margaritaville Resort Casino",
+     "city": "Bossier City",
+     "region": "LA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/taylor-dayne-bossier-city-louisiana-02-12-2027/event/1B006539A384D580"
+    }
+   ]
+  },
+  {
+   "name": "Cynthia",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-02-06",
+     "time": "7:00 PM",
+     "tz": "ET",
+     "venue": "State Theatre New Jersey",
+     "city": "New Brunswick",
+     "region": "NJ",
+     "country": "USA",
+     "url": "https://www.stnj.org/events/detail/freestyle-flashback-concert-2027",
+     "title": "Freestyle Flashback Concert 2027",
+     "acts": "TKA, George LaMond, Judy Torres, Cynthia, Lisette Melendez, Rockell, Soave, Tony Moran, Sammy Zone"
+    }
+   ]
+  },
+  {
+   "name": "Stevie B",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-03-06",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "YouTube Theater",
+     "city": "Inglewood",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
+     "title": "Freestyle Explosion",
+     "acts": "Stevie B, Exposé and more"
+    },
+    {
+     "date": "2027-03-07",
+     "time": "1:00 PM",
+     "tz": "CT",
+     "venue": "Joe's Live Rosemont",
+     "city": "Rosemont",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://www.ticketweb.com/event/club-romo-presents-stevie-b-joes-live-rosemont-tickets/15067163",
+     "title": "Club Romo Presents Stevie B",
+     "acts": "Stevie B, Jocelyn Enriquez, Dino Latino, Diddle D"
+    },
+    {
+     "date": "2027-05-01",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Hard Rock Live at Etess Arena",
+     "city": "Atlantic City",
+     "region": "NJ",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
+     "title": "Beyond the Beat Live",
+     "acts": "Jody Watley, Stevie B, Safire, Robin S., GEORGIO and more"
+    }
+   ]
+  },
+  {
+   "name": "Exposé",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-03-06",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "YouTube Theater",
+     "city": "Inglewood",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
+     "title": "Freestyle Explosion",
+     "acts": "Stevie B, Exposé and more"
+    },
+    {
+     "date": "2027-04-10",
+     "tz": "ET",
+     "venue": "Sound Board at MotorCity Casino Hotel",
+     "city": "Detroit",
+     "region": "MI",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/expose-detroit-michigan-04-10-2027/event/080064D6A45659B5"
+    }
+   ]
+  },
+  {
+   "name": "Lil Suzy",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Sharyn Maceren",
+   "read": "2026-12-17",
+   "shows": []
+  },
+  {
+   "name": "Freestyle shows",
+   "kind": "genre",
+   "read": "2026-12-17",
+   "shows": [
+    {
+     "date": "2027-02-06",
+     "time": "7:00 PM",
+     "tz": "ET",
+     "venue": "State Theatre New Jersey",
+     "city": "New Brunswick",
+     "region": "NJ",
+     "country": "USA",
+     "url": "https://www.stnj.org/events/detail/freestyle-flashback-concert-2027",
+     "title": "Freestyle Flashback Concert 2027",
+     "acts": "TKA, George LaMond, Judy Torres, Cynthia, Lisette Melendez, Rockell, Soave, Tony Moran, Sammy Zone"
+    },
+    {
+     "date": "2027-03-06",
+     "time": "7:30 PM",
+     "tz": "PT",
+     "venue": "YouTube Theater",
+     "city": "Inglewood",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
+     "title": "Freestyle Explosion",
+     "acts": "Stevie B, Exposé and more"
+    },
+    {
+     "date": "2027-03-07",
+     "time": "1:00 PM",
+     "tz": "CT",
+     "venue": "Joe's Live Rosemont",
+     "city": "Rosemont",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://www.ticketweb.com/event/club-romo-presents-stevie-b-joes-live-rosemont-tickets/15067163",
+     "title": "Club Romo Presents Stevie B",
+     "acts": "Stevie B, Jocelyn Enriquez, Dino Latino, Diddle D"
+    },
+    {
+     "date": "2027-03-20",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Lehman Center for the Performing Arts",
+     "city": "Bronx",
+     "region": "NY",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/forever-freestyle-19-bronx-new-york-03-20-2027/event/300064FBCECD53C6",
+     "title": "Forever Freestyle 19",
+     "acts": "Lineup to come"
+    },
+    {
+     "date": "2027-05-01",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Hard Rock Live at Etess Arena",
+     "city": "Atlantic City",
+     "region": "NJ",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
+     "title": "Beyond the Beat Live",
+     "acts": "Jody Watley, Stevie B, Safire, Robin S., GEORGIO and more"
+    },
+    {
+     "date": "2027-11-13",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Hard Rock Live at Etess Arena",
+     "city": "Atlantic City",
+     "region": "NJ",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/freestyle-free-for-all-atlantic-city-new-jersey-11-13-2027/event/020065738445411B",
+     "title": "Freestyle Free For All"
+    }
+   ]
   }
  ]
 }
