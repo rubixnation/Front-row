@@ -120,6 +120,7 @@ h1 b{color:#ffd400;text-shadow:0 0 6px rgba(255,240,150,.8),0 0 20px rgba(255,21
 .meta .t{font-weight:800;color:#111}
 .bar{width:34px;height:44px;background:repeating-linear-gradient(90deg,#111 0 2px,transparent 2px 4px,#111 4px 5px,transparent 5px 8px,#111 8px 11px,transparent 11px 12px)}
 .meta .warn{color:#b00020}
+.meta .tm{font:800 11px/1.3 Inter,sans-serif;letter-spacing:.9px;text-transform:uppercase;color:#5a3d1a;margin-bottom:4px}
 
 
 /* hero brand */
@@ -225,10 +226,10 @@ function art(e,id){
 function when(d){const n=Math.round((dt(d)-dt(today))/864e5);return n<=0?"Today":n===1?"Tomorrow":"In "+n+" days"}
 function card(e,i,hero){
  const v=V[e.v]||{};
- return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span>${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${e.n.length>24?" xs":e.n.length>16?" sm":""}">${esc(e.n)}${cities(e)?`<span class="ct">${esc(cities(e))}</span>`:""}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div><div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
+ return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span>${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${e.n.length>24?" xs":e.n.length>16?" sm":""}">${esc(e.n)}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div>${stubNames(e)?`<div class="tm">${esc(stubNames(e))}</div>`:""}<div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
 }
 function chips(){
- document.getElementById("chips").innerHTML=Object.entries(V).map(([k,v])=>`<button data-v="${k}" aria-pressed="${k===cur}">${esc(v.s||v.n)}</button>`).join("");
+ document.getElementById("chips").innerHTML=Object.entries(V).map(([k,v])=>`<button data-v="${k}" aria-pressed="${k===cur}">${esc(v.n)}</button>`).join("");
 }
 function render(){
  const list=EV.map((e,i)=>({...e,i})).filter(e=>e.d>=today&&(cur==="all"||e.v===cur)).filter(e=>!(V[e.v]?.until&&e.d>V[e.v].until));
@@ -281,7 +282,7 @@ function week(list){
 }
 function marquee(){
  const up=EV.filter(e=>e.d>=today&&!(V[e.v]?.until&&e.d>V[e.v].until)).slice(0,6);
- const line=up.map(e=>`<b>${esc(when(e.d))}</b> ★ ${esc(e.n)} · ${esc(V[e.v]?.s||"")} ${esc(e.time)}`).join(" &nbsp;&nbsp; ");
+ const line=up.map(e=>`<b>${esc(when(e.d))}</b> ★ ${esc(e.n)} · ${esc(V[e.v]?.n||"")} ${esc(e.time)}`).join(" &nbsp;&nbsp; ");
  const t=line||"Nothing on the board yet";
  TKT=t;runTk();
  const fut=EV.filter(e=>e.d>=today&&!(V[e.v]?.until&&e.d>V[e.v].until));
@@ -305,6 +306,7 @@ function vis(e){
 const HC={Devils:"New Jersey",Canucks:"Vancouver",Sirens:"New York",Warriors:"Vancouver",Nets:"Brooklyn"};
 function cities(e){const x=vis(e);return x?`${HC[x.home]||""}${HC[x.home]?" · ":""}${x.city}`:""}
 function dn(e){const x=vis(e);return x?`${HN[x.home]||x.home} vs ${x.city} ${x.team}`:e.n}
+function stubNames(e){const x=vis(e);return x?`${HN[x.home]||x.home} · ${x.city} ${x.team}`:""}
 function visLine(e){const x=vis(e);return x?`<dt>Visitors</dt><dd>${esc(x.city+" "+x.team)}${x.place?" · "+esc(x.place):""}</dd>`:""}
 function links(e,v){
  const ev=/^https:\/\//.test(e.u||"")?e.u:"",vu=/^https:\/\//.test(v.u||"")?v.u:"";
@@ -374,7 +376,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17d";let EVU="";
+const BUILD="2026-12-17e";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  fetch("events.json?b="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(j=>{if(EVU&&j.updated+JSON.stringify(j.events)!==EVU)loadEvents()}).catch(()=>{});
