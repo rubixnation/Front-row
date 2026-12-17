@@ -219,9 +219,12 @@ button.lr{display:grid;width:100%;border:0;font:inherit;text-align:left;cursor:p
 .lp .wem p{margin:0 auto;max-width:300px;color:var(--mute);font-size:15px;line-height:1.4}
 .lp .wem .ws{animation:wsp 3.2s ease-in-out infinite}
 @keyframes wsp{0%,100%{box-shadow:0 0 16px rgba(241,7,163,.45),inset 0 0 10px rgba(241,7,163,.25);transform:scale(1)}50%{box-shadow:0 0 34px rgba(241,7,163,.95),inset 0 0 18px rgba(241,7,163,.45);transform:scale(1.04)}}
-.lp .wem .wwl{margin:34px 0 12px;font:800 11px/1 Inter,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#ffd9f2}
-.lp .wem .wvs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:360px;margin:0 auto}
-.lp .wem .wv{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:7px 12px;border-radius:9px;border:1px solid rgba(255,255,255,.12);border-left:3px solid var(--vc);background:rgba(255,255,255,.04);text-align:left}
+.lp .wem .wwl{position:relative;display:inline-block;margin:34px 0 16px;padding:8px 18px;font:900 13px/1 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#ffd9f2;border:2px solid #f107a3;border-radius:8px;background:rgba(241,7,163,.1);box-shadow:0 0 12px rgba(241,7,163,.55),inset 0 0 10px rgba(241,7,163,.2);text-shadow:0 0 8px rgba(241,7,163,.8)}
+.lp .wem .wwl::before,.lp .wem .wwl::after{content:"";position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#07060b;border:2px solid #f107a3}
+.lp .wem .wwl::before{left:-7px;clip-path:inset(0 0 0 50%)}
+.lp .wem .wwl::after{right:-7px;clip-path:inset(0 50% 0 0)}
+.lp .wem .wvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:390px;margin:0 auto}
+.lp .wem .wv{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;padding:7px 10px;border-radius:9px;border:1px solid rgba(255,255,255,.12);border-left:3px solid var(--vc);background:rgba(255,255,255,.04);text-align:left}
 .lp .wem .wv small{font:800 9px/1 Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:var(--vc)}
 .lp .wem .wv span{font:400 15px/1 Anton,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#fff}
 .lp .wem .wnt{margin:16px auto 0;font-size:12px;color:var(--mute)}
@@ -249,7 +252,7 @@ const V={
  all:{n:"All venues",city:""},
  pru:{n:"Prudential Center",s:"Prudential",cy:"Newark",city:"NJ",place:"Newark, NJ",tz:"ET",u:"https://www.prucenter.com/events"},
  rog:{n:"Rogers Arena",s:"Rogers",cy:"Vancouver",city:"YVR",place:"Vancouver, BC",tz:"PT",u:"https://rogersarena.com/events/"},
- bar:{n:"Barclays Center",s:"Barclays",cy:"Brooklyn",city:"NYC",place:"Brooklyn, NY",tz:"ET",until:"2026-12-31",u:"https://www.barclayscenter.com/events"},
+ bar:{n:"Barclays Center",s:"Barclays",cy:"Brooklyn",city:"NYC",place:"Brooklyn, NY",tz:"ET",until:"2026-12-31",list:1,u:"https://www.barclayscenter.com/events"},
  nj:{n:"NJPAC",s:"NJPAC",cy:"Newark",city:"NJ",place:"Newark, NJ",tz:"ET",u:"https://www.njpac.org/tickets-events/"},
  atl:{n:"City Winery Atlanta",s:"City Winery",cy:"Atlanta",vn:"City Winery",city:"ATL",place:"Atlanta, GA",tz:"ET"},
  nyc:{n:"City Winery New York",s:"City Winery",cy:"New York",vn:"City Winery",city:"NYC",place:"New York, NY",tz:"ET"}
@@ -258,13 +261,13 @@ const VC={pru:"#ff4d6d",rog:"#3ee0ff",bar:"#f5f5f5",nj:"#ffd400",atl:"#c77dff",n
 const TL={hockey:"Hockey",basketball:"Basketball",concert:"Concert",show:"Show",festival:"Festival"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pad=n=>String(n).padStart(2,"0");
-const now=new Date(),today=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
+const now=new Date(),today=location.hash==="#preview-jan"?"2027-01-01":now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
 const dt=d=>{const [y,m,x]=String(d||"").slice(0,10).split("-").map(Number);return new Date(y,m-1,x)};
 const fmt=(d,o)=>dt(d).toLocaleDateString("en-US",o);
 let EV=[],cur="all";
 const NEWFROM=(()=>{const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()-29);return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())})();
 const isNew=x=>{const a=String(x&&x.added||"").slice(0,10);return /^\d{4}-\d\d-\d\d$/.test(a)&&a>=NEWFROM&&a<=today};
-try{cur=localStorage.getItem("fr-v")||"all"}catch(e){}
+try{cur=localStorage.getItem("fr-v")||"all"}catch(e){}if(location.hash==="#preview-jan")cur="bar";
 
 function art(e,id){
  const [a,b]=e.c||["#333","#777"],g="g"+id;
@@ -285,7 +288,7 @@ function card(e,i,hero){
  return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)} · ${esc(TL[e.t]||"Event")}</span>${isNew(e)?`<span class="nw">Just announced</span>`:""}${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${e.n.length>24?" xs":e.n.length>16?" sm":""}">${esc(e.n)}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div>${stubNames(e)?`<div class="tm">${esc(stubNames(e))}</div>`:""}<div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
 }
 function chips(){
- document.getElementById("chips").innerHTML=Object.entries(V).filter(([k,v])=>!(v.until&&today>v.until)).map(([k,v])=>k==="all"?`<button class="al" data-v="all" aria-pressed="${k===cur}"><span>All venues</span></button>`:`<button data-v="${k}" aria-pressed="${k===cur}" style="--vc:${VC[k]||"#ffd400"}" aria-label="${esc(v.n)}"><small>${esc(v.cy||v.city)}</small><span>${esc(v.vn||v.n)}</span></button>`).join("");
+ document.getElementById("chips").innerHTML=Object.entries(V).filter(([k,v])=>!(v.until&&today>v.until&&!v.list)).map(([k,v])=>k==="all"?`<button class="al" data-v="all" aria-pressed="${k===cur}"><span>All venues</span></button>`:`<button data-v="${k}" aria-pressed="${k===cur}" style="--vc:${VC[k]||"#ffd400"}" aria-label="${esc(v.n)}"><small>${esc(v.cy||v.city)}</small><span>${esc(v.vn||v.n)}</span></button>`).join("");
 }
 function render(){
  const list=EV.map((e,i)=>({...e,i})).filter(e=>e.d>=today&&(cur==="all"||e.v===cur)).filter(e=>!(V[e.v]?.until&&e.d>V[e.v].until));
@@ -295,6 +298,7 @@ function render(){
  if(cur==="nj"){if(!list.length){m.innerHTML=NJCAL+`<div class="empty" style="margin-top:10px">No NJPAC seats reserved yet.</div>`;return}h+=NJCAL}
  const CWCAL=`<button class="cta" data-list="${cur}"><span>Browse ${esc(V[cur]?.n||"")}'s calendar<small>Every event listed, sold-outs marked</small></span><span>→</span></button>`;
  if(cur==="atl"||cur==="nyc"){if(!list.length){m.innerHTML=CWCAL+`<div class="empty" style="margin-top:10px">No tables booked yet.</div>`;return}h+=CWCAL}
+ if(cur==="bar"&&today>V.bar.until){if(!list.length){m.innerHTML=CWCAL+`<div class="empty" style="margin-top:10px">No Barclays Center tickets added yet.</div>`;return}h+=CWCAL}
  if(!list.length){m.innerHTML=`<div class="empty" style="margin-top:14px">Nothing coming up here right now.</div>`;return}
  h+=`<section class="hero"><div class="lab">Next up</div>${card(list[0],list[0].i,1)}</section>`;
  const days=[...new Set(list.map(e=>e.d))];
@@ -342,7 +346,7 @@ function marquee(){
  const t=line||"Nothing on the board yet";
  TKT=t;runTk();
  const fut=EV.filter(e=>e.d>=today&&!(V[e.v]?.until&&e.d>V[e.v].until));
- const ven=Object.keys(V).filter(k=>k!=="all"&&!(V[k].until&&today>V[k].until)).length,wk=fut.filter(e=>(dt(e.d)-dt(today))/864e5<7).length;
+ const ven=Object.keys(V).filter(k=>k!=="all"&&!(V[k].until&&today>V[k].until&&!V[k].list)).length,wk=fut.filter(e=>(dt(e.d)-dt(today))/864e5<7).length;
  document.getElementById("stats").innerHTML=`<span><i>${fut.length}</i> events</span><span><i>${ven}</i> venues</span><span><i>${wk}</i> this week</span>`;
 }
 function fmtISO(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())}
@@ -392,13 +396,13 @@ document.getElementById("chips").addEventListener("click",ev=>{const b=ev.target
 document.getElementById("wk").addEventListener("click",ev=>{const a=ev.target.closest("a");if(!a)return;ev.preventDefault();if(cur!=="all"){cur="all";try{localStorage.setItem("fr-v",cur)}catch(e){}chips();render()}const t=document.getElementById(a.getAttribute("href").slice(1));if(t)scrollTo({top:t.getBoundingClientRect().top+scrollY-130,behavior:"smooth"})});
 
 let LS=null,lcur="",lhide=false;
-const LOK={nj:/^https:\/\/(www\.)?njpac\.org\//,atl:/^https:\/\/([a-z0-9-]+\.)?citywinery\.com\//,nyc:/^https:\/\/([a-z0-9-]+\.)?citywinery\.com\//};
+const LOK={nj:/^https:\/\/(www\.)?njpac\.org\//,bar:/^https:\/\/(www\.)?barclayscenter\.com\//,atl:/^https:\/\/([a-z0-9-]+\.)?citywinery\.com\//,nyc:/^https:\/\/([a-z0-9-]+\.)?citywinery\.com\//};
 const BG={"SOLD OUT":"so","Low tickets":"lo","Presale now":"ps"};
 function lrender(){
  if(lcur==="new"){wrender();return}
  const L=LS&&LS[lcur],v=V[lcur]||{};
  const lp=document.getElementById("lp");lp.style.setProperty("--lc",VC[lcur]||"#ffd400");
- document.getElementById("lph").textContent=lcur==="nj"?"NJPAC 2027":lcur==="nyc"?"City Winery NYC":"City Winery ATL";
+ document.getElementById("lph").textContent=lcur==="nj"?"NJPAC 2027":lcur==="bar"?"Barclays Center":lcur==="nyc"?"City Winery NYC":"City Winery ATL";
  const b=document.getElementById("lpb");
  if(!L){document.getElementById("lps").textContent="";b.innerHTML=`<p class="intro">${LS===false?"Couldn't load this list. Close and try again.":"Loading…"}</p>`;return}
  const rows=(L.rows||[]).filter(r=>r.d>=today),so=rows.filter(r=>r.status==="SOLD OUT").length;
@@ -418,12 +422,12 @@ function lrender(){
   }
   for(const n of (L.notes||[]).filter(n=>n.m===m))h+=`<p class="nt">${esc(n.text)}${n.u&&LOK[lcur]&&LOK[lcur].test(n.u)?` <a href="${esc(n.u)}" target="_blank" rel="noopener">Details</a>`:""}</p>`;
  }
- h+=`<p class="lf">Times are ${esc(v.tz||"local")}, at ${esc(v.n||"")}. Tap an event to open its page on ${lcur==="nj"?"njpac.org":"citywinery.com"}.</p>`;
+ h+=`<p class="lf">Times are ${esc(v.tz||"local")}, at ${esc(v.n||"")}. Tap an event to open its page on ${lcur==="nj"?"njpac.org":lcur==="bar"?"barclayscenter.com":"citywinery.com"}.</p>`;
  b.innerHTML=h;
 }
 function wItems(){
  const a=EV.map((e,i)=>({k:"ev",i,e,d:e.d,added:String(e.added).slice(0,10),v:e.v})).filter(x=>isNew(x.e)&&x.d>=today&&!(V[x.v]?.until&&x.d>V[x.v].until));
- for(const k of ["nj","atl","nyc"])for(const r of ((LS&&LS[k]&&LS[k].rows)||[]))if(isNew(r)&&r.d>=today)a.push({k:"ls",r,d:r.d,added:String(r.added).slice(0,10),v:k});
+ for(const k of ["nj","bar","atl","nyc"])for(const r of ((LS&&LS[k]&&LS[k].rows)||[]))if(isNew(r)&&r.d>=today)a.push({k:"ls",r,d:r.d,added:String(r.added).slice(0,10),v:k});
  return a.sort((x,y)=>x.added<y.added?1:x.added>y.added?-1:x.d<y.d?-1:x.d>y.d?1:0);
 }
 function wnUpdate(){
@@ -438,7 +442,7 @@ function wrender(){
  document.getElementById("lph").textContent="Just Announced";
  const it=wItems(),b=document.getElementById("lpb");
  document.getElementById("lps").innerHTML=it.length?`<i>${it.length}</i> ${it.length===1?"event":"events"} · announced in the last 30 days`:"Announced in the last 30 days";
- if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><h3>Stay tuned</h3><p>The freshest event announcements at your venues land here first.</p><div class="wwl">On the watch</div><div class="wvs">${["pru","rog","nj","atl","nyc"].map(k=>`<div class="wv" style="--vc:${VC[k]}"><small>${esc(V[k].cy)}</small><span>${esc(V[k].vn||V[k].n)}</span></div>`).join("")}</div><p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
+ if(!it.length){b.innerHTML=`<div class="wem"><div class="ws">★</div><h3>Stay tuned</h3><p>The freshest event announcements at your venues land here first.</p><div class="wwl">On the watch</div><div class="wvs">${["pru","rog","bar","nj","atl","nyc"].map(k=>`<div class="wv" style="--vc:${VC[k]}"><small>${esc(V[k].cy)}</small><span>${esc(V[k].vn||V[k].n)}</span></div>`).join("")}</div><p class="wnt">Updated every 2 hours, morning to midnight</p></div>`;return}
  const y=new Date(now.getFullYear(),now.getMonth(),now.getDate()-1),yd=y.getFullYear()+"-"+pad(y.getMonth()+1)+"-"+pad(y.getDate());
  const w6=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6),wd=w6.getFullYear()+"-"+pad(w6.getMonth()+1)+"-"+pad(w6.getDate());
  let h="",g="";
@@ -452,7 +456,7 @@ function wrender(){
    const st=r.status?`<span class="bg ${BG[r.status]||"nt"}">${esc(r.status)}</span>`:"";
    h+=`<${tag} class="lr${r.status==="SOLD OUT"?" sold":""}"${ok?` href="${esc(r.u)}" target="_blank" rel="noopener"`:""}>${ds}<div><div class="ln">${esc(r.n)}</div><div class="lmeta">${meta}</div>${vp}${st}</div></${tag}>`}
  }
- h+=`<p class="lf">Tap an event for details. City Winery and NJPAC events open on the venue's own site.</p>`;
+ h+=`<p class="lf">Tap an event for details. Events from the venue calendars open on the venue's own site.</p>`;
  b.innerHTML=h;
 }
 function lopen(k){
