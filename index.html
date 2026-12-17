@@ -223,7 +223,7 @@ button.lr{display:grid;width:100%;border:0;font:inherit;text-align:left;cursor:p
 .lp .wem .wwl::before,.lp .wem .wwl::after{content:"";position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#07060b;border:2px solid #f107a3}
 .lp .wem .wwl::before{left:-7px;clip-path:inset(0 0 0 50%)}
 .lp .wem .wwl::after{right:-7px;clip-path:inset(0 50% 0 0)}
-.lp .wem .wvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:390px;margin:0 auto}
+.lp .wem .wvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;grid-auto-rows:1fr;max-width:390px;margin:0 auto}
 .lp .wem .wv{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;padding:7px 10px;border-radius:9px;border:1px solid rgba(255,255,255,.12);border-left:3px solid var(--vc);background:rgba(255,255,255,.04);text-align:left}
 .lp .wem .wv small{font:800 9px/1 Inter,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:var(--vc)}
 .lp .wem .wv span{font:400 15px/1 Anton,sans-serif;letter-spacing:.6px;text-transform:uppercase;color:#fff}
@@ -261,13 +261,13 @@ const VC={pru:"#ff4d6d",rog:"#3ee0ff",bar:"#f5f5f5",nj:"#ffd400",atl:"#c77dff",n
 const TL={hockey:"Hockey",basketball:"Basketball",concert:"Concert",show:"Show",festival:"Festival"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pad=n=>String(n).padStart(2,"0");
-const now=new Date(),today=location.hash==="#preview-jan"?"2027-01-01":now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
+const now=new Date(),today=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate());
 const dt=d=>{const [y,m,x]=String(d||"").slice(0,10).split("-").map(Number);return new Date(y,m-1,x)};
 const fmt=(d,o)=>dt(d).toLocaleDateString("en-US",o);
 let EV=[],cur="all";
 const NEWFROM=(()=>{const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()-29);return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())})();
 const isNew=x=>{const a=String(x&&x.added||"").slice(0,10);return /^\d{4}-\d\d-\d\d$/.test(a)&&a>=NEWFROM&&a<=today};
-try{cur=localStorage.getItem("fr-v")||"all"}catch(e){}if(location.hash==="#preview-jan")cur="bar";
+try{cur=localStorage.getItem("fr-v")||"all"}catch(e){}
 
 function art(e,id){
  const [a,b]=e.c||["#333","#777"],g="g"+id;
