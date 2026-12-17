@@ -1,4 +1,15 @@
 {
   "updated": "2026-12-17",
-  "artists": []
+  "region": "Canada and USA only",
+  "artists": [
+    {"name": "Tanerélle", "read": "2026-12-17", "shows": []},
+    {"name": "Beyoncé", "read": "2026-12-17", "shows": []},
+    {"name": "Kylie Minogue", "read": "2026-12-17", "shows": [
+      {"date": "2027-04-23", "time": "7:30 PM", "tz": "PT", "venue": "Rose Bowl Stadium", "city": "Pasadena", "region": "CA", "country": "USA", "url": "https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-23-2027/event/0B006528E5B15ED4", "note": "Guest on Harry Styles' tour"},
+      {"date": "2027-04-24", "time": "7:30 PM", "tz": "PT", "venue": "Rose Bowl Stadium", "city": "Pasadena", "region": "CA", "country": "USA", "url": "https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-24-2027/event/0B006528E9AB6118", "note": "Guest on Harry Styles' tour"},
+      {"date": "2027-04-30", "time": "7:30 PM", "tz": "PT", "venue": "Rose Bowl Stadium", "city": "Pasadena", "region": "CA", "country": "USA", "url": "https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-30-2027/event/0B00652EB5754AEC", "note": "Guest on Harry Styles' tour"},
+      {"date": "2027-05-01", "time": "7:30 PM", "tz": "PT", "venue": "Rose Bowl Stadium", "city": "Pasadena", "region": "CA", "country": "USA", "url": "https://www.livenation.com/artist/K8vZ9174XZ0/harry-styles-events", "note": "Guest on Harry Styles' tour"}
+    ]},
+    {"name": "Shakira", "read": "2026-12-17", "shows": []}
+  ]
 }
