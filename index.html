@@ -587,7 +587,7 @@ function arTitle(A,s){return s.title||(isG(A)?"":A.name)}
 function arUniq(sh){const k=new Set();for(const x of sh)k.add(x.s.date+"|"+(x.s.time||"")+"|"+(x.s.venue||x.s.city||x.A.name));return k.size}
 function arShows(){const a=[];for(const A of arList())for(const s of (A.shows||[]))if(s&&/^\d{4}-\d\d-\d\d$/.test(s.date||"")&&s.date>=today&&AWOK(s.country))a.push({A,s});return a.sort((x,y)=>x.s.date<y.s.date?-1:x.s.date>y.s.date?1:0)}
 function arWhere(s){return [s.venue&&s.city?s.venue+", "+s.city:(s.venue||s.city),s.region||s.country].filter(Boolean).join(", ")}
-function arMeta(s){const y=s.date.slice(0,4)!==today.slice(0,4)?s.date.slice(0,4):"";return [fmt(s.date,{weekday:"short"}),y,[s.time,s.tz].filter(Boolean).join(" ")].filter(Boolean).join(" · ")}
+function arMeta(s){const y=s.date.slice(0,4)!==today.slice(0,4)?s.date.slice(0,4):"";return [fmt(s.date,{weekday:"short"}),y,[s.time,/^\d/.test(s.time||"")?s.tz:""].filter(Boolean).join(" ")].filter(Boolean).join(" · ")}
 function arRow(A,s,tag){
  const u=arUrl(s.url),ds=`<div class="ds"><span class="w">${esc(fmt(s.date,{month:"short"}))}</span><span class="n">${esc(String(dt(s.date).getDate()))}</span></div>`;
  const st=(isNew(s)&&!tag?`<span class="bg nw">Just announced</span>`:"")+(s.status?`<span class="bg ${BG[s.status]||"nt"}">${esc(s.status)}</span>`:"")+(s.note?`<span class="bg nt">${esc(s.note)}</span>`:"");
@@ -631,7 +631,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-17s";let EVU="";
+const BUILD="2026-12-17t";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  loadArtists();
