@@ -2211,6 +2211,25 @@
    ]
   },
   {
+   "name": "Rochelle Jordan",
+   "read": "2026-12-19",
+   "shows": [
+    {
+     "date": "2026-12-31",
+     "time": "Time to come",
+     "tz": "PT",
+     "venue": "The Hibernia",
+     "city": "San Francisco",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.jambase.com/show/joe-kay-the-hibernia-20261231",
+     "title": "New Year's Eve",
+     "acts": "Joe Kay, Sango, Leon Thomas and more",
+     "added": "2026-12-19"
+    }
+   ]
+  },
+  {
    "name": "Freestyle shows",
    "kind": "genre",
    "read": "2026-12-17",
