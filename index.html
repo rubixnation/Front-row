@@ -393,6 +393,10 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 .chips button.al::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);animation:alshine 2s ease-in-out infinite;pointer-events:none}
 @keyframes alshine{0%,45%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
 @media (prefers-reduced-motion:reduce){.chips button.al::before{animation:none;display:none}}
+.chips button.al span{letter-spacing:2.4px;font-size:calc(var(--cfs,17px) + 3px)}
+.chips button.al span::before,.chips button.al span::after{content:"★";display:inline-block;font-size:.55em;vertical-align:.3em;margin:0 .4em;letter-spacing:0}
+.chips button.al[aria-pressed=true] span{text-shadow:0 1px 0 rgba(255,255,255,.8),0 -1px 0 rgba(130,70,0,.4),0 0 1px rgba(0,0,0,.2)}
+.chips button.al[aria-pressed=true] span::before,.chips button.al[aria-pressed=true] span::after{color:#b34700}
 </style>
 </head>
 <body>
@@ -717,7 +721,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-23d";let EVU="";
+const BUILD="2026-12-23e";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  loadArtists();
