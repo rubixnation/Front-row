@@ -72,6 +72,19 @@
       "read": "2026-12-23",
       "shows": [
         {
+          "date": "2027-04-22",
+          "time": "Time to come",
+          "tz": "CT",
+          "venue": "Fair Grounds Race Course",
+          "city": "New Orleans",
+          "region": "LA",
+          "country": "USA",
+          "url": "https://www.nojazzfest.com/music-lineup/",
+          "added": "2026-12-23",
+          "status": "",
+          "note": "New Orleans Jazz & Heritage Festival, Weekend 1 (Apr 22-25), day to come"
+        },
+        {
           "date": "2027-04-23",
           "time": "8:00 PM",
           "tz": "CT",
