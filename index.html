@@ -384,6 +384,15 @@ header{padding-top:max(26px,env(safe-area-inset-top))}
 .lr .lacts{font-size:12.5px;font-weight:700;color:#1b6f80;margin-top:4px;line-height:1.35}
 .lpw .lr .lacts{font-size:14.5px}
 .lm.lg{margin-top:34px;padding-top:18px;border-top:1px dashed rgba(45,226,255,.35)}
+.chips button.al{--vc:#ffd23f;overflow:hidden;border:1.5px solid #ffd23f;border-left:3px solid #ffd23f;background:radial-gradient(120% 140% at 0% 0%,rgba(255,210,63,.22),transparent 60%),linear-gradient(180deg,#221c10,#141008);box-shadow:0 0 14px rgba(255,210,63,.45),inset 0 0 10px -4px rgba(255,210,63,.7)}
+.chips button.al small{color:#ffd23f;border-color:#ffd23f;background:rgba(255,210,63,.14);box-shadow:0 0 8px rgba(255,210,63,.5)}
+.chips button.al span{background:linear-gradient(180deg,#fff6c9,#ffd23f 55%,#ffb400);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 6px rgba(255,210,63,.45))}
+.chips button.al[aria-pressed=true]{background:linear-gradient(135deg,#fff3b0 0%,#ffd23f 42%,#ffb400 100%);border-color:#fff0a0;color:#1a1200;box-shadow:0 0 0 1px #ffd23f,0 0 22px rgba(255,210,63,.7),0 0 44px rgba(255,180,0,.3),inset 0 1px 0 rgba(255,255,255,.7)}
+.chips button.al[aria-pressed=true] span{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:#1a1200;filter:none}
+.chips button.al[aria-pressed=true] small{color:#1a1200;border-color:rgba(26,18,0,.55);background:rgba(255,255,255,.25);box-shadow:none}
+.chips button.al::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);animation:alshine 4.5s ease-in-out infinite;pointer-events:none}
+@keyframes alshine{0%,70%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@media (prefers-reduced-motion:reduce){.chips button.al::before{animation:none;display:none}}
 </style>
 </head>
 <body>
@@ -446,7 +455,7 @@ function card(e,i,hero){
  return `<button class="p" data-i="${i}"><div class="art">${art(e,i)}<span class="tag">${esc(v.city)}${v.ca?ML:""} · ${esc(TL[e.t]||"Event")}${caH(e)?MLS:""}</span>${isNew(e)?`<span class="nw">Just announced</span>`:""}${hero?`<span class="cd">${esc(when(e.d))}</span>`:""}<div class="nm${e.n.length>24?" xs":e.n.length>16?" sm":""}">${esc(e.n)}</div></div><div class="meta"><div class="stamp"><span class="sm">${esc(fmt(e.d,{month:"short"}).toUpperCase())}</span><span class="sd">${esc(String(dt(e.d).getDate()))}</span></div><div>${stubNames(e)?`<div class="tm">${stubHTML(e)}</div>`:""}<div class="t">${esc(e.time)}</div><div class="v" style="--vc:${VC[e.v]||"#ffd400"}">${esc(v.n)}${v.ca?ML:""}</div>${e.warn?`<div class="warn">${esc(e.warn)}</div>`:""}</div><div class="bar" aria-hidden="true"></div></div></button>`;
 }
 function chips(){
- const nav=document.getElementById("chips");nav.innerHTML=Object.entries(V).filter(([k,v])=>!(v.until&&today>v.until&&!v.list)).map(([k,v])=>k==="all"?`<button class="al" data-v="all" aria-pressed="${k===cur}"><span>All venues</span></button>`:`<button data-v="${k}" aria-pressed="${k===cur}" style="--vc:${VC[k]||"#ffd400"}" aria-label="${esc(v.n)}"><small>${esc(v.cy||v.city)}${v.ca?ML:""}</small><span>${esc(v.vn||v.n)}</span></button>`).join("");
+ const nav=document.getElementById("chips");nav.innerHTML=Object.entries(V).filter(([k,v])=>!(v.until&&today>v.until&&!v.list)).map(([k,v])=>k==="all"?`<button class="al" data-v="all" aria-pressed="${k===cur}" aria-label="All venues"><small>★ ${Object.entries(V).filter(([q,w])=>q!=="all"&&!(w.until&&today>w.until&&!w.list)).length} venues ★</small><span>All venues</span></button>`:`<button data-v="${k}" aria-pressed="${k===cur}" style="--vc:${VC[k]||"#ffd400"}" aria-label="${esc(v.n)}"><small>${esc(v.cy||v.city)}${v.ca?ML:""}</small><span>${esc(v.vn||v.n)}</span></button>`).join("");
  sizeChips();
 }
 function sizeChips(){
@@ -708,7 +717,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-23b";let EVU="";
+const BUILD="2026-12-23c";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  loadArtists();
