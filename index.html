@@ -414,7 +414,7 @@ const V={
  nyc:{n:"City Winery New York",s:"City Winery",cy:"New York",vn:"City Winery",city:"NYC",place:"New York, NY",tz:"ET"},
  chi:{n:"City Winery Chicago",s:"City Winery",cy:"Chicago",vn:"City Winery",city:"CHI",place:"Chicago, IL",tz:"CT"}
 };
-const VC={pru:"#ff4d6d",rog:"#3ee0ff",bar:"#f5f5f5",nj:"#ffd400",atl:"#c77dff",nyc:"#ff9f1c",chi:"#2ec4b6"};
+const VC={pru:"#ff4d6d",rog:"#3ee0ff",bar:"#f5f5f5",nj:"#ffd400",atl:"#c77dff",nyc:"#ff9f1c",chi:"#39ff88"};
 const TL={hockey:"Hockey",basketball:"Basketball",concert:"Concert",show:"Show",festival:"Festival"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pad=n=>String(n).padStart(2,"0");
@@ -708,7 +708,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-23a";let EVU="";
+const BUILD="2026-12-23b";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  loadArtists();
