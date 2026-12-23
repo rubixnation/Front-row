@@ -1,2625 +1,2655 @@
 {
- "updated": "2026-12-23",
- "region": "Canada and USA only",
- "artists": [
-  {
-   "name": "Tanerélle",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Beyoncé",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Kylie Minogue",
-   "read": "2026-12-23",
-   "shows": [
+  "updated": "2026-12-23",
+  "region": "Canada and USA only",
+  "artists": [
     {
-     "date": "2027-04-23",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Rose Bowl Stadium",
-     "city": "Pasadena",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-23-2027/event/0B006528E5B15ED4",
-     "note": "With Harry Styles"
+      "name": "Tanerélle",
+      "read": "2026-12-23",
+      "shows": []
     },
     {
-     "date": "2027-04-24",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Rose Bowl Stadium",
-     "city": "Pasadena",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-24-2027/event/0B006528E9AB6118",
-     "note": "With Harry Styles"
+      "name": "Beyoncé",
+      "read": "2026-12-23",
+      "shows": []
     },
     {
-     "date": "2027-04-30",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Rose Bowl Stadium",
-     "city": "Pasadena",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-30-2027/event/0B00652EB5754AEC",
-     "note": "With Harry Styles"
+      "name": "Kylie Minogue",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-04-23",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Rose Bowl Stadium",
+          "city": "Pasadena",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-23-2027/event/0B006528E5B15ED4",
+          "note": "With Harry Styles"
+        },
+        {
+          "date": "2027-04-24",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Rose Bowl Stadium",
+          "city": "Pasadena",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-24-2027/event/0B006528E9AB6118",
+          "note": "With Harry Styles"
+        },
+        {
+          "date": "2027-04-30",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Rose Bowl Stadium",
+          "city": "Pasadena",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/harry-styles-together-together-pasadena-california-04-30-2027/event/0B00652EB5754AEC",
+          "note": "With Harry Styles"
+        },
+        {
+          "date": "2027-05-01",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Rose Bowl Stadium",
+          "city": "Pasadena",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.livenation.com/artist/K8vZ9174XZ0/harry-styles-events",
+          "note": "With Harry Styles"
+        }
+      ]
     },
     {
-     "date": "2027-05-01",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Rose Bowl Stadium",
-     "city": "Pasadena",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.livenation.com/artist/K8vZ9174XZ0/harry-styles-events",
-     "note": "With Harry Styles"
+      "name": "Shakira",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Chaka Khan",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-04-23",
+          "time": "8:00 PM",
+          "tz": "CT",
+          "venue": "United Heritage Hall",
+          "city": "Austin",
+          "region": "TX",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7E3b"
+        }
+      ]
+    },
+    {
+      "name": "Moonchild",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-06-06",
+          "time": "Time to come",
+          "tz": "",
+          "venue": "Merriweather Post Pavilion",
+          "city": "Columbia",
+          "region": "MD",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/1500657EF31CA78D",
+          "note": "A Fest Called Soul festival"
+        }
+      ]
+    },
+    {
+      "name": "Jazmine Sullivan",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Tate McRae",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Ariana Grande",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "BLACKPINK",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Mariah Carey",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Janelle Monáe",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Jhené Aiko",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-03-10",
+          "time": "7:30 PM",
+          "tz": "CT",
+          "venue": "Enterprise Center",
+          "city": "St. Louis",
+          "region": "MO",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0600656BBBB5AAC8"
+        },
+        {
+          "date": "2027-03-12",
+          "time": "7:30 PM",
+          "tz": "CT",
+          "venue": "Target Center",
+          "city": "Minneapolis",
+          "region": "MN",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0600656DD5BD1DD5"
+        },
+        {
+          "date": "2027-03-13",
+          "time": "7:30 PM",
+          "tz": "CT",
+          "venue": "Fiserv Forum",
+          "city": "Milwaukee",
+          "region": "WI",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0700656DBEF9957E"
+        },
+        {
+          "date": "2027-03-15",
+          "time": "7:30 PM",
+          "tz": "CT",
+          "venue": "T-Mobile Center",
+          "city": "Kansas City",
+          "region": "MO",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0600656DFBDB8956"
+        },
+        {
+          "date": "2027-03-18",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Nationwide Arena",
+          "city": "Columbus",
+          "region": "OH",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0500656DFDACA67C"
+        },
+        {
+          "date": "2027-03-19",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "KeyBank Center",
+          "city": "Buffalo",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0000656DCF3A294D"
+        },
+        {
+          "date": "2027-03-21",
+          "time": "7:30 PM",
+          "tz": "CT",
+          "venue": "United Center",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0400656DD5DD929E"
+        },
+        {
+          "date": "2027-03-22",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Little Caesars Arena",
+          "city": "Detroit",
+          "region": "MI",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0800656CA6D744CF"
+        },
+        {
+          "date": "2027-03-24",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Scotiabank Arena",
+          "city": "Toronto",
+          "region": "ON",
+          "country": "Canada",
+          "url": "https://www.ticketmaster.ca/jhene-aiko-presents-ark-to-agartha-toronto-ontario-03-24-2027/event/1000656B90865C8C"
+        },
+        {
+          "date": "2027-03-26",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Barclays Center",
+          "city": "Brooklyn",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/3000656C9A4649CA"
+        },
+        {
+          "date": "2027-03-27",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "TD Garden",
+          "city": "Boston",
+          "region": "MA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0100656BA4E99F63"
+        },
+        {
+          "date": "2027-03-29",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "PPG Paints Arena",
+          "city": "Pittsburgh",
+          "region": "PA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/1600656D9C3E7346"
+        },
+        {
+          "date": "2027-04-01",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Capital One Arena",
+          "city": "Washington",
+          "region": "DC",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/1500656A1E19AB74"
+        },
+        {
+          "date": "2027-04-02",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Prudential Center",
+          "city": "Newark",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0200656CE61A4D98"
+        },
+        {
+          "date": "2027-04-03",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Xfinity Mobile Arena",
+          "city": "Philadelphia",
+          "region": "PA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/3000656DCE0894DC"
+        },
+        {
+          "date": "2027-04-05",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Colonial Life Arena",
+          "city": "Columbia",
+          "region": "SC",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/2D00656C172FF90A"
+        },
+        {
+          "date": "2027-04-07",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Spectrum Center",
+          "city": "Charlotte",
+          "region": "NC",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/2D00656EE5986580"
+        },
+        {
+          "date": "2027-04-08",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Lenovo Center",
+          "city": "Raleigh",
+          "region": "NC",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/2D006570AA318FAB"
+        },
+        {
+          "date": "2027-04-10",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "State Farm Arena",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0E00656DB826CBCB"
+        },
+        {
+          "date": "2027-04-12",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Kia Center",
+          "city": "Orlando",
+          "region": "FL",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/220065709D572F97"
+        },
+        {
+          "date": "2027-04-14",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Amerant Bank Arena",
+          "city": "Sunrise",
+          "region": "FL",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4az"
+        },
+        {
+          "date": "2027-04-16",
+          "time": "7:30 PM",
+          "tz": "CT",
+          "venue": "FedExForum",
+          "city": "Memphis",
+          "region": "TN",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/1B00656CB3E4DDAD"
+        },
+        {
+          "date": "2027-04-17",
+          "time": "7:30 PM",
+          "tz": "CT",
+          "venue": "Smoothie King Center",
+          "city": "New Orleans",
+          "region": "LA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/1B00656D84D36E46"
+        },
+        {
+          "date": "2027-04-20",
+          "time": "7:30 PM",
+          "tz": "CT",
+          "venue": "Ariat Arena",
+          "city": "Fort Worth",
+          "region": "TX",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0C00656D6D9D20EE"
+        },
+        {
+          "date": "2027-04-22",
+          "time": "7:30 PM",
+          "tz": "CT",
+          "venue": "Moody Center",
+          "city": "Austin",
+          "region": "TX",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/3A00656D1B7EC8F7"
+        },
+        {
+          "date": "2027-04-24",
+          "time": "7:30 PM",
+          "tz": "CT",
+          "venue": "Toyota Center",
+          "city": "Houston",
+          "region": "TX",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4ay"
+        },
+        {
+          "date": "2027-04-27",
+          "time": "7:30 PM",
+          "tz": "MT",
+          "venue": "Ball Arena",
+          "city": "Denver",
+          "region": "CO",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/1E00656D974A426D"
+        },
+        {
+          "date": "2027-04-29",
+          "time": "7:30 PM",
+          "tz": "MT",
+          "venue": "Mortgage Matchup Center",
+          "city": "Phoenix",
+          "region": "AZ",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/1900656DD81E9E06"
+        },
+        {
+          "date": "2027-04-30",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "T-Mobile Arena",
+          "city": "Las Vegas",
+          "region": "NV",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA41Z"
+        },
+        {
+          "date": "2027-05-01",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Honda Center",
+          "city": "Anaheim",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0900656CC740F0BE"
+        },
+        {
+          "date": "2027-05-07",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Chase Center",
+          "city": "San Francisco",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/1C00656AF77737C3"
+        },
+        {
+          "date": "2027-05-09",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Golden 1 Center",
+          "city": "Sacramento",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/1C00656CC5E41325"
+        },
+        {
+          "date": "2027-05-12",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Moda Center",
+          "city": "Portland",
+          "region": "OR",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0F00656BCACEBED4"
+        },
+        {
+          "date": "2027-05-13",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Climate Pledge Arena",
+          "city": "Seattle",
+          "region": "WA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/0F00656DC4109AB2"
+        },
+        {
+          "date": "2027-05-15",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Rogers Arena",
+          "city": "Vancouver",
+          "region": "BC",
+          "country": "Canada",
+          "url": "https://www.ticketmaster.ca/jhene-aiko-presents-ark-to-agartha-vancouver-british-columbia-05-15-2027/event/1100656C9DCE5B44"
+        },
+        {
+          "date": "2027-05-19",
+          "time": "7:30 PM",
+          "tz": "MT",
+          "venue": "Maverik Center",
+          "city": "West Valley City",
+          "region": "UT",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/1E00656CD21F7D9D"
+        },
+        {
+          "date": "2027-05-21",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Crypto.com Arena",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/2C00656DB3C11474"
+        },
+        {
+          "date": "2027-05-22",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Crypto.com Arena",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/2C006570ECFD1353"
+        }
+      ]
+    },
+    {
+      "name": "Bryan Adams",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-05-19",
+          "time": "Time to come",
+          "tz": "AT",
+          "venue": "Centre Jean-Daigle",
+          "city": "Edmundston",
+          "region": "NB",
+          "country": "Canada",
+          "url": "https://artsedmundston.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=30493"
+        },
+        {
+          "date": "2027-05-22",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "OLG Stage at Fallsview Casino",
+          "city": "Niagara Falls",
+          "region": "ON",
+          "country": "Canada",
+          "url": "https://www.ticketmaster.ca/event/1000656487AB61F5"
+        }
+      ]
+    },
+    {
+      "name": "Michael Bublé",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Taylor Dayne",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2026-12-29",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Harrah's Showroom at Harrah's Las Vegas",
+          "city": "Las Vegas",
+          "region": "NV",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/tell-it-to-my-heart-the-las-vegas-nevada-12-29-2026/event/390064F7A30A3735"
+        },
+        {
+          "date": "2026-12-30",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Harrah's Showroom at Harrah's Las Vegas",
+          "city": "Las Vegas",
+          "region": "NV",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/tell-it-to-my-heart-the-las-vegas-nevada-12-30-2026/event/390064F7A310382B"
+        },
+        {
+          "date": "2026-12-31",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Harrah's Showroom at Harrah's Las Vegas",
+          "city": "Las Vegas",
+          "region": "NV",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/tell-it-to-my-heart-the-las-vegas-nevada-12-31-2026/event/390064F7A3153889"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Harrah's Showroom at Harrah's Las Vegas",
+          "city": "Las Vegas",
+          "region": "NV",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/tell-it-to-my-heart-the-las-vegas-nevada-01-02-2027/event/390064F7A3F4399D"
+        },
+        {
+          "date": "2027-02-12",
+          "time": "Time to come",
+          "tz": "CT",
+          "venue": "Margaritaville Resort Casino",
+          "city": "Bossier City",
+          "region": "LA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/taylor-dayne-bossier-city-louisiana-02-12-2027/event/1B006539A384D580"
+        }
+      ]
+    },
+    {
+      "name": "Cynthia",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-02-06",
+          "time": "7:00 PM",
+          "tz": "ET",
+          "venue": "State Theatre New Jersey",
+          "city": "New Brunswick",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.stnj.org/events/detail/freestyle-flashback-concert-2027",
+          "title": "Freestyle Flashback Concert 2027",
+          "acts": "TKA, George LaMond, Judy Torres, Cynthia, Lisette Melendez, Rockell, Soave, Tony Moran, Sammy Zone"
+        },
+        {
+          "date": "2027-02-13",
+          "time": "9:00 PM",
+          "tz": "CT",
+          "venue": "V-Live Music & Entertainment",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://www.eventbrite.com/e/freestyle-fever-george-lamond-cynthia-live-in-concert-tickets-2005491323535",
+          "title": "Freestyle Fever",
+          "acts": "George Lamond, Cynthia"
+        }
+      ]
+    },
+    {
+      "name": "Stevie B",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-03-06",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "YouTube Theater",
+          "city": "Inglewood",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
+          "title": "Freestyle Explosion",
+          "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
+        },
+        {
+          "date": "2027-03-07",
+          "time": "1:00 PM",
+          "tz": "CT",
+          "venue": "Joe's Live Rosemont",
+          "city": "Rosemont",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/club-romo-presents-stevie-b-joes-live-rosemont-tickets/15067163",
+          "title": "Club Romo Presents Stevie B",
+          "acts": "Stevie B, Jocelyn Enriquez, Dino Latino, Diddle D"
+        },
+        {
+          "date": "2027-05-01",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Hard Rock Live at Etess Arena",
+          "city": "Atlantic City",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
+          "title": "Beyond the Beat Live",
+          "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
+        },
+        {
+          "date": "2027-05-21",
+          "time": "9:00 PM",
+          "tz": "ET",
+          "venue": "MTELUS",
+          "city": "Montréal",
+          "region": "QC",
+          "country": "Canada",
+          "url": "https://www.ticketmaster.ca/beyond-the-beat-montreal-montreal-quebec-05-21-2027/event/31006590948B4983",
+          "title": "Beyond The Beat Montreal",
+          "acts": "Stevie B, CeCe Peniston, Robin S., No Mercy, EMJAY",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Exposé",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-03-06",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "YouTube Theater",
+          "city": "Inglewood",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
+          "title": "Freestyle Explosion",
+          "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
+        },
+        {
+          "date": "2027-04-10",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "Sound Board at MotorCity Casino Hotel",
+          "city": "Detroit",
+          "region": "MI",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/expose-detroit-michigan-04-10-2027/event/080064D6A45659B5"
+        },
+        {
+          "date": "2027-05-01",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Hard Rock Live at Etess Arena",
+          "city": "Atlantic City",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
+          "title": "Beyond the Beat Live",
+          "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more",
+          "added": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Lil Suzy",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Sharyn Maceren",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Shannon",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "The Cover Girls",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-02-12",
+          "time": "8:00 PM",
+          "tz": "CT",
+          "venue": "Warehouse Live Midtown",
+          "city": "Houston",
+          "region": "TX",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVPa",
+          "title": "The Cover Girls",
+          "note": "18 and over"
+        },
+        {
+          "date": "2027-03-06",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "YouTube Theater",
+          "city": "Inglewood",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
+          "title": "Freestyle Explosion",
+          "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
+        }
+      ]
+    },
+    {
+      "name": "Lisette Melendez",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-02-06",
+          "time": "7:00 PM",
+          "tz": "ET",
+          "venue": "State Theatre New Jersey",
+          "city": "New Brunswick",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.stnj.org/events/detail/freestyle-flashback-concert-2027",
+          "title": "Freestyle Flashback Concert 2027",
+          "acts": "TKA, George LaMond, Judy Torres, Cynthia, Lisette Melendez, Rockell, Soave, Tony Moran, Sammy Zone"
+        },
+        {
+          "date": "2027-03-06",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "St. George Theatre",
+          "city": "Staten Island",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/freestyle-forever-2027-staten-island-new-york-03-06-2027/event/0000653DB305B50D",
+          "title": "Freestyle Forever 2027",
+          "acts": "TKA/K7, Coro, Lisette Melendez, C-Bank, Soave, Tony Moran, Pretty Poison, Fascination"
+        },
+        {
+          "date": "2027-05-01",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Hard Rock Live at Etess Arena",
+          "city": "Atlantic City",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
+          "title": "Beyond the Beat Live",
+          "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
+        }
+      ]
+    },
+    {
+      "name": "Safire",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-05-01",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Hard Rock Live at Etess Arena",
+          "city": "Atlantic City",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
+          "title": "Beyond the Beat Live",
+          "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
+        }
+      ]
+    },
+    {
+      "name": "Trinere",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-01-30",
+          "time": "8:00 PM",
+          "tz": "PT",
+          "venue": "Oxnard Performing Arts Center",
+          "city": "Oxnard",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1480611/lisa-lisa-trinere-tickets",
+          "title": "Lisa Lisa with Trinere",
+          "acts": "Lisa Lisa, Trinere",
+          "status": "Postponed",
+          "note": "New date to come"
+        },
+        {
+          "date": "2027-03-06",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "YouTube Theater",
+          "city": "Inglewood",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
+          "title": "Freestyle Explosion",
+          "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
+        }
+      ]
+    },
+    {
+      "name": "SZA",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-04-11",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Empire Polo Club",
+          "city": "Indio",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/festival/coachella-2027",
+          "title": "Coachella",
+          "note": "Festival, weekend 1",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-04-18",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Empire Polo Club",
+          "city": "Indio",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/festival/coachella-2027",
+          "title": "Coachella",
+          "note": "Festival, weekend 2",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Summer Walker",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Tweet",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-06-06",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "Merriweather Post Pavilion",
+          "city": "Columbia",
+          "region": "MD",
+          "country": "USA",
+          "url": "https://www.jambase.com/festival/a-fest-called-soul-2027",
+          "title": "A Fest Called Soul",
+          "note": "Festival",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Nick Hakim",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Solange",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Meshell Ndegeocello",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-01-21",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "Variety Playhouse",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-variety-playhouse-20270121",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-24",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "The 8X10",
+          "city": "Baltimore",
+          "region": "MD",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-the-8x10-20270124",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-03-26",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "The Freight",
+          "city": "Berkeley",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-the-freight-20270326",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-03-27",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "The Freight",
+          "city": "Berkeley",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-the-freight-20270327",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-04-01",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270401",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-04-01",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270401-2",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-04-02",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270402",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-04-02",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270402-2",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-04-03",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270403",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-04-03",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270403-2",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-04-04",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270404",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-04-04",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270404-2",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-04-05",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Belly Up Solana Beach",
+          "city": "Solana Beach",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/meshell-ndegeocello-belly-up-solana-beach-20270405",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "James Tillman",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Sampha",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Rimon",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Sade",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Esperanza Spalding",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2026-12-18",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "Zankel Hall at Carnegie Hall",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.carnegiehall.org/Calendar",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-23",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Blue Note Jazz Club",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-23",
+          "time": "10:30 PM",
+          "tz": "ET",
+          "venue": "Blue Note Jazz Club",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-24",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Blue Note Jazz Club",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-24",
+          "time": "10:30 PM",
+          "tz": "ET",
+          "venue": "Blue Note Jazz Club",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-25",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Blue Note Jazz Club",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-25",
+          "time": "10:30 PM",
+          "tz": "ET",
+          "venue": "Blue Note Jazz Club",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-26",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Blue Note Jazz Club",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-26",
+          "time": "10:30 PM",
+          "tz": "ET",
+          "venue": "Blue Note Jazz Club",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-27",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Blue Note Jazz Club",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-27",
+          "time": "10:30 PM",
+          "tz": "ET",
+          "venue": "Blue Note Jazz Club",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-28",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Blue Note Jazz Club",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-28",
+          "time": "10:30 PM",
+          "tz": "ET",
+          "venue": "Blue Note Jazz Club",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.bluenotejazz.com/nyc/",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-05-06",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Stern Auditorium at Carnegie Hall",
+          "city": "New York",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.carnegiehall.org/Calendar/2027/05/06/esperanza-spalding-0800PM",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "H.E.R.",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Willow",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-03-12",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "GroundUP Music Festival",
+          "city": "Miami Beach",
+          "region": "FL",
+          "country": "USA",
+          "url": "https://www.jambase.com/festival/groundup-music-festival-2027",
+          "title": "GroundUP Music Festival",
+          "note": "Festival",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Sabrina Claudio",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Cynthia Erivo",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Robert Glasper",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2026-12-17",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Yoshi's",
+          "city": "Oakland",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261217-2",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Yoshi's",
+          "city": "Oakland",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261217",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Yoshi's",
+          "city": "Oakland",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261218",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2026-12-18",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Yoshi's",
+          "city": "Oakland",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261218-2",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Yoshi's",
+          "city": "Oakland",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261219-2",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Yoshi's",
+          "city": "Oakland",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261219",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Yoshi's",
+          "city": "Oakland",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261220",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2026-12-20",
+          "time": "9:00 PM",
+          "tz": "PT",
+          "venue": "Yoshi's",
+          "city": "Oakland",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261220-2",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107923",
+          "added": "2026-12-17",
+          "acts": "Marsha Ambrosius"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107953",
+          "added": "2026-12-17",
+          "acts": "Marsha Ambrosius"
+        },
+        {
+          "date": "2027-01-07",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107963",
+          "added": "2026-12-17",
+          "acts": "Marsha Ambrosius"
+        },
+        {
+          "date": "2027-01-07",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107933",
+          "added": "2026-12-17",
+          "acts": "Marsha Ambrosius"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107943",
+          "added": "2026-12-17",
+          "acts": "Marsha Ambrosius"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107973",
+          "added": "2026-12-17",
+          "acts": "Marsha Ambrosius"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270109",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270109-2",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270110",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270110-2",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "6:00 PM",
+          "tz": "ET",
+          "venue": "City Winery Atlanta",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-xtjmfs",
+          "title": "Robert Glasper ATL Takeover",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-19",
+          "time": "9:30 PM",
+          "tz": "ET",
+          "venue": "City Winery Atlanta",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-dg0hbw",
+          "title": "Robert Glasper ATL Takeover",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-20",
+          "time": "6:00 PM",
+          "tz": "ET",
+          "venue": "City Winery Atlanta",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-121f76",
+          "title": "Robert Glasper ATL Takeover",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-20",
+          "time": "9:30 PM",
+          "tz": "ET",
+          "venue": "City Winery Atlanta",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-zbiqmv",
+          "title": "Robert Glasper ATL Takeover",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-21",
+          "time": "6:00 PM",
+          "tz": "ET",
+          "venue": "City Winery Atlanta",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-ppt8v0",
+          "title": "Robert Glasper ATL Takeover",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-21",
+          "time": "9:30 PM",
+          "tz": "ET",
+          "venue": "City Winery Atlanta",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-9pxv5y",
+          "title": "Robert Glasper ATL Takeover",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-23",
+          "time": "Time to come",
+          "tz": "CT",
+          "venue": "Iron City",
+          "city": "Birmingham",
+          "region": "AL",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/robert-glasper-iron-city-20270123",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-26",
+          "time": "6:00 PM",
+          "tz": "ET",
+          "venue": "City Winery Atlanta",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-ybg2ok",
+          "title": "Robert Glasper ATL Takeover",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-26",
+          "time": "9:30 PM",
+          "tz": "ET",
+          "venue": "City Winery Atlanta",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-wx0nxy",
+          "title": "Robert Glasper ATL Takeover",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-27",
+          "time": "6:00 PM",
+          "tz": "ET",
+          "venue": "City Winery Atlanta",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-m5o8p7",
+          "title": "Robert Glasper ATL Takeover",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-27",
+          "time": "9:30 PM",
+          "tz": "ET",
+          "venue": "City Winery Atlanta",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-q109gt",
+          "title": "Robert Glasper ATL Takeover",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-28",
+          "time": "6:00 PM",
+          "tz": "ET",
+          "venue": "City Winery Atlanta",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-lvsmbh",
+          "title": "Robert Glasper ATL Takeover",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-01-28",
+          "time": "9:30 PM",
+          "tz": "ET",
+          "venue": "City Winery Atlanta",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-u5xugf",
+          "title": "Robert Glasper ATL Takeover",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-02-18",
+          "time": "6:00 PM",
+          "tz": "CT",
+          "venue": "City Winery Chicago",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-yrm884",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-02-18",
+          "time": "9:30 PM",
+          "tz": "CT",
+          "venue": "City Winery Chicago",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-oorq49",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-02-19",
+          "time": "6:00 PM",
+          "tz": "CT",
+          "venue": "City Winery Chicago",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-kj84s6",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-02-19",
+          "time": "9:30 PM",
+          "tz": "CT",
+          "venue": "City Winery Chicago",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-ulpdeb",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-02-20",
+          "time": "6:00 PM",
+          "tz": "CT",
+          "venue": "City Winery Chicago",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-j0j7j3",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-02-20",
+          "time": "9:30 PM",
+          "tz": "CT",
+          "venue": "City Winery Chicago",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-0bias5",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-02-21",
+          "time": "5:00 PM",
+          "tz": "CT",
+          "venue": "City Winery Chicago",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-6yhklp",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-02-21",
+          "time": "8:30 PM",
+          "tz": "CT",
+          "venue": "City Winery Chicago",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://tickets.citywinery.com/event/robert-glasper-ldekcv",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-04-04",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "Various venues",
+          "city": "Knoxville",
+          "region": "TN",
+          "country": "USA",
+          "url": "https://www.jambase.com/festival/big-ears-2027",
+          "title": "Big Ears Festival",
+          "note": "Festival",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-04-22",
+          "time": "Time to come",
+          "tz": "CT",
+          "venue": "Fair Grounds Race Course",
+          "city": "New Orleans",
+          "region": "LA",
+          "country": "USA",
+          "url": "https://www.jambase.com/festival/new-orleans-jazz-heritage-festival-2027",
+          "title": "New Orleans Jazz & Heritage Festival",
+          "note": "Festival",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2027-06-05",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "Merriweather Post Pavilion",
+          "city": "Columbia",
+          "region": "MD",
+          "country": "USA",
+          "url": "https://www.jambase.com/festival/a-fest-called-soul-2027",
+          "title": "A Fest Called Soul",
+          "note": "Festival",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Madison McFerrin",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Alex Isley",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-06-05",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "Merriweather Post Pavilion",
+          "city": "Columbia",
+          "region": "MD",
+          "country": "USA",
+          "url": "https://www.jambase.com/festival/a-fest-called-soul-2027",
+          "title": "A Fest Called Soul",
+          "note": "Festival",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Lianne La Havas",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Coco Jones",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Ella Mai",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Arkose",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2026-12-18",
+          "time": "6:00 PM",
+          "tz": "CT",
+          "venue": "Schubas Tavern",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://www.arkosemusic.com/shows-1/schubas-tavern-in-chicago",
+          "added": "2026-12-17"
+        },
+        {
+          "date": "2026-12-19",
+          "time": "7:00 PM",
+          "tz": "ET",
+          "venue": "Soul on Ice",
+          "city": "Detroit",
+          "region": "MI",
+          "country": "USA",
+          "url": "https://www.arkosemusic.com/shows-1/soul-on-ice-in-detroit",
+          "added": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "name": "Zara Larsson",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-04-09",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Empire Polo Club",
+          "city": "Indio",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/festival/coachella-2027",
+          "title": "Coachella",
+          "note": "Festival, weekend 1",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-16",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Empire Polo Club",
+          "city": "Indio",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/festival/coachella-2027",
+          "title": "Coachella",
+          "note": "Festival, weekend 2",
+          "added": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Charli XCX",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "LISA",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Joée",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Elissa",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Tyla",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Jae Stephens",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "ADÉLA",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-04-10",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Empire Polo Club",
+          "city": "Indio",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/festival/coachella-2027",
+          "title": "Coachella",
+          "note": "Festival, weekend 1",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-13",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "The Warfield",
+          "city": "San Francisco",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/adela-the-warfield-20270413",
+          "title": "PRIMA Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-14",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "The Warfield",
+          "city": "San Francisco",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/adela-the-warfield-20270414",
+          "title": "PRIMA Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-17",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Empire Polo Club",
+          "city": "Indio",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/festival/coachella-2027",
+          "title": "Coachella",
+          "note": "Festival, weekend 2",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-20",
+          "time": "Time to come",
+          "tz": "CT",
+          "venue": "Radius",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/adela-radius-20270420",
+          "title": "PRIMA Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-23",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "Brooklyn Paramount",
+          "city": "Brooklyn",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/adela-brooklyn-paramount-20270423",
+          "title": "PRIMA Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-24",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "Brooklyn Paramount",
+          "city": "Brooklyn",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/adela-brooklyn-paramount-20270424",
+          "title": "PRIMA Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-27",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "The Anthem",
+          "city": "Washington",
+          "region": "DC",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/adela-the-anthem-20270427",
+          "title": "PRIMA Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-29",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "HISTORY",
+          "city": "Toronto",
+          "region": "ON",
+          "country": "Canada",
+          "url": "https://www.jambase.com/show/adela-history-20270429",
+          "title": "PRIMA Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-30",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "HISTORY",
+          "city": "Toronto",
+          "region": "ON",
+          "country": "Canada",
+          "url": "https://www.jambase.com/show/adela-history-20270430",
+          "title": "PRIMA Tour",
+          "added": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Tinashe",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-04-14",
+          "time": "8:00 PM",
+          "tz": "CT",
+          "venue": "The Bomb Factory",
+          "city": "Dallas",
+          "region": "TX",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1664581/tinashe-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-15",
+          "time": "Time to come",
+          "tz": "CT",
+          "venue": "Moody Amphitheater",
+          "city": "Austin",
+          "region": "TX",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/tinashe-austin-texas-04-15-2027/event/3A006554C259E3B8",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-16",
+          "time": "Time to come",
+          "tz": "CT",
+          "venue": "Bayou Music Center",
+          "city": "Houston",
+          "region": "TX",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-houston-texas-04-16-2027/event/3A00654F437EDEBA",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-18",
+          "time": "8:00 PM",
+          "tz": "CT",
+          "venue": "The Midland Theatre",
+          "city": "Kansas City",
+          "region": "MO",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1664468/tinashe-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-20",
+          "time": "8:00 PM",
+          "tz": "CT",
+          "venue": "Marathon Music Works",
+          "city": "Nashville",
+          "region": "TN",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1664417/tinashe-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-22",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "The Eastern",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1662615/tinashe-the-show-must-go-on-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-23",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "The Eastern",
+          "city": "Atlanta",
+          "region": "GA",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1664578/tinashe-the-show-must-go-on-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-24",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "The Fillmore Charlotte",
+          "city": "Charlotte",
+          "region": "NC",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-charlotte-north-carolina-04-24-2027/event/2D00654FE309C1E0",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-26",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "The Anthem",
+          "city": "Washington",
+          "region": "DC",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-washington-district-of-columbia-04-26-2027/event/15006550E9EFF41B",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-27",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Franklin Music Hall",
+          "city": "Philadelphia",
+          "region": "PA",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1662896/tinashe-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-04-28",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Roadrunner",
+          "city": "Boston",
+          "region": "MA",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1664419/tinashe-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-05-01",
+          "time": "7:00 PM",
+          "tz": "ET",
+          "venue": "Stage AE",
+          "city": "Pittsburgh",
+          "region": "PA",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1664432/tinashe-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-05-05",
+          "time": "8:00 PM",
+          "tz": "MT",
+          "venue": "Mission Ballroom",
+          "city": "Denver",
+          "region": "CO",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1661443/tinashe-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-05-06",
+          "time": "Time to come",
+          "tz": "MT",
+          "venue": "The Union Event Center",
+          "city": "Salt Lake City",
+          "region": "UT",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-salt-lake-city-utah-05-06-2027/event/1E0065507F49345B",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-05-08",
+          "time": "8:00 PM",
+          "tz": "PT",
+          "venue": "Stumptown Music Hall",
+          "city": "Portland",
+          "region": "OR",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1731022/tinashe-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-05-10",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Freedom Mobile Arch",
+          "city": "Vancouver",
+          "region": "BC",
+          "country": "Canada",
+          "url": "https://ticketleader.ca/events/detail/tinashe",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19",
+          "note": "Venue upgraded"
+        },
+        {
+          "date": "2027-05-11",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Paramount Theatre",
+          "city": "Seattle",
+          "region": "WA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-seattle-washington-05-11-2027/event/0F006550CF20AF97",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-05-13",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Fox Theater",
+          "city": "Oakland",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-oakland-california-05-13-2027/event/1C00654FE76985A1",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-05-14",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Fox Theater",
+          "city": "Oakland",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-oakland-california-05-14-2027/event/1C00654FEC4F94CF",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-05-15",
+          "time": "8:00 PM",
+          "tz": "PT",
+          "venue": "Shrine Auditorium & Expo Hall",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1664424/tinashe-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-05-16",
+          "time": "8:00 PM",
+          "tz": "PT",
+          "venue": "Shrine Auditorium & Expo Hall",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1666247/tinashe-2nd-night-added-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        },
+        {
+          "date": "2027-05-18",
+          "time": "8:00 PM",
+          "tz": "PT",
+          "venue": "Shrine Auditorium & Expo Hall",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1674932/tinashe-3rd-night-added-tickets",
+          "title": "The Show Must Go On Tour",
+          "added": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Marsha Ambrosius",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-01-06",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107923",
+          "title": "Robert Glasper with Marsha Ambrosius",
+          "acts": "Robert Glasper",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-01-06",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107953",
+          "title": "Robert Glasper with Marsha Ambrosius",
+          "acts": "Robert Glasper",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-01-07",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107963",
+          "title": "Robert Glasper with Marsha Ambrosius",
+          "acts": "Robert Glasper",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-01-07",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107933",
+          "title": "Robert Glasper with Marsha Ambrosius",
+          "acts": "Robert Glasper",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "7:00 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107943",
+          "title": "Robert Glasper with Marsha Ambrosius",
+          "acts": "Robert Glasper",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "9:30 PM",
+          "tz": "PT",
+          "venue": "Blue Note Los Angeles",
+          "city": "Los Angeles",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107973",
+          "title": "Robert Glasper with Marsha Ambrosius",
+          "acts": "Robert Glasper",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-07-16",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "The Aretha Franklin Amphitheater",
+          "city": "Detroit",
+          "region": "MI",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/marsha-ambrosius-the-aretha-franklin-amphitheater-20270716",
+          "acts": "Musiq Soulchild",
+          "added": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Rochelle Jordan",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "The Hibernia",
+          "city": "San Francisco",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.jambase.com/show/joe-kay-the-hibernia-20261231",
+          "title": "New Year's Eve",
+          "acts": "Joe Kay, Sango, Leon Thomas and more",
+          "added": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "name": "Jill Scott",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Teedra Moses",
+      "read": "2026-12-23",
+      "shows": []
+    },
+    {
+      "name": "Freestyle shows",
+      "kind": "genre",
+      "read": "2026-12-23",
+      "shows": [
+        {
+          "date": "2027-01-30",
+          "time": "8:00 PM",
+          "tz": "PT",
+          "venue": "Oxnard Performing Arts Center",
+          "city": "Oxnard",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1480611/lisa-lisa-trinere-tickets",
+          "title": "Lisa Lisa with Trinere",
+          "acts": "Lisa Lisa, Trinere",
+          "status": "Postponed",
+          "note": "New date to come"
+        },
+        {
+          "date": "2027-02-06",
+          "time": "7:00 PM",
+          "tz": "ET",
+          "venue": "State Theatre New Jersey",
+          "city": "New Brunswick",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.stnj.org/events/detail/freestyle-flashback-concert-2027",
+          "title": "Freestyle Flashback Concert 2027",
+          "acts": "TKA, George LaMond, Judy Torres, Cynthia, Lisette Melendez, Rockell, Soave, Tony Moran, Sammy Zone"
+        },
+        {
+          "date": "2027-02-12",
+          "time": "8:00 PM",
+          "tz": "CT",
+          "venue": "Warehouse Live Midtown",
+          "city": "Houston",
+          "region": "TX",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVPa",
+          "title": "The Cover Girls",
+          "note": "18 and over"
+        },
+        {
+          "date": "2027-02-12",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Adventist Health Arena",
+          "city": "Stockton",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/forever-tour-stockton-california-02-12-2027/event/1C0065629FC67D49",
+          "added": "2026-12-23",
+          "status": "",
+          "note": "",
+          "acts": "Lisa Lisa and more",
+          "title": "Forever Tour"
+        },
+        {
+          "date": "2027-02-13",
+          "time": "8:00 PM",
+          "tz": "CT",
+          "venue": "Distro Music Hall",
+          "city": "Berwyn",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://www.eventbrite.com/e/freestyle-takeover-valentines-edition-concert-dance-party-tickets-2005063257177",
+          "title": "Freestyle TakeOver Valentine's Edition",
+          "acts": "April, Rochelle, Troy Guy with Lucy Love, Jasmin, Jesse B, Jen La Faire"
+        },
+        {
+          "date": "2027-02-13",
+          "time": "9:00 PM",
+          "tz": "CT",
+          "venue": "V-Live Music & Entertainment",
+          "city": "Chicago",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://www.eventbrite.com/e/freestyle-fever-george-lamond-cynthia-live-in-concert-tickets-2005491323535",
+          "title": "Freestyle Fever",
+          "acts": "George Lamond, Cynthia"
+        },
+        {
+          "date": "2027-02-13",
+          "time": "Time to come",
+          "tz": "PT",
+          "venue": "Long Beach Arena",
+          "city": "Long Beach",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/lost-in-emotion-long-beach-california-02-13-2027/event/0B006583D8FA4CF7",
+          "added": "2026-12-23",
+          "status": "",
+          "note": "",
+          "acts": "Lisa Lisa and more",
+          "title": "Lost in Emotion"
+        },
+        {
+          "date": "2027-02-27",
+          "time": "9:00 PM",
+          "tz": "ET",
+          "venue": "Starland Ballroom",
+          "city": "Sayreville",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.axs.com/events/1489861/freestyle-explosion-tickets",
+          "title": "Freestyle Explosion",
+          "acts": "TKA/K7, Judy Torres, 69 Boyz, Rockell, Alisha, Sylver Logan Sharpe, Shyra Sanchez, DJ Solo, host Vic Latino",
+          "added": "2026-12-17",
+          "status": "",
+          "note": ""
+        },
+        {
+          "date": "2027-03-06",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "YouTube Theater",
+          "city": "Inglewood",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
+          "title": "Freestyle Explosion",
+          "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
+        },
+        {
+          "date": "2027-03-06",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "St. George Theatre",
+          "city": "Staten Island",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/freestyle-forever-2027-staten-island-new-york-03-06-2027/event/0000653DB305B50D",
+          "title": "Freestyle Forever 2027",
+          "acts": "TKA/K7, Coro, Lisette Melendez, C-Bank, Soave, Tony Moran, Pretty Poison, Fascination"
+        },
+        {
+          "date": "2027-03-07",
+          "time": "1:00 PM",
+          "tz": "CT",
+          "venue": "Joe's Live Rosemont",
+          "city": "Rosemont",
+          "region": "IL",
+          "country": "USA",
+          "url": "https://www.ticketweb.com/event/club-romo-presents-stevie-b-joes-live-rosemont-tickets/15067163",
+          "title": "Club Romo Presents Stevie B",
+          "acts": "Stevie B, Jocelyn Enriquez, Dino Latino, Diddle D"
+        },
+        {
+          "date": "2027-03-20",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Lehman Center for the Performing Arts",
+          "city": "Bronx",
+          "region": "NY",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/forever-freestyle-19-bronx-new-york-03-20-2027/event/300064FBCECD53C6",
+          "title": "Forever Freestyle 19",
+          "acts": "Lineup to come"
+        },
+        {
+          "date": "2027-05-01",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Hard Rock Live at Etess Arena",
+          "city": "Atlantic City",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
+          "title": "Beyond the Beat Live",
+          "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
+        },
+        {
+          "date": "2027-05-21",
+          "time": "9:00 PM",
+          "tz": "ET",
+          "venue": "MTELUS",
+          "city": "Montréal",
+          "region": "QC",
+          "country": "Canada",
+          "url": "https://www.ticketmaster.ca/beyond-the-beat-montreal-montreal-quebec-05-21-2027/event/31006590948B4983",
+          "title": "Beyond The Beat Montreal",
+          "acts": "Stevie B, CeCe Peniston, Robin S., No Mercy, EMJAY",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-05-22",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "The Wellmont Theater",
+          "city": "Montclair",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/11th-annual-freestyle-jersey-jam-montclair-new-jersey-05-22-2027/event/020065843709D853",
+          "title": "11th Annual Freestyle Jersey Jam",
+          "acts": "Lisa Lisa, George Lamond, Judy Torres, Betty D of Sweet Sensation, C Bank, Soave, Alisha",
+          "added": "2026-12-23"
+        },
+        {
+          "date": "2027-11-13",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Hard Rock Live at Etess Arena",
+          "city": "Atlantic City",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/freestyle-free-for-all-atlantic-city-new-jersey-11-13-2027/event/020065738445411B",
+          "title": "Freestyle Free For All"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "name": "Shakira",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Chaka Khan",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-04-23",
-     "time": "8:00 PM",
-     "tz": "CT",
-     "venue": "United Heritage Hall",
-     "city": "Austin",
-     "region": "TX",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7E3b"
-    }
-   ]
-  },
-  {
-   "name": "Moonchild",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-06-06",
-     "time": "Time to come",
-     "tz": "",
-     "venue": "Merriweather Post Pavilion",
-     "city": "Columbia",
-     "region": "MD",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/1500657EF31CA78D",
-     "note": "A Fest Called Soul festival"
-    }
-   ]
-  },
-  {
-   "name": "Jazmine Sullivan",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Tate McRae",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Ariana Grande",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "BLACKPINK",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Mariah Carey",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Janelle Monáe",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Jhené Aiko",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-03-10",
-     "time": "7:30 PM",
-     "tz": "CT",
-     "venue": "Enterprise Center",
-     "city": "St. Louis",
-     "region": "MO",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0600656BBBB5AAC8"
-    },
-    {
-     "date": "2027-03-12",
-     "time": "7:30 PM",
-     "tz": "CT",
-     "venue": "Target Center",
-     "city": "Minneapolis",
-     "region": "MN",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0600656DD5BD1DD5"
-    },
-    {
-     "date": "2027-03-13",
-     "time": "7:30 PM",
-     "tz": "CT",
-     "venue": "Fiserv Forum",
-     "city": "Milwaukee",
-     "region": "WI",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0700656DBEF9957E"
-    },
-    {
-     "date": "2027-03-15",
-     "time": "7:30 PM",
-     "tz": "CT",
-     "venue": "T-Mobile Center",
-     "city": "Kansas City",
-     "region": "MO",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0600656DFBDB8956"
-    },
-    {
-     "date": "2027-03-18",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "Nationwide Arena",
-     "city": "Columbus",
-     "region": "OH",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0500656DFDACA67C"
-    },
-    {
-     "date": "2027-03-19",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "KeyBank Center",
-     "city": "Buffalo",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0000656DCF3A294D"
-    },
-    {
-     "date": "2027-03-21",
-     "time": "7:30 PM",
-     "tz": "CT",
-     "venue": "United Center",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0400656DD5DD929E"
-    },
-    {
-     "date": "2027-03-22",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "Little Caesars Arena",
-     "city": "Detroit",
-     "region": "MI",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0800656CA6D744CF"
-    },
-    {
-     "date": "2027-03-24",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "Scotiabank Arena",
-     "city": "Toronto",
-     "region": "ON",
-     "country": "Canada",
-     "url": "https://www.ticketmaster.ca/jhene-aiko-presents-ark-to-agartha-toronto-ontario-03-24-2027/event/1000656B90865C8C"
-    },
-    {
-     "date": "2027-03-26",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "Barclays Center",
-     "city": "Brooklyn",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/3000656C9A4649CA"
-    },
-    {
-     "date": "2027-03-27",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "TD Garden",
-     "city": "Boston",
-     "region": "MA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0100656BA4E99F63"
-    },
-    {
-     "date": "2027-03-29",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "PPG Paints Arena",
-     "city": "Pittsburgh",
-     "region": "PA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/1600656D9C3E7346"
-    },
-    {
-     "date": "2027-04-01",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "Capital One Arena",
-     "city": "Washington",
-     "region": "DC",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/1500656A1E19AB74"
-    },
-    {
-     "date": "2027-04-02",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "Prudential Center",
-     "city": "Newark",
-     "region": "NJ",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0200656CE61A4D98"
-    },
-    {
-     "date": "2027-04-03",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "Xfinity Mobile Arena",
-     "city": "Philadelphia",
-     "region": "PA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/3000656DCE0894DC"
-    },
-    {
-     "date": "2027-04-05",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "Colonial Life Arena",
-     "city": "Columbia",
-     "region": "SC",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/2D00656C172FF90A"
-    },
-    {
-     "date": "2027-04-07",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "Spectrum Center",
-     "city": "Charlotte",
-     "region": "NC",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/2D00656EE5986580"
-    },
-    {
-     "date": "2027-04-08",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "Lenovo Center",
-     "city": "Raleigh",
-     "region": "NC",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/2D006570AA318FAB"
-    },
-    {
-     "date": "2027-04-10",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "State Farm Arena",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0E00656DB826CBCB"
-    },
-    {
-     "date": "2027-04-12",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "Kia Center",
-     "city": "Orlando",
-     "region": "FL",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/220065709D572F97"
-    },
-    {
-     "date": "2027-04-14",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "Amerant Bank Arena",
-     "city": "Sunrise",
-     "region": "FL",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4az"
-    },
-    {
-     "date": "2027-04-16",
-     "time": "7:30 PM",
-     "tz": "CT",
-     "venue": "FedExForum",
-     "city": "Memphis",
-     "region": "TN",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/1B00656CB3E4DDAD"
-    },
-    {
-     "date": "2027-04-17",
-     "time": "7:30 PM",
-     "tz": "CT",
-     "venue": "Smoothie King Center",
-     "city": "New Orleans",
-     "region": "LA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/1B00656D84D36E46"
-    },
-    {
-     "date": "2027-04-20",
-     "time": "7:30 PM",
-     "tz": "CT",
-     "venue": "Ariat Arena",
-     "city": "Fort Worth",
-     "region": "TX",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0C00656D6D9D20EE"
-    },
-    {
-     "date": "2027-04-22",
-     "time": "7:30 PM",
-     "tz": "CT",
-     "venue": "Moody Center",
-     "city": "Austin",
-     "region": "TX",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/3A00656D1B7EC8F7"
-    },
-    {
-     "date": "2027-04-24",
-     "time": "7:30 PM",
-     "tz": "CT",
-     "venue": "Toyota Center",
-     "city": "Houston",
-     "region": "TX",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA4ay"
-    },
-    {
-     "date": "2027-04-27",
-     "time": "7:30 PM",
-     "tz": "MT",
-     "venue": "Ball Arena",
-     "city": "Denver",
-     "region": "CO",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/1E00656D974A426D"
-    },
-    {
-     "date": "2027-04-29",
-     "time": "7:30 PM",
-     "tz": "MT",
-     "venue": "Mortgage Matchup Center",
-     "city": "Phoenix",
-     "region": "AZ",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/1900656DD81E9E06"
-    },
-    {
-     "date": "2027-04-30",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "T-Mobile Arena",
-     "city": "Las Vegas",
-     "region": "NV",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA41Z"
-    },
-    {
-     "date": "2027-05-01",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Honda Center",
-     "city": "Anaheim",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0900656CC740F0BE"
-    },
-    {
-     "date": "2027-05-07",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Chase Center",
-     "city": "San Francisco",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/1C00656AF77737C3"
-    },
-    {
-     "date": "2027-05-09",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Golden 1 Center",
-     "city": "Sacramento",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/1C00656CC5E41325"
-    },
-    {
-     "date": "2027-05-12",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Moda Center",
-     "city": "Portland",
-     "region": "OR",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0F00656BCACEBED4"
-    },
-    {
-     "date": "2027-05-13",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Climate Pledge Arena",
-     "city": "Seattle",
-     "region": "WA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/0F00656DC4109AB2"
-    },
-    {
-     "date": "2027-05-15",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Rogers Arena",
-     "city": "Vancouver",
-     "region": "BC",
-     "country": "Canada",
-     "url": "https://www.ticketmaster.ca/jhene-aiko-presents-ark-to-agartha-vancouver-british-columbia-05-15-2027/event/1100656C9DCE5B44"
-    },
-    {
-     "date": "2027-05-19",
-     "time": "7:30 PM",
-     "tz": "MT",
-     "venue": "Maverik Center",
-     "city": "West Valley City",
-     "region": "UT",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/1E00656CD21F7D9D"
-    },
-    {
-     "date": "2027-05-21",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Crypto.com Arena",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/2C00656DB3C11474"
-    },
-    {
-     "date": "2027-05-22",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Crypto.com Arena",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/2C006570ECFD1353"
-    }
-   ]
-  },
-  {
-   "name": "Bryan Adams",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-05-19",
-     "time": "Time to come",
-     "tz": "AT",
-     "venue": "Centre Jean-Daigle",
-     "city": "Edmundston",
-     "region": "NB",
-     "country": "Canada",
-     "url": "https://artsedmundston.ticketacces.net/fr/organisation/representations/index.cfm?EvenementID=30493"
-    },
-    {
-     "date": "2027-05-22",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "OLG Stage at Fallsview Casino",
-     "city": "Niagara Falls",
-     "region": "ON",
-     "country": "Canada",
-     "url": "https://www.ticketmaster.ca/event/1000656487AB61F5"
-    }
-   ]
-  },
-  {
-   "name": "Michael Bublé",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Taylor Dayne",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2026-12-29",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Harrah's Showroom at Harrah's Las Vegas",
-     "city": "Las Vegas",
-     "region": "NV",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/tell-it-to-my-heart-the-las-vegas-nevada-12-29-2026/event/390064F7A30A3735"
-    },
-    {
-     "date": "2026-12-30",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Harrah's Showroom at Harrah's Las Vegas",
-     "city": "Las Vegas",
-     "region": "NV",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/tell-it-to-my-heart-the-las-vegas-nevada-12-30-2026/event/390064F7A310382B"
-    },
-    {
-     "date": "2026-12-31",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Harrah's Showroom at Harrah's Las Vegas",
-     "city": "Las Vegas",
-     "region": "NV",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/tell-it-to-my-heart-the-las-vegas-nevada-12-31-2026/event/390064F7A3153889"
-    },
-    {
-     "date": "2027-01-02",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Harrah's Showroom at Harrah's Las Vegas",
-     "city": "Las Vegas",
-     "region": "NV",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/tell-it-to-my-heart-the-las-vegas-nevada-01-02-2027/event/390064F7A3F4399D"
-    },
-    {
-     "date": "2027-02-12",
-     "time": "Time to come",
-     "tz": "CT",
-     "venue": "Margaritaville Resort Casino",
-     "city": "Bossier City",
-     "region": "LA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/taylor-dayne-bossier-city-louisiana-02-12-2027/event/1B006539A384D580"
-    }
-   ]
-  },
-  {
-   "name": "Cynthia",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-02-06",
-     "time": "7:00 PM",
-     "tz": "ET",
-     "venue": "State Theatre New Jersey",
-     "city": "New Brunswick",
-     "region": "NJ",
-     "country": "USA",
-     "url": "https://www.stnj.org/events/detail/freestyle-flashback-concert-2027",
-     "title": "Freestyle Flashback Concert 2027",
-     "acts": "TKA, George LaMond, Judy Torres, Cynthia, Lisette Melendez, Rockell, Soave, Tony Moran, Sammy Zone"
-    },
-    {
-     "date": "2027-02-13",
-     "time": "9:00 PM",
-     "tz": "CT",
-     "venue": "V-Live Music & Entertainment",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://www.eventbrite.com/e/freestyle-fever-george-lamond-cynthia-live-in-concert-tickets-2005491323535",
-     "title": "Freestyle Fever",
-     "acts": "George Lamond, Cynthia"
-    }
-   ]
-  },
-  {
-   "name": "Stevie B",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-03-06",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "YouTube Theater",
-     "city": "Inglewood",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
-     "title": "Freestyle Explosion",
-     "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
-    },
-    {
-     "date": "2027-03-07",
-     "time": "1:00 PM",
-     "tz": "CT",
-     "venue": "Joe's Live Rosemont",
-     "city": "Rosemont",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/club-romo-presents-stevie-b-joes-live-rosemont-tickets/15067163",
-     "title": "Club Romo Presents Stevie B",
-     "acts": "Stevie B, Jocelyn Enriquez, Dino Latino, Diddle D"
-    },
-    {
-     "date": "2027-05-01",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Hard Rock Live at Etess Arena",
-     "city": "Atlantic City",
-     "region": "NJ",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
-     "title": "Beyond the Beat Live",
-     "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
-    },
-    {
-     "date": "2027-05-21",
-     "time": "9:00 PM",
-     "tz": "ET",
-     "venue": "MTELUS",
-     "city": "Montréal",
-     "region": "QC",
-     "country": "Canada",
-     "url": "https://www.ticketmaster.ca/beyond-the-beat-montreal-montreal-quebec-05-21-2027/event/31006590948B4983",
-     "title": "Beyond The Beat Montreal",
-     "acts": "Stevie B, CeCe Peniston, Robin S., No Mercy, EMJAY",
-     "added": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "name": "Exposé",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-03-06",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "YouTube Theater",
-     "city": "Inglewood",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
-     "title": "Freestyle Explosion",
-     "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
-    },
-    {
-     "date": "2027-04-10",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "Sound Board at MotorCity Casino Hotel",
-     "city": "Detroit",
-     "region": "MI",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/expose-detroit-michigan-04-10-2027/event/080064D6A45659B5"
-    },
-    {
-     "date": "2027-05-01",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Hard Rock Live at Etess Arena",
-     "city": "Atlantic City",
-     "region": "NJ",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
-     "title": "Beyond the Beat Live",
-     "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more",
-     "added": "2026-12-23"
-    }
-   ]
-  },
-  {
-   "name": "Lil Suzy",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Sharyn Maceren",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Shannon",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "The Cover Girls",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-02-12",
-     "time": "8:00 PM",
-     "tz": "CT",
-     "venue": "Warehouse Live Midtown",
-     "city": "Houston",
-     "region": "TX",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVPa",
-     "title": "The Cover Girls",
-     "note": "18 and over"
-    },
-    {
-     "date": "2027-03-06",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "YouTube Theater",
-     "city": "Inglewood",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
-     "title": "Freestyle Explosion",
-     "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
-    }
-   ]
-  },
-  {
-   "name": "Lisette Melendez",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-02-06",
-     "time": "7:00 PM",
-     "tz": "ET",
-     "venue": "State Theatre New Jersey",
-     "city": "New Brunswick",
-     "region": "NJ",
-     "country": "USA",
-     "url": "https://www.stnj.org/events/detail/freestyle-flashback-concert-2027",
-     "title": "Freestyle Flashback Concert 2027",
-     "acts": "TKA, George LaMond, Judy Torres, Cynthia, Lisette Melendez, Rockell, Soave, Tony Moran, Sammy Zone"
-    },
-    {
-     "date": "2027-03-06",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "St. George Theatre",
-     "city": "Staten Island",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/freestyle-forever-2027-staten-island-new-york-03-06-2027/event/0000653DB305B50D",
-     "title": "Freestyle Forever 2027",
-     "acts": "TKA/K7, Coro, Lisette Melendez, C-Bank, Soave, Tony Moran, Pretty Poison, Fascination"
-    },
-    {
-     "date": "2027-05-01",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Hard Rock Live at Etess Arena",
-     "city": "Atlantic City",
-     "region": "NJ",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
-     "title": "Beyond the Beat Live",
-     "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
-    }
-   ]
-  },
-  {
-   "name": "Safire",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-05-01",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Hard Rock Live at Etess Arena",
-     "city": "Atlantic City",
-     "region": "NJ",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
-     "title": "Beyond the Beat Live",
-     "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
-    }
-   ]
-  },
-  {
-   "name": "Trinere",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-01-30",
-     "time": "8:00 PM",
-     "tz": "PT",
-     "venue": "Oxnard Performing Arts Center",
-     "city": "Oxnard",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1480611/lisa-lisa-trinere-tickets",
-     "title": "Lisa Lisa with Trinere",
-     "acts": "Lisa Lisa, Trinere",
-     "status": "Postponed",
-     "note": "New date to come"
-    },
-    {
-     "date": "2027-03-06",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "YouTube Theater",
-     "city": "Inglewood",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
-     "title": "Freestyle Explosion",
-     "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
-    }
-   ]
-  },
-  {
-   "name": "SZA",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-04-11",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Empire Polo Club",
-     "city": "Indio",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/festival/coachella-2027",
-     "title": "Coachella",
-     "note": "Festival, weekend 1",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-04-18",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Empire Polo Club",
-     "city": "Indio",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/festival/coachella-2027",
-     "title": "Coachella",
-     "note": "Festival, weekend 2",
-     "added": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "name": "Summer Walker",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Tweet",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-06-06",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "Merriweather Post Pavilion",
-     "city": "Columbia",
-     "region": "MD",
-     "country": "USA",
-     "url": "https://www.jambase.com/festival/a-fest-called-soul-2027",
-     "title": "A Fest Called Soul",
-     "note": "Festival",
-     "added": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "name": "Nick Hakim",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Solange",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Meshell Ndegeocello",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-01-21",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "Variety Playhouse",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-variety-playhouse-20270121",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-24",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "The 8X10",
-     "city": "Baltimore",
-     "region": "MD",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-the-8x10-20270124",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-03-26",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "The Freight",
-     "city": "Berkeley",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-the-freight-20270326",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-03-27",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "The Freight",
-     "city": "Berkeley",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-the-freight-20270327",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-04-01",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270401",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-04-01",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270401-2",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-04-02",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270402",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-04-02",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270402-2",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-04-03",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270403",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-04-03",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270403-2",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-04-04",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270404",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-04-04",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-blue-note-los-angeles-20270404-2",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-04-05",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Belly Up Solana Beach",
-     "city": "Solana Beach",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/meshell-ndegeocello-belly-up-solana-beach-20270405",
-     "added": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "name": "James Tillman",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Sampha",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Rimon",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Sade",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Esperanza Spalding",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2026-12-18",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "Zankel Hall at Carnegie Hall",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.carnegiehall.org/Calendar",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-23",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Blue Note Jazz Club",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.bluenotejazz.com/nyc/",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-23",
-     "time": "10:30 PM",
-     "tz": "ET",
-     "venue": "Blue Note Jazz Club",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.bluenotejazz.com/nyc/",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-24",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Blue Note Jazz Club",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.bluenotejazz.com/nyc/",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-24",
-     "time": "10:30 PM",
-     "tz": "ET",
-     "venue": "Blue Note Jazz Club",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.bluenotejazz.com/nyc/",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-25",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Blue Note Jazz Club",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.bluenotejazz.com/nyc/",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-25",
-     "time": "10:30 PM",
-     "tz": "ET",
-     "venue": "Blue Note Jazz Club",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.bluenotejazz.com/nyc/",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-26",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Blue Note Jazz Club",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.bluenotejazz.com/nyc/",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-26",
-     "time": "10:30 PM",
-     "tz": "ET",
-     "venue": "Blue Note Jazz Club",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.bluenotejazz.com/nyc/",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-27",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Blue Note Jazz Club",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.bluenotejazz.com/nyc/",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-27",
-     "time": "10:30 PM",
-     "tz": "ET",
-     "venue": "Blue Note Jazz Club",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.bluenotejazz.com/nyc/",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-28",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Blue Note Jazz Club",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.bluenotejazz.com/nyc/",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-28",
-     "time": "10:30 PM",
-     "tz": "ET",
-     "venue": "Blue Note Jazz Club",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.bluenotejazz.com/nyc/",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-05-06",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Stern Auditorium at Carnegie Hall",
-     "city": "New York",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.carnegiehall.org/Calendar/2027/05/06/esperanza-spalding-0800PM",
-     "added": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "name": "H.E.R.",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Willow",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-03-12",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "GroundUP Music Festival",
-     "city": "Miami Beach",
-     "region": "FL",
-     "country": "USA",
-     "url": "https://www.jambase.com/festival/groundup-music-festival-2027",
-     "title": "GroundUP Music Festival",
-     "note": "Festival",
-     "added": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "name": "Sabrina Claudio",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Cynthia Erivo",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Robert Glasper",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2026-12-17",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Yoshi's",
-     "city": "Oakland",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261217-2",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2026-12-17",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Yoshi's",
-     "city": "Oakland",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261217",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2026-12-18",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Yoshi's",
-     "city": "Oakland",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261218",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2026-12-18",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Yoshi's",
-     "city": "Oakland",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261218-2",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "Yoshi's",
-     "city": "Oakland",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261219-2",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Yoshi's",
-     "city": "Oakland",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261219",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2026-12-20",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Yoshi's",
-     "city": "Oakland",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261220",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2026-12-20",
-     "time": "9:00 PM",
-     "tz": "PT",
-     "venue": "Yoshi's",
-     "city": "Oakland",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-yoshis-20261220-2",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-06",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107923",
-     "added": "2026-12-17",
-     "acts": "Marsha Ambrosius"
-    },
-    {
-     "date": "2027-01-06",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107953",
-     "added": "2026-12-17",
-     "acts": "Marsha Ambrosius"
-    },
-    {
-     "date": "2027-01-07",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107963",
-     "added": "2026-12-17",
-     "acts": "Marsha Ambrosius"
-    },
-    {
-     "date": "2027-01-07",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107933",
-     "added": "2026-12-17",
-     "acts": "Marsha Ambrosius"
-    },
-    {
-     "date": "2027-01-08",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107943",
-     "added": "2026-12-17",
-     "acts": "Marsha Ambrosius"
-    },
-    {
-     "date": "2027-01-08",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107973",
-     "added": "2026-12-17",
-     "acts": "Marsha Ambrosius"
-    },
-    {
-     "date": "2027-01-09",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270109",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-09",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270109-2",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-10",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270110",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-10",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270110-2",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-19",
-     "time": "6:00 PM",
-     "tz": "ET",
-     "venue": "City Winery Atlanta",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-xtjmfs",
-     "title": "Robert Glasper ATL Takeover",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-19",
-     "time": "9:30 PM",
-     "tz": "ET",
-     "venue": "City Winery Atlanta",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-dg0hbw",
-     "title": "Robert Glasper ATL Takeover",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-20",
-     "time": "6:00 PM",
-     "tz": "ET",
-     "venue": "City Winery Atlanta",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-121f76",
-     "title": "Robert Glasper ATL Takeover",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-20",
-     "time": "9:30 PM",
-     "tz": "ET",
-     "venue": "City Winery Atlanta",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-zbiqmv",
-     "title": "Robert Glasper ATL Takeover",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-21",
-     "time": "6:00 PM",
-     "tz": "ET",
-     "venue": "City Winery Atlanta",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-ppt8v0",
-     "title": "Robert Glasper ATL Takeover",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-21",
-     "time": "9:30 PM",
-     "tz": "ET",
-     "venue": "City Winery Atlanta",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-9pxv5y",
-     "title": "Robert Glasper ATL Takeover",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-23",
-     "time": "Time to come",
-     "tz": "CT",
-     "venue": "Iron City",
-     "city": "Birmingham",
-     "region": "AL",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-iron-city-20270123",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-26",
-     "time": "6:00 PM",
-     "tz": "ET",
-     "venue": "City Winery Atlanta",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-ybg2ok",
-     "title": "Robert Glasper ATL Takeover",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-26",
-     "time": "9:30 PM",
-     "tz": "ET",
-     "venue": "City Winery Atlanta",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-wx0nxy",
-     "title": "Robert Glasper ATL Takeover",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-27",
-     "time": "6:00 PM",
-     "tz": "ET",
-     "venue": "City Winery Atlanta",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-m5o8p7",
-     "title": "Robert Glasper ATL Takeover",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-27",
-     "time": "9:30 PM",
-     "tz": "ET",
-     "venue": "City Winery Atlanta",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-q109gt",
-     "title": "Robert Glasper ATL Takeover",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-28",
-     "time": "6:00 PM",
-     "tz": "ET",
-     "venue": "City Winery Atlanta",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-lvsmbh",
-     "title": "Robert Glasper ATL Takeover",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-01-28",
-     "time": "9:30 PM",
-     "tz": "ET",
-     "venue": "City Winery Atlanta",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-u5xugf",
-     "title": "Robert Glasper ATL Takeover",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-02-18",
-     "time": "6:00 PM",
-     "tz": "CT",
-     "venue": "City Winery Chicago",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-yrm884",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-02-18",
-     "time": "9:30 PM",
-     "tz": "CT",
-     "venue": "City Winery Chicago",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-oorq49",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-02-19",
-     "time": "6:00 PM",
-     "tz": "CT",
-     "venue": "City Winery Chicago",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-kj84s6",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-02-19",
-     "time": "9:30 PM",
-     "tz": "CT",
-     "venue": "City Winery Chicago",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-ulpdeb",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-02-20",
-     "time": "6:00 PM",
-     "tz": "CT",
-     "venue": "City Winery Chicago",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-j0j7j3",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-02-20",
-     "time": "9:30 PM",
-     "tz": "CT",
-     "venue": "City Winery Chicago",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-0bias5",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-02-21",
-     "time": "5:00 PM",
-     "tz": "CT",
-     "venue": "City Winery Chicago",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-6yhklp",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-02-21",
-     "time": "8:30 PM",
-     "tz": "CT",
-     "venue": "City Winery Chicago",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://tickets.citywinery.com/event/robert-glasper-ldekcv",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-04-04",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "Various venues",
-     "city": "Knoxville",
-     "region": "TN",
-     "country": "USA",
-     "url": "https://www.jambase.com/festival/big-ears-2027",
-     "title": "Big Ears Festival",
-     "note": "Festival",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-04-22",
-     "time": "Time to come",
-     "tz": "CT",
-     "venue": "Fair Grounds Race Course",
-     "city": "New Orleans",
-     "region": "LA",
-     "country": "USA",
-     "url": "https://www.jambase.com/festival/new-orleans-jazz-heritage-festival-2027",
-     "title": "New Orleans Jazz & Heritage Festival",
-     "note": "Festival",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2027-06-05",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "Merriweather Post Pavilion",
-     "city": "Columbia",
-     "region": "MD",
-     "country": "USA",
-     "url": "https://www.jambase.com/festival/a-fest-called-soul-2027",
-     "title": "A Fest Called Soul",
-     "note": "Festival",
-     "added": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "name": "Madison McFerrin",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Alex Isley",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-06-05",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "Merriweather Post Pavilion",
-     "city": "Columbia",
-     "region": "MD",
-     "country": "USA",
-     "url": "https://www.jambase.com/festival/a-fest-called-soul-2027",
-     "title": "A Fest Called Soul",
-     "note": "Festival",
-     "added": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "name": "Lianne La Havas",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Coco Jones",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Ella Mai",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Arkose",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2026-12-18",
-     "time": "6:00 PM",
-     "tz": "CT",
-     "venue": "Schubas Tavern",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://www.arkosemusic.com/shows-1/schubas-tavern-in-chicago",
-     "added": "2026-12-17"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "7:00 PM",
-     "tz": "ET",
-     "venue": "Soul on Ice",
-     "city": "Detroit",
-     "region": "MI",
-     "country": "USA",
-     "url": "https://www.arkosemusic.com/shows-1/soul-on-ice-in-detroit",
-     "added": "2026-12-17"
-    }
-   ]
-  },
-  {
-   "name": "Zara Larsson",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-04-09",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Empire Polo Club",
-     "city": "Indio",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/festival/coachella-2027",
-     "title": "Coachella",
-     "note": "Festival, weekend 1",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-16",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Empire Polo Club",
-     "city": "Indio",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/festival/coachella-2027",
-     "title": "Coachella",
-     "note": "Festival, weekend 2",
-     "added": "2026-12-19"
-    }
-   ]
-  },
-  {
-   "name": "Charli XCX",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "LISA",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Joée",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Elissa",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Tyla",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Jae Stephens",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "ADÉLA",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-04-10",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Empire Polo Club",
-     "city": "Indio",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/festival/coachella-2027",
-     "title": "Coachella",
-     "note": "Festival, weekend 1",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-13",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "The Warfield",
-     "city": "San Francisco",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/adela-the-warfield-20270413",
-     "title": "PRIMA Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-14",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "The Warfield",
-     "city": "San Francisco",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/adela-the-warfield-20270414",
-     "title": "PRIMA Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-17",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Empire Polo Club",
-     "city": "Indio",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/festival/coachella-2027",
-     "title": "Coachella",
-     "note": "Festival, weekend 2",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-20",
-     "time": "Time to come",
-     "tz": "CT",
-     "venue": "Radius",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/adela-radius-20270420",
-     "title": "PRIMA Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-23",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "Brooklyn Paramount",
-     "city": "Brooklyn",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/adela-brooklyn-paramount-20270423",
-     "title": "PRIMA Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-24",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "Brooklyn Paramount",
-     "city": "Brooklyn",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/adela-brooklyn-paramount-20270424",
-     "title": "PRIMA Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-27",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "The Anthem",
-     "city": "Washington",
-     "region": "DC",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/adela-the-anthem-20270427",
-     "title": "PRIMA Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-29",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "HISTORY",
-     "city": "Toronto",
-     "region": "ON",
-     "country": "Canada",
-     "url": "https://www.jambase.com/show/adela-history-20270429",
-     "title": "PRIMA Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-30",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "HISTORY",
-     "city": "Toronto",
-     "region": "ON",
-     "country": "Canada",
-     "url": "https://www.jambase.com/show/adela-history-20270430",
-     "title": "PRIMA Tour",
-     "added": "2026-12-19"
-    }
-   ]
-  },
-  {
-   "name": "Tinashe",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-04-14",
-     "time": "8:00 PM",
-     "tz": "CT",
-     "venue": "The Bomb Factory",
-     "city": "Dallas",
-     "region": "TX",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1664581/tinashe-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-15",
-     "time": "Time to come",
-     "tz": "CT",
-     "venue": "Moody Amphitheater",
-     "city": "Austin",
-     "region": "TX",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/tinashe-austin-texas-04-15-2027/event/3A006554C259E3B8",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-16",
-     "time": "Time to come",
-     "tz": "CT",
-     "venue": "Bayou Music Center",
-     "city": "Houston",
-     "region": "TX",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-houston-texas-04-16-2027/event/3A00654F437EDEBA",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-18",
-     "time": "8:00 PM",
-     "tz": "CT",
-     "venue": "The Midland Theatre",
-     "city": "Kansas City",
-     "region": "MO",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1664468/tinashe-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-20",
-     "time": "8:00 PM",
-     "tz": "CT",
-     "venue": "Marathon Music Works",
-     "city": "Nashville",
-     "region": "TN",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1664417/tinashe-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-22",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "The Eastern",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1662615/tinashe-the-show-must-go-on-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-23",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "The Eastern",
-     "city": "Atlanta",
-     "region": "GA",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1664578/tinashe-the-show-must-go-on-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-24",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "The Fillmore Charlotte",
-     "city": "Charlotte",
-     "region": "NC",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-charlotte-north-carolina-04-24-2027/event/2D00654FE309C1E0",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-26",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "The Anthem",
-     "city": "Washington",
-     "region": "DC",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-washington-district-of-columbia-04-26-2027/event/15006550E9EFF41B",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-27",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Franklin Music Hall",
-     "city": "Philadelphia",
-     "region": "PA",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1662896/tinashe-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-04-28",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Roadrunner",
-     "city": "Boston",
-     "region": "MA",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1664419/tinashe-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-05-01",
-     "time": "7:00 PM",
-     "tz": "ET",
-     "venue": "Stage AE",
-     "city": "Pittsburgh",
-     "region": "PA",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1664432/tinashe-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-05-05",
-     "time": "8:00 PM",
-     "tz": "MT",
-     "venue": "Mission Ballroom",
-     "city": "Denver",
-     "region": "CO",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1661443/tinashe-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-05-06",
-     "time": "Time to come",
-     "tz": "MT",
-     "venue": "The Union Event Center",
-     "city": "Salt Lake City",
-     "region": "UT",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-salt-lake-city-utah-05-06-2027/event/1E0065507F49345B",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-05-08",
-     "time": "8:00 PM",
-     "tz": "PT",
-     "venue": "Stumptown Music Hall",
-     "city": "Portland",
-     "region": "OR",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1731022/tinashe-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-05-10",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Freedom Mobile Arch",
-     "city": "Vancouver",
-     "region": "BC",
-     "country": "Canada",
-     "url": "https://ticketleader.ca/events/detail/tinashe",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19",
-     "note": "Venue upgraded"
-    },
-    {
-     "date": "2027-05-11",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Paramount Theatre",
-     "city": "Seattle",
-     "region": "WA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-seattle-washington-05-11-2027/event/0F006550CF20AF97",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-05-13",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Fox Theater",
-     "city": "Oakland",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-oakland-california-05-13-2027/event/1C00654FE76985A1",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-05-14",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "Fox Theater",
-     "city": "Oakland",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/tinashe-the-show-must-go-on-oakland-california-05-14-2027/event/1C00654FEC4F94CF",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-05-15",
-     "time": "8:00 PM",
-     "tz": "PT",
-     "venue": "Shrine Auditorium & Expo Hall",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1664424/tinashe-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-05-16",
-     "time": "8:00 PM",
-     "tz": "PT",
-     "venue": "Shrine Auditorium & Expo Hall",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1666247/tinashe-2nd-night-added-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    },
-    {
-     "date": "2027-05-18",
-     "time": "8:00 PM",
-     "tz": "PT",
-     "venue": "Shrine Auditorium & Expo Hall",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1674932/tinashe-3rd-night-added-tickets",
-     "title": "The Show Must Go On Tour",
-     "added": "2026-12-19"
-    }
-   ]
-  },
-  {
-   "name": "Marsha Ambrosius",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-01-06",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107923",
-     "title": "Robert Glasper with Marsha Ambrosius",
-     "acts": "Robert Glasper",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-01-06",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107953",
-     "title": "Robert Glasper with Marsha Ambrosius",
-     "acts": "Robert Glasper",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-01-07",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107963",
-     "title": "Robert Glasper with Marsha Ambrosius",
-     "acts": "Robert Glasper",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-01-07",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107933",
-     "title": "Robert Glasper with Marsha Ambrosius",
-     "acts": "Robert Glasper",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-01-08",
-     "time": "7:00 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107943",
-     "title": "Robert Glasper with Marsha Ambrosius",
-     "acts": "Robert Glasper",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-01-08",
-     "time": "9:30 PM",
-     "tz": "PT",
-     "venue": "Blue Note Los Angeles",
-     "city": "Los Angeles",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107973",
-     "title": "Robert Glasper with Marsha Ambrosius",
-     "acts": "Robert Glasper",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-07-16",
-     "time": "Time to come",
-     "tz": "ET",
-     "venue": "The Aretha Franklin Amphitheater",
-     "city": "Detroit",
-     "region": "MI",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/marsha-ambrosius-the-aretha-franklin-amphitheater-20270716",
-     "acts": "Musiq Soulchild",
-     "added": "2026-12-19"
-    }
-   ]
-  },
-  {
-   "name": "Rochelle Jordan",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2026-12-31",
-     "time": "Time to come",
-     "tz": "PT",
-     "venue": "The Hibernia",
-     "city": "San Francisco",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.jambase.com/show/joe-kay-the-hibernia-20261231",
-     "title": "New Year's Eve",
-     "acts": "Joe Kay, Sango, Leon Thomas and more",
-     "added": "2026-12-19"
-    }
-   ]
-  },
-  {
-   "name": "Jill Scott",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Teedra Moses",
-   "read": "2026-12-23",
-   "shows": []
-  },
-  {
-   "name": "Freestyle shows",
-   "kind": "genre",
-   "read": "2026-12-23",
-   "shows": [
-    {
-     "date": "2027-01-30",
-     "time": "8:00 PM",
-     "tz": "PT",
-     "venue": "Oxnard Performing Arts Center",
-     "city": "Oxnard",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1480611/lisa-lisa-trinere-tickets",
-     "title": "Lisa Lisa with Trinere",
-     "acts": "Lisa Lisa, Trinere",
-     "status": "Postponed",
-     "note": "New date to come"
-    },
-    {
-     "date": "2027-02-06",
-     "time": "7:00 PM",
-     "tz": "ET",
-     "venue": "State Theatre New Jersey",
-     "city": "New Brunswick",
-     "region": "NJ",
-     "country": "USA",
-     "url": "https://www.stnj.org/events/detail/freestyle-flashback-concert-2027",
-     "title": "Freestyle Flashback Concert 2027",
-     "acts": "TKA, George LaMond, Judy Torres, Cynthia, Lisette Melendez, Rockell, Soave, Tony Moran, Sammy Zone"
-    },
-    {
-     "date": "2027-02-12",
-     "time": "8:00 PM",
-     "tz": "CT",
-     "venue": "Warehouse Live Midtown",
-     "city": "Houston",
-     "region": "TX",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVPa",
-     "title": "The Cover Girls",
-     "note": "18 and over"
-    },
-    {
-     "date": "2027-02-13",
-     "time": "8:00 PM",
-     "tz": "CT",
-     "venue": "Distro Music Hall",
-     "city": "Berwyn",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://www.eventbrite.com/e/freestyle-takeover-valentines-edition-concert-dance-party-tickets-2005063257177",
-     "title": "Freestyle TakeOver Valentine's Edition",
-     "acts": "April, Rochelle, Troy Guy with Lucy Love, Jasmin, Jesse B, Jen La Faire"
-    },
-    {
-     "date": "2027-02-13",
-     "time": "9:00 PM",
-     "tz": "CT",
-     "venue": "V-Live Music & Entertainment",
-     "city": "Chicago",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://www.eventbrite.com/e/freestyle-fever-george-lamond-cynthia-live-in-concert-tickets-2005491323535",
-     "title": "Freestyle Fever",
-     "acts": "George Lamond, Cynthia"
-    },
-    {
-     "date": "2027-02-27",
-     "time": "9:00 PM",
-     "tz": "ET",
-     "venue": "Starland Ballroom",
-     "city": "Sayreville",
-     "region": "NJ",
-     "country": "USA",
-     "url": "https://www.axs.com/events/1489861/freestyle-explosion-tickets",
-     "title": "Freestyle Explosion",
-     "acts": "TKA/K7, Judy Torres, 69 Boyz, Rockell, Alisha, Sylver Logan Sharpe, Shyra Sanchez, DJ Solo, host Vic Latino",
-     "added": "2026-12-17",
-     "status": "",
-     "note": ""
-    },
-    {
-     "date": "2027-03-06",
-     "time": "7:30 PM",
-     "tz": "PT",
-     "venue": "YouTube Theater",
-     "city": "Inglewood",
-     "region": "CA",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/freestyle-explosion-inglewood-california-03-06-2027/event/0A00653EBBF9FC1B",
-     "title": "Freestyle Explosion",
-     "acts": "Stevie B, Exposé, The Cover Girls, Trinere and more"
-    },
-    {
-     "date": "2027-03-06",
-     "time": "7:30 PM",
-     "tz": "ET",
-     "venue": "St. George Theatre",
-     "city": "Staten Island",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/freestyle-forever-2027-staten-island-new-york-03-06-2027/event/0000653DB305B50D",
-     "title": "Freestyle Forever 2027",
-     "acts": "TKA/K7, Coro, Lisette Melendez, C-Bank, Soave, Tony Moran, Pretty Poison, Fascination"
-    },
-    {
-     "date": "2027-03-07",
-     "time": "1:00 PM",
-     "tz": "CT",
-     "venue": "Joe's Live Rosemont",
-     "city": "Rosemont",
-     "region": "IL",
-     "country": "USA",
-     "url": "https://www.ticketweb.com/event/club-romo-presents-stevie-b-joes-live-rosemont-tickets/15067163",
-     "title": "Club Romo Presents Stevie B",
-     "acts": "Stevie B, Jocelyn Enriquez, Dino Latino, Diddle D"
-    },
-    {
-     "date": "2027-03-20",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Lehman Center for the Performing Arts",
-     "city": "Bronx",
-     "region": "NY",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/forever-freestyle-19-bronx-new-york-03-20-2027/event/300064FBCECD53C6",
-     "title": "Forever Freestyle 19",
-     "acts": "Lineup to come"
-    },
-    {
-     "date": "2027-05-01",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Hard Rock Live at Etess Arena",
-     "city": "Atlantic City",
-     "region": "NJ",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
-     "title": "Beyond the Beat Live",
-     "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
-    },
-    {
-     "date": "2027-05-21",
-     "time": "9:00 PM",
-     "tz": "ET",
-     "venue": "MTELUS",
-     "city": "Montréal",
-     "region": "QC",
-     "country": "Canada",
-     "url": "https://www.ticketmaster.ca/beyond-the-beat-montreal-montreal-quebec-05-21-2027/event/31006590948B4983",
-     "title": "Beyond The Beat Montreal",
-     "acts": "Stevie B, CeCe Peniston, Robin S., No Mercy, EMJAY",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-05-22",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "The Wellmont Theater",
-     "city": "Montclair",
-     "region": "NJ",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/11th-annual-freestyle-jersey-jam-montclair-new-jersey-05-22-2027/event/020065843709D853",
-     "title": "11th Annual Freestyle Jersey Jam",
-     "acts": "Lisa Lisa, George Lamond, Judy Torres, Betty D of Sweet Sensation, C Bank, Soave, Alisha",
-     "added": "2026-12-23"
-    },
-    {
-     "date": "2027-11-13",
-     "time": "8:00 PM",
-     "tz": "ET",
-     "venue": "Hard Rock Live at Etess Arena",
-     "city": "Atlantic City",
-     "region": "NJ",
-     "country": "USA",
-     "url": "https://www.ticketmaster.com/freestyle-free-for-all-atlantic-city-new-jersey-11-13-2027/event/020065738445411B",
-     "title": "Freestyle Free For All"
-    }
-   ]
-  }
- ]
+  ]
 }
