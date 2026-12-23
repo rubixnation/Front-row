@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "region": "Canada and USA only",
  "artists": [
   {
    "name": "Tanerélle",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Beyoncé",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Kylie Minogue",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-04-23",
@@ -64,12 +64,12 @@
   },
   {
    "name": "Shakira",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Chaka Khan",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-04-23",
@@ -85,7 +85,7 @@
   },
   {
    "name": "Moonchild",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-06-06",
@@ -102,37 +102,37 @@
   },
   {
    "name": "Jazmine Sullivan",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Tate McRae",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Ariana Grande",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "BLACKPINK",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Mariah Carey",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Janelle Monáe",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Jhené Aiko",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-03-10",
@@ -518,7 +518,7 @@
   },
   {
    "name": "Bryan Adams",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-05-19",
@@ -544,12 +544,12 @@
   },
   {
    "name": "Michael Bublé",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Taylor Dayne",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2026-12-29",
@@ -605,7 +605,7 @@
   },
   {
    "name": "Cynthia",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-02-06",
@@ -635,7 +635,7 @@
   },
   {
    "name": "Stevie B",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-03-06",
@@ -672,12 +672,25 @@
      "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
      "title": "Beyond the Beat Live",
      "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
+    },
+    {
+     "date": "2027-05-21",
+     "time": "9:00 PM",
+     "tz": "ET",
+     "venue": "MTELUS",
+     "city": "Montréal",
+     "region": "QC",
+     "country": "Canada",
+     "url": "https://www.ticketmaster.ca/beyond-the-beat-montreal-montreal-quebec-05-21-2027/event/31006590948B4983",
+     "title": "Beyond The Beat Montreal",
+     "acts": "Stevie B, CeCe Peniston, Robin S., No Mercy, EMJAY",
+     "added": "2026-12-23"
     }
    ]
   },
   {
    "name": "Exposé",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-03-06",
@@ -700,27 +713,40 @@
      "region": "MI",
      "country": "USA",
      "url": "https://www.ticketmaster.com/expose-detroit-michigan-04-10-2027/event/080064D6A45659B5"
+    },
+    {
+     "date": "2027-05-01",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "Hard Rock Live at Etess Arena",
+     "city": "Atlantic City",
+     "region": "NJ",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
+     "title": "Beyond the Beat Live",
+     "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more",
+     "added": "2026-12-23"
     }
    ]
   },
   {
    "name": "Lil Suzy",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Sharyn Maceren",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Shannon",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "The Cover Girls",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-02-12",
@@ -750,7 +776,7 @@
   },
   {
    "name": "Lisette Melendez",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-02-06",
@@ -792,7 +818,7 @@
   },
   {
    "name": "Safire",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-05-01",
@@ -810,7 +836,7 @@
   },
   {
    "name": "Trinere",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-01-30",
@@ -820,9 +846,11 @@
      "city": "Oxnard",
      "region": "CA",
      "country": "USA",
-     "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P30E",
+     "url": "https://www.axs.com/events/1480611/lisa-lisa-trinere-tickets",
      "title": "Lisa Lisa with Trinere",
-     "acts": "Lisa Lisa, Trinere"
+     "acts": "Lisa Lisa, Trinere",
+     "status": "Postponed",
+     "note": "New date to come"
     },
     {
      "date": "2027-03-06",
@@ -840,7 +868,7 @@
   },
   {
    "name": "SZA",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-04-11",
@@ -872,12 +900,12 @@
   },
   {
    "name": "Summer Walker",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Tweet",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-06-06",
@@ -896,17 +924,17 @@
   },
   {
    "name": "Nick Hakim",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Solange",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Meshell Ndegeocello",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-01-21",
@@ -1055,27 +1083,27 @@
   },
   {
    "name": "James Tillman",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Sampha",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Rimon",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Sade",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Esperanza Spalding",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2026-12-18",
@@ -1235,12 +1263,12 @@
   },
   {
    "name": "H.E.R.",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Willow",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-03-12",
@@ -1259,12 +1287,12 @@
   },
   {
    "name": "Sabrina Claudio",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Cynthia Erivo",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
@@ -1367,8 +1395,9 @@
      "city": "Los Angeles",
      "region": "CA",
      "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270106",
-     "added": "2026-12-17"
+     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107923",
+     "added": "2026-12-17",
+     "acts": "Marsha Ambrosius"
     },
     {
      "date": "2027-01-06",
@@ -1378,8 +1407,9 @@
      "city": "Los Angeles",
      "region": "CA",
      "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270106-2",
-     "added": "2026-12-17"
+     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107953",
+     "added": "2026-12-17",
+     "acts": "Marsha Ambrosius"
     },
     {
      "date": "2027-01-07",
@@ -1389,8 +1419,9 @@
      "city": "Los Angeles",
      "region": "CA",
      "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270107",
-     "added": "2026-12-17"
+     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107963",
+     "added": "2026-12-17",
+     "acts": "Marsha Ambrosius"
     },
     {
      "date": "2027-01-07",
@@ -1400,8 +1431,9 @@
      "city": "Los Angeles",
      "region": "CA",
      "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270107-2",
-     "added": "2026-12-17"
+     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107933",
+     "added": "2026-12-17",
+     "acts": "Marsha Ambrosius"
     },
     {
      "date": "2027-01-08",
@@ -1411,8 +1443,9 @@
      "city": "Los Angeles",
      "region": "CA",
      "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270108",
-     "added": "2026-12-17"
+     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107943",
+     "added": "2026-12-17",
+     "acts": "Marsha Ambrosius"
     },
     {
      "date": "2027-01-08",
@@ -1422,8 +1455,9 @@
      "city": "Los Angeles",
      "region": "CA",
      "country": "USA",
-     "url": "https://www.jambase.com/show/robert-glasper-blue-note-los-angeles-20270108-2",
-     "added": "2026-12-17"
+     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107973",
+     "added": "2026-12-17",
+     "acts": "Marsha Ambrosius"
     },
     {
      "date": "2027-01-09",
@@ -1755,12 +1789,12 @@
   },
   {
    "name": "Madison McFerrin",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Alex Isley",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-06-05",
@@ -1779,22 +1813,22 @@
   },
   {
    "name": "Lianne La Havas",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Coco Jones",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Ella Mai",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Arkose",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2026-12-18",
@@ -1822,7 +1856,7 @@
   },
   {
    "name": "Zara Larsson",
-   "read": "2026-12-19",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-04-09",
@@ -1854,37 +1888,37 @@
   },
   {
    "name": "Charli XCX",
-   "read": "2026-12-19",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "LISA",
-   "read": "2026-12-19",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Joée",
-   "read": "2026-12-19",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Elissa",
-   "read": "2026-12-19",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Tyla",
-   "read": "2026-12-19",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Jae Stephens",
-   "read": "2026-12-19",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "ADÉLA",
-   "read": "2026-12-19",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-04-10",
@@ -2012,7 +2046,7 @@
   },
   {
    "name": "Tinashe",
-   "read": "2026-12-20",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-04-14",
@@ -2283,8 +2317,86 @@
   },
   {
    "name": "Marsha Ambrosius",
-   "read": "2026-12-19",
+   "read": "2026-12-23",
    "shows": [
+    {
+     "date": "2027-01-06",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107923",
+     "title": "Robert Glasper with Marsha Ambrosius",
+     "acts": "Robert Glasper",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-01-06",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107953",
+     "title": "Robert Glasper with Marsha Ambrosius",
+     "acts": "Robert Glasper",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-01-07",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107963",
+     "title": "Robert Glasper with Marsha Ambrosius",
+     "acts": "Robert Glasper",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-01-07",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107933",
+     "title": "Robert Glasper with Marsha Ambrosius",
+     "acts": "Robert Glasper",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "7:00 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107943",
+     "title": "Robert Glasper with Marsha Ambrosius",
+     "acts": "Robert Glasper",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "9:30 PM",
+     "tz": "PT",
+     "venue": "Blue Note Los Angeles",
+     "city": "Los Angeles",
+     "region": "CA",
+     "country": "USA",
+     "url": "https://www.ticketweb.com/event/robert-glasper-with-marsha-ambrosius-blue-note-los-angeles-tickets/15107973",
+     "title": "Robert Glasper with Marsha Ambrosius",
+     "acts": "Robert Glasper",
+     "added": "2026-12-23"
+    },
     {
      "date": "2027-07-16",
      "time": "Time to come",
@@ -2301,7 +2413,7 @@
   },
   {
    "name": "Rochelle Jordan",
-   "read": "2026-12-19",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2026-12-31",
@@ -2320,18 +2432,18 @@
   },
   {
    "name": "Jill Scott",
-   "read": "2026-12-19",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Teedra Moses",
-   "read": "2026-12-21",
+   "read": "2026-12-23",
    "shows": []
   },
   {
    "name": "Freestyle shows",
    "kind": "genre",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2027-01-30",
@@ -2341,9 +2453,11 @@
      "city": "Oxnard",
      "region": "CA",
      "country": "USA",
-     "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P30E",
+     "url": "https://www.axs.com/events/1480611/lisa-lisa-trinere-tickets",
      "title": "Lisa Lisa with Trinere",
-     "acts": "Lisa Lisa, Trinere"
+     "acts": "Lisa Lisa, Trinere",
+     "status": "Postponed",
+     "note": "New date to come"
     },
     {
      "date": "2027-02-06",
@@ -2467,6 +2581,32 @@
      "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
      "title": "Beyond the Beat Live",
      "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
+    },
+    {
+     "date": "2027-05-21",
+     "time": "9:00 PM",
+     "tz": "ET",
+     "venue": "MTELUS",
+     "city": "Montréal",
+     "region": "QC",
+     "country": "Canada",
+     "url": "https://www.ticketmaster.ca/beyond-the-beat-montreal-montreal-quebec-05-21-2027/event/31006590948B4983",
+     "title": "Beyond The Beat Montreal",
+     "acts": "Stevie B, CeCe Peniston, Robin S., No Mercy, EMJAY",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-05-22",
+     "time": "8:00 PM",
+     "tz": "ET",
+     "venue": "The Wellmont Theater",
+     "city": "Montclair",
+     "region": "NJ",
+     "country": "USA",
+     "url": "https://www.ticketmaster.com/11th-annual-freestyle-jersey-jam-montclair-new-jersey-05-22-2027/event/020065843709D853",
+     "title": "11th Annual Freestyle Jersey Jam",
+     "acts": "Lisa Lisa, George Lamond, Judy Torres, Betty D of Sweet Sensation, C Bank, Soave, Alisha",
+     "added": "2026-12-23"
     },
     {
      "date": "2027-11-13",
