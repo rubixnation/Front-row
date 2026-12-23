@@ -1269,7 +1269,7 @@
   },
   {
    "name": "Robert Glasper",
-   "read": "2026-12-17",
+   "read": "2026-12-23",
    "shows": [
     {
      "date": "2026-12-17",
@@ -1623,6 +1623,94 @@
      "url": "https://tickets.citywinery.com/event/robert-glasper-winter-residency-u5xugf",
      "title": "Robert Glasper ATL Takeover",
      "added": "2026-12-17"
+    },
+    {
+     "date": "2027-02-18",
+     "time": "6:00 PM",
+     "tz": "CT",
+     "venue": "City Winery Chicago",
+     "city": "Chicago",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://citywinery.com/pages/genre/robert-glasper-chicago-multishow",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-02-18",
+     "time": "9:30 PM",
+     "tz": "CT",
+     "venue": "City Winery Chicago",
+     "city": "Chicago",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-oorq49",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-02-19",
+     "time": "6:00 PM",
+     "tz": "CT",
+     "venue": "City Winery Chicago",
+     "city": "Chicago",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://citywinery.com/pages/genre/robert-glasper-chicago-multishow",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-02-19",
+     "time": "9:30 PM",
+     "tz": "CT",
+     "venue": "City Winery Chicago",
+     "city": "Chicago",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-ulpdeb",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-02-20",
+     "time": "6:00 PM",
+     "tz": "CT",
+     "venue": "City Winery Chicago",
+     "city": "Chicago",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-j0j7j3",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-02-20",
+     "time": "9:30 PM",
+     "tz": "CT",
+     "venue": "City Winery Chicago",
+     "city": "Chicago",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://tickets.citywinery.com/event/robert-glasper-0bias5",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-02-21",
+     "time": "5:00 PM",
+     "tz": "CT",
+     "venue": "City Winery Chicago",
+     "city": "Chicago",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://citywinery.com/pages/genre/robert-glasper-chicago-multishow",
+     "added": "2026-12-23"
+    },
+    {
+     "date": "2027-02-21",
+     "time": "8:30 PM",
+     "tz": "CT",
+     "venue": "City Winery Chicago",
+     "city": "Chicago",
+     "region": "IL",
+     "country": "USA",
+     "url": "https://citywinery.com/pages/genre/robert-glasper-chicago-multishow",
+     "added": "2026-12-23"
     },
     {
      "date": "2027-04-04",
