@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "region": "Canada and USA only",
   "artists": [
     {
       "name": "Tanerélle",
-      "read": "2026-12-23",
+      "read": "2026-12-24",
       "shows": []
     },
     {
       "name": "Beyoncé",
-      "read": "2026-12-23",
+      "read": "2026-12-24",
       "shows": []
     },
     {
       "name": "Kylie Minogue",
-      "read": "2026-12-23",
+      "read": "2026-12-24",
       "shows": [
         {
           "date": "2027-04-23",
@@ -64,12 +64,12 @@
     },
     {
       "name": "Shakira",
-      "read": "2026-12-23",
+      "read": "2026-12-24",
       "shows": []
     },
     {
       "name": "Chaka Khan",
-      "read": "2026-12-23",
+      "read": "2026-12-24",
       "shows": [
         {
           "date": "2027-04-22",
@@ -98,7 +98,7 @@
     },
     {
       "name": "Moonchild",
-      "read": "2026-12-23",
+      "read": "2026-12-24",
       "shows": [
         {
           "date": "2027-06-06",
@@ -115,22 +115,22 @@
     },
     {
       "name": "Jazmine Sullivan",
-      "read": "2026-12-23",
+      "read": "2026-12-24",
       "shows": []
     },
     {
       "name": "Tate McRae",
-      "read": "2026-12-23",
+      "read": "2026-12-24",
       "shows": []
     },
     {
       "name": "Ariana Grande",
-      "read": "2026-12-23",
+      "read": "2026-12-24",
       "shows": []
     },
     {
       "name": "BLACKPINK",
-      "read": "2026-12-23",
+      "read": "2026-12-24",
       "shows": []
     },
     {
@@ -2456,8 +2456,22 @@
     {
       "name": "Freestyle shows",
       "kind": "genre",
-      "read": "2026-12-23",
+      "read": "2026-12-24",
       "shows": [
+        {
+          "date": "2027-01-15",
+          "time": "6:30 PM",
+          "tz": "ET",
+          "venue": "DMK Black Box Theatre",
+          "city": "Union",
+          "region": "NJ",
+          "country": "USA",
+          "url": "https://www.eventbrite.com/e/judy-torres-no-reason-to-cry-book-signing-live-performance-tickets-2005713199171",
+          "added": "2026-12-24",
+          "status": "",
+          "note": "Book signing and live performance",
+          "acts": "Judy Torres"
+        },
         {
           "date": "2027-01-30",
           "time": "8:00 PM",
@@ -2471,6 +2485,34 @@
           "acts": "Lisa Lisa, Trinere",
           "status": "Postponed",
           "note": "New date to come"
+        },
+        {
+          "date": "2027-01-30",
+          "time": "8:00 PM",
+          "tz": "PT",
+          "venue": "The Province International Fusion & Events",
+          "city": "San Jose",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.eventbrite.com/e/freestyle-forever-judy-torres-tickets-2005177701483",
+          "added": "2026-12-24",
+          "status": "",
+          "note": "21+",
+          "acts": "Judy Torres"
+        },
+        {
+          "date": "2027-02-05",
+          "time": "7:30 PM",
+          "tz": "PT",
+          "venue": "Crocodiles Nightclub",
+          "city": "Modesto",
+          "region": "CA",
+          "country": "USA",
+          "url": "https://www.eventbrite.com/e/freestyle-friday-with-connie-tickets-2006077239024",
+          "added": "2026-12-24",
+          "status": "Presale now",
+          "note": "21+",
+          "acts": "Connie"
         },
         {
           "date": "2027-02-06",
