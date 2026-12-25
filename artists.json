@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "region": "Canada and USA only",
   "artists": [
     {
       "name": "Tanerélle",
-      "read": "2026-12-24",
+      "read": "2026-12-25",
       "shows": []
     },
     {
       "name": "Beyoncé",
-      "read": "2026-12-24",
+      "read": "2026-12-25",
       "shows": []
     },
     {
       "name": "Kylie Minogue",
-      "read": "2026-12-24",
+      "read": "2026-12-25",
       "shows": [
         {
           "date": "2027-04-23",
@@ -64,12 +64,12 @@
     },
     {
       "name": "Shakira",
-      "read": "2026-12-24",
+      "read": "2026-12-25",
       "shows": []
     },
     {
       "name": "Chaka Khan",
-      "read": "2026-12-24",
+      "read": "2026-12-25",
       "shows": [
         {
           "date": "2027-04-22",
@@ -98,7 +98,7 @@
     },
     {
       "name": "Moonchild",
-      "read": "2026-12-24",
+      "read": "2026-12-25",
       "shows": [
         {
           "date": "2027-06-06",
@@ -115,22 +115,22 @@
     },
     {
       "name": "Jazmine Sullivan",
-      "read": "2026-12-24",
+      "read": "2026-12-25",
       "shows": []
     },
     {
       "name": "Tate McRae",
-      "read": "2026-12-24",
+      "read": "2026-12-25",
       "shows": []
     },
     {
       "name": "Ariana Grande",
-      "read": "2026-12-24",
+      "read": "2026-12-25",
       "shows": []
     },
     {
       "name": "BLACKPINK",
-      "read": "2026-12-24",
+      "read": "2026-12-25",
       "shows": []
     },
     {
@@ -2834,7 +2834,7 @@
     {
       "name": "Freestyle shows",
       "kind": "genre",
-      "read": "2026-12-24",
+      "read": "2026-12-25",
       "shows": [
         {
           "date": "2027-01-15",
@@ -3034,6 +3034,20 @@
           "acts": "Lineup to come"
         },
         {
+          "date": "2027-04-10",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Sound Board at MotorCity Casino Hotel",
+          "city": "Detroit",
+          "region": "MI",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/event/080064D6A45659B5",
+          "added": "2026-12-25",
+          "status": "",
+          "note": "Rescheduled from Sep 19, 2026",
+          "acts": "Exposé"
+        },
+        {
           "date": "2027-05-01",
           "time": "8:00 PM",
           "tz": "ET",
@@ -3044,6 +3058,20 @@
           "url": "https://www.ticketmaster.com/beyond-the-beat-live-atlantic-city-new-jersey-05-01-2027/event/02006556B728DA43",
           "title": "Beyond the Beat Live",
           "acts": "Jody Watley, Stevie B, Safire, Lisette Melendez, Robin S., GEORGIO and more"
+        },
+        {
+          "date": "2027-05-15",
+          "time": "8:00 PM",
+          "tz": "ET",
+          "venue": "Charles F. Dodge City Center",
+          "city": "Pembroke Pines",
+          "region": "FL",
+          "country": "USA",
+          "url": "https://www.ticketmaster.com/the-ultimate-dance-and-freestyle-experience-pembroke-pines-florida-05-15-2027/event/0D006592A51B69D1",
+          "added": "2026-12-25",
+          "status": "",
+          "note": "The Ultimate Dance and Freestyle Experience",
+          "acts": "Lineup to come"
         },
         {
           "date": "2027-05-21",
