@@ -130,22 +130,22 @@
     },
     {
       "name": "BLACKPINK",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": []
     },
     {
       "name": "Mariah Carey",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": []
     },
     {
       "name": "Janelle Monáe",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": []
     },
     {
       "name": "Jhené Aiko",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": [
         {
           "date": "2027-03-10",
@@ -531,7 +531,7 @@
     },
     {
       "name": "Bryan Adams",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": [
         {
           "date": "2027-05-19",
@@ -545,7 +545,7 @@
         },
         {
           "date": "2027-05-22",
-          "time": "Time to come",
+          "time": "8:00 PM",
           "tz": "ET",
           "venue": "OLG Stage at Fallsview Casino",
           "city": "Niagara Falls",
@@ -557,12 +557,12 @@
     },
     {
       "name": "Michael Bublé",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": []
     },
     {
       "name": "Taylor Dayne",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": [
         {
           "date": "2026-12-29",
@@ -618,7 +618,7 @@
     },
     {
       "name": "Cynthia",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": [
         {
           "date": "2027-02-06",
@@ -648,7 +648,7 @@
     },
     {
       "name": "Stevie B",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": [
         {
           "date": "2027-03-06",
@@ -703,7 +703,7 @@
     },
     {
       "name": "Exposé",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": [
         {
           "date": "2027-03-06",
