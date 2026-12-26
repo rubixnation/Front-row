@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "region": "Canada and USA only",
   "artists": [
     {
       "name": "Tanerélle",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": []
     },
     {
       "name": "Beyoncé",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": []
     },
     {
       "name": "Kylie Minogue",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": [
         {
           "date": "2027-04-23",
@@ -64,12 +64,12 @@
     },
     {
       "name": "Shakira",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": []
     },
     {
       "name": "Chaka Khan",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": [
         {
           "date": "2027-04-22",
@@ -98,7 +98,7 @@
     },
     {
       "name": "Moonchild",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": [
         {
           "date": "2027-06-06",
@@ -115,17 +115,17 @@
     },
     {
       "name": "Jazmine Sullivan",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": []
     },
     {
       "name": "Tate McRae",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": []
     },
     {
       "name": "Ariana Grande",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": []
     },
     {
@@ -2834,7 +2834,7 @@
     {
       "name": "Freestyle shows",
       "kind": "genre",
-      "read": "2026-12-25",
+      "read": "2026-12-26",
       "shows": [
         {
           "date": "2027-01-15",
