@@ -2298,32 +2298,32 @@
     },
     {
       "name": "LISA",
-      "read": "2026-12-26",
+      "read": "2026-12-27",
       "shows": []
     },
     {
       "name": "Joée",
-      "read": "2026-12-26",
+      "read": "2026-12-27",
       "shows": []
     },
     {
       "name": "Elissa",
-      "read": "2026-12-26",
+      "read": "2026-12-27",
       "shows": []
     },
     {
       "name": "Tyla",
-      "read": "2026-12-26",
+      "read": "2026-12-27",
       "shows": []
     },
     {
       "name": "Jae Stephens",
-      "read": "2026-12-26",
+      "read": "2026-12-27",
       "shows": []
     },
     {
       "name": "ADÉLA",
-      "read": "2026-12-26",
+      "read": "2026-12-27",
       "shows": [
         {
           "date": "2027-04-10",
@@ -2451,8 +2451,36 @@
     },
     {
       "name": "Tinashe",
-      "read": "2026-12-26",
+      "read": "2026-12-27",
       "shows": [
+        {
+          "date": "2027-04-02",
+          "time": "7:45 PM",
+          "tz": "MT",
+          "venue": "State Farm Stadium",
+          "city": "Glendale",
+          "region": "AZ",
+          "country": "USA",
+          "url": "https://www.livenation.com/event/1Fk8vP13AUZ78G5u/harry-styles-together-together",
+          "title": "Harry Styles: Together, Together",
+          "added": "2026-12-27",
+          "status": "",
+          "note": "Opening for Harry Styles"
+        },
+        {
+          "date": "2027-04-03",
+          "time": "7:45 PM",
+          "tz": "MT",
+          "venue": "State Farm Stadium",
+          "city": "Glendale",
+          "region": "AZ",
+          "country": "USA",
+          "url": "https://www.livenation.com/event/1Fk8vP13AkZ78Ga7/harry-styles-together-together",
+          "title": "Harry Styles: Together, Together",
+          "added": "2026-12-27",
+          "status": "",
+          "note": "Opening for Harry Styles"
+        },
         {
           "date": "2027-04-14",
           "time": "8:00 PM",
@@ -2722,7 +2750,7 @@
     },
     {
       "name": "Marsha Ambrosius",
-      "read": "2026-12-26",
+      "read": "2026-12-27",
       "shows": [
         {
           "date": "2027-01-06",
@@ -2818,7 +2846,7 @@
     },
     {
       "name": "Rochelle Jordan",
-      "read": "2026-12-26",
+      "read": "2026-12-27",
       "shows": [
         {
           "date": "2026-12-31",
@@ -2837,7 +2865,7 @@
     },
     {
       "name": "Jill Scott",
-      "read": "2026-12-26",
+      "read": "2026-12-27",
       "shows": []
     },
     {
