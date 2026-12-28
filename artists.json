@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "region": "Canada and USA only",
   "artists": [
     {
       "name": "Tanerélle",
-      "read": "2026-12-27",
+      "read": "2026-12-28",
       "shows": []
     },
     {
       "name": "Beyoncé",
-      "read": "2026-12-27",
+      "read": "2026-12-28",
       "shows": []
     },
     {
       "name": "Kylie Minogue",
-      "read": "2026-12-27",
+      "read": "2026-12-28",
       "shows": [
         {
           "date": "2027-04-23",
@@ -64,12 +64,12 @@
     },
     {
       "name": "Shakira",
-      "read": "2026-12-27",
+      "read": "2026-12-28",
       "shows": []
     },
     {
       "name": "Chaka Khan",
-      "read": "2026-12-27",
+      "read": "2026-12-28",
       "shows": [
         {
           "date": "2027-04-22",
@@ -98,7 +98,7 @@
     },
     {
       "name": "Moonchild",
-      "read": "2026-12-27",
+      "read": "2026-12-28",
       "shows": [
         {
           "date": "2027-06-06",
@@ -115,22 +115,22 @@
     },
     {
       "name": "Jazmine Sullivan",
-      "read": "2026-12-27",
+      "read": "2026-12-28",
       "shows": []
     },
     {
       "name": "Tate McRae",
-      "read": "2026-12-27",
+      "read": "2026-12-28",
       "shows": []
     },
     {
       "name": "Ariana Grande",
-      "read": "2026-12-27",
+      "read": "2026-12-28",
       "shows": []
     },
     {
       "name": "BLACKPINK",
-      "read": "2026-12-27",
+      "read": "2026-12-28",
       "shows": []
     },
     {
@@ -2876,7 +2876,7 @@
     {
       "name": "Freestyle shows",
       "kind": "genre",
-      "read": "2026-12-27",
+      "read": "2026-12-28",
       "shows": [
         {
           "date": "2027-01-15",
@@ -2960,7 +2960,7 @@
         },
         {
           "date": "2027-02-12",
-          "time": "Time to come",
+          "time": "8:00 PM",
           "tz": "PT",
           "venue": "Adventist Health Arena",
           "city": "Stockton",
@@ -2999,7 +2999,7 @@
         },
         {
           "date": "2027-02-13",
-          "time": "Time to come",
+          "time": "7:00 PM",
           "tz": "PT",
           "venue": "Long Beach Arena",
           "city": "Long Beach",
