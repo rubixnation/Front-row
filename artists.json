@@ -72,6 +72,19 @@
       "read": "2026-12-28",
       "shows": [
         {
+          "date": "2027-02-05",
+          "time": "7:00 PM",
+          "tz": "ET",
+          "venue": "Fort Mose Historic State Park",
+          "city": "St. Augustine",
+          "region": "FL",
+          "country": "USA",
+          "url": "https://discoverfortmose.com/",
+          "added": "2026-12-28",
+          "status": "",
+          "note": "Fort Mose Jazz & Blues Series"
+        },
+        {
           "date": "2027-04-22",
           "time": "Time to come",
           "tz": "CT",
