@@ -72,17 +72,17 @@
       "read": "2026-12-28",
       "shows": [
         {
-          "date": "2027-02-05",
-          "time": "7:00 PM",
-          "tz": "ET",
-          "venue": "Fort Mose Historic State Park",
-          "city": "St. Augustine",
-          "region": "FL",
+          "date": "2027-02-27",
+          "time": "Time to come",
+          "tz": "CT",
+          "venue": "The '80s Cruise (Royal Caribbean Mariner of the Seas)",
+          "city": "New Orleans",
+          "region": "LA",
           "country": "USA",
-          "url": "https://discoverfortmose.com/",
+          "url": "https://the80scruise.com/",
           "added": "2026-12-28",
-          "status": "",
-          "note": "Fort Mose Jazz & Blues Series"
+          "status": "SOLD OUT",
+          "note": "Sails from New Orleans Feb 27 to Mar 6, 2027; waitlist only"
         },
         {
           "date": "2027-04-22",
