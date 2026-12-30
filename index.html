@@ -180,7 +180,7 @@ button.cta{width:100%;border:0;text-align:left;cursor:pointer}
 .lr .bg.so{border:2px solid #c1121f;color:#c1121f;transform:rotate(-3deg)}
 .lr .bg.lo{background:#ff9f1c;color:#111}
 .lr .bg.ps{background:#7b2ff7;color:#fff}
-.lr .bg.nt{background:#ddd2b8;color:#333}
+.lr .bg.nt{background:#ddd2b8;color:#333}.bg.bk{background:linear-gradient(135deg,#fff3b0,#ffd23f 55%,#ffb400);color:#3a2300;box-shadow:0 0 8px rgba(255,210,63,.6)}
 .lr.sold{opacity:.62}
 .lr.sold .ln{text-decoration:line-through;text-decoration-thickness:2px;text-decoration-color:#c1121f}
 .lp .nt{color:var(--mute);font-size:13px;margin:6px auto 2px;padding-left:12px;border-left:3px solid var(--lc,#ffd400)}
@@ -607,7 +607,7 @@ function lrender(){
    const ok=LOK[lcur]&&LOK[lcur].test(r.u||""),tag=ok?"a":"div";
    const meta=[r.dl,r.time,r.hall,r.t].filter(Boolean).map(esc).join(" · ");
    const st=(isNew(r)?`<span class="bg nw">Just announced</span>`:"")+(r.status?`<span class="bg ${BG[r.status]||"nt"}">${esc(r.status)}</span>`:"");
-   const nt=r.note?` <span class="bg nt">${esc(r.note)}</span>`:"";
+   const nt=(r.note?` <span class="bg nt">${esc(r.note)}</span>`:"")+(r.mine?` <span class="bg bk">★ Booked · ${esc(r.mine)}</span>`:"");
    h+=`<${tag} class="lr${r.status==="SOLD OUT"?" sold":""}"${ok?` href="${esc(r.u)}" target="_blank" rel="noopener"`:""}><div class="ds"><span class="w">${esc(fmt(r.d,{weekday:"short"}))}</span><span class="n">${esc(String(dt(r.d).getDate()))}</span></div><div><div class="ln">${esc(r.n)}</div><div class="lmeta">${meta}</div>${st}${nt}</div></${tag}>`;
   }
   for(const n of (L.notes||[]).filter(n=>n.m===m))h+=`<p class="nt">${esc(n.text)}${n.u&&LOK[lcur]&&LOK[lcur].test(n.u)?` <a href="${esc(n.u)}" target="_blank" rel="noopener">Details</a>`:""}</p>`;
@@ -721,7 +721,7 @@ document.getElementById("main").addEventListener("click",ev=>{const c=ev.target.
 document.getElementById("sheet").addEventListener("click",ev=>{if(ev.target.id==="sheet"||ev.target.id==="cls")close()});
 addEventListener("keydown",ev=>{if(ev.key==="Escape"){if(document.getElementById("sheet").classList.contains("on"))close();else lclose()}});
 chips();
-const BUILD="2026-12-30a";let EVU="";
+const BUILD="2026-12-30b";let EVU="";
 function fresh(){
  if(/github\.io$/.test(location.hostname))fetch("index.html?b="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.text():"").then(s=>{const m=/const BUILD="([^"]+)"/.exec(s);if(m&&m[1]!==BUILD)location.replace(location.pathname+"?v="+encodeURIComponent(m[1]))}).catch(()=>{});
  loadArtists();
