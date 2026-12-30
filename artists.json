@@ -964,18 +964,31 @@
     },
     {
       "name": "Nick Hakim",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": []
     },
     {
       "name": "Solange",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": []
     },
     {
       "name": "Meshell Ndegeocello",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": [
+        {
+          "date": "2027-01-19",
+          "time": "7:30 PM",
+          "tz": "ET",
+          "venue": "Grand Theatre",
+          "city": "Frankfort",
+          "region": "KY",
+          "country": "USA",
+          "url": "https://grandtheatre.thundertix.com/events/273222",
+          "added": "2026-12-30",
+          "status": "",
+          "note": ""
+        },
         {
           "date": "2027-01-20",
           "time": "7:30 PM",
@@ -1136,27 +1149,27 @@
     },
     {
       "name": "James Tillman",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": []
     },
     {
       "name": "Sampha",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": []
     },
     {
       "name": "Rimon",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": []
     },
     {
       "name": "Sade",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": []
     },
     {
       "name": "Esperanza Spalding",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": [
         {
           "date": "2026-12-18",
@@ -1316,7 +1329,7 @@
     },
     {
       "name": "H.E.R.",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": [
         {
           "date": "2027-03-26",
@@ -1699,7 +1712,7 @@
     },
     {
       "name": "Willow",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": [
         {
           "date": "2027-03-12",
