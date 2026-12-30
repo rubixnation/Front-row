@@ -757,22 +757,22 @@
     },
     {
       "name": "Lil Suzy",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": []
     },
     {
       "name": "Sharyn Maceren",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": []
     },
     {
       "name": "Shannon",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": []
     },
     {
       "name": "The Cover Girls",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": [
         {
           "date": "2027-02-12",
@@ -802,7 +802,7 @@
     },
     {
       "name": "Lisette Melendez",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": [
         {
           "date": "2027-02-06",
@@ -844,7 +844,7 @@
     },
     {
       "name": "Safire",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": [
         {
           "date": "2027-05-01",
@@ -862,7 +862,7 @@
     },
     {
       "name": "Trinere",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": [
         {
           "date": "2027-01-30",
@@ -894,7 +894,7 @@
     },
     {
       "name": "SZA",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": [
         {
           "date": "2027-04-11",
@@ -926,13 +926,27 @@
     },
     {
       "name": "Summer Walker",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": []
     },
     {
       "name": "Tweet",
-      "read": "2026-12-29",
+      "read": "2026-12-30",
       "shows": [
+        {
+          "date": "2027-02-12",
+          "time": "7:00 PM",
+          "tz": "CT",
+          "venue": "Jemison Concert Hall, Alys Stephens Center",
+          "city": "Birmingham",
+          "region": "AL",
+          "country": "USA",
+          "url": "https://www.alysstephens.org/events/tweet/",
+          "title": "Tweet: 25 Years of Southern Hummingbird",
+          "added": "2026-12-30",
+          "status": "",
+          "note": ""
+        },
         {
           "date": "2027-06-06",
           "time": "12:00 PM",
