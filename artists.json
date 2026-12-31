@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "region": "Canada and USA only",
   "artists": [
     {
       "name": "Tanerélle",
-      "read": "2026-12-30",
+      "read": "2026-12-31",
       "shows": []
     },
     {
       "name": "Beyoncé",
-      "read": "2026-12-30",
+      "read": "2026-12-31",
       "shows": []
     },
     {
       "name": "Kylie Minogue",
-      "read": "2026-12-30",
+      "read": "2026-12-31",
       "shows": [
         {
           "date": "2027-04-23",
@@ -64,12 +64,12 @@
     },
     {
       "name": "Shakira",
-      "read": "2026-12-30",
+      "read": "2026-12-31",
       "shows": []
     },
     {
       "name": "Chaka Khan",
-      "read": "2026-12-30",
+      "read": "2026-12-31",
       "shows": [
         {
           "date": "2027-02-27",
@@ -111,7 +111,7 @@
     },
     {
       "name": "Moonchild",
-      "read": "2026-12-30",
+      "read": "2026-12-31",
       "shows": [
         {
           "date": "2027-06-06",
@@ -128,22 +128,22 @@
     },
     {
       "name": "Jazmine Sullivan",
-      "read": "2026-12-30",
+      "read": "2026-12-31",
       "shows": []
     },
     {
       "name": "Tate McRae",
-      "read": "2026-12-30",
+      "read": "2026-12-31",
       "shows": []
     },
     {
       "name": "Ariana Grande",
-      "read": "2026-12-30",
+      "read": "2026-12-31",
       "shows": []
     },
     {
       "name": "BLACKPINK",
-      "read": "2026-12-30",
+      "read": "2026-12-31",
       "shows": []
     },
     {
@@ -2930,7 +2930,7 @@
     {
       "name": "Freestyle shows",
       "kind": "genre",
-      "read": "2026-12-30",
+      "read": "2026-12-31",
       "shows": [
         {
           "date": "2027-01-15",
@@ -2959,6 +2959,20 @@
           "status": "",
           "note": "Dreamgirl Cynthia Freestyle Cruise Pre Party",
           "acts": "Dreamgirl Cynthia"
+        },
+        {
+          "date": "2027-01-24",
+          "time": "Time to come",
+          "tz": "ET",
+          "venue": "Celebrity Silhouette",
+          "city": "Fort Lauderdale",
+          "region": "FL",
+          "country": "USA",
+          "url": "https://www.dreamgirlcynthiafreestylecruise.com/infoflorida2027",
+          "added": "2026-12-31",
+          "status": "",
+          "note": "Dreamgirl Cynthia Original Freestyle Cruise, 6 nights Jan 24 to 30, leaving Fort Lauderdale",
+          "acts": "Cynthia, K7/TKA, George Lamond, Brenda K. Starr, Coro, Soave, Tony Moran, Fascination and more"
         },
         {
           "date": "2027-01-30",
